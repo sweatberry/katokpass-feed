@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-24T19:00:29.915550Z",
+ "updatedAt": "2026-11-28T19:00:32.851047Z",
  "tours": [
   {
    "id": "41",
@@ -1138,8 +1138,8 @@
    "summary": "Уже этой осенью нас ждет уникальный тур по самым удивительным уголкам южной Африки! Готовы погрузиться в этот чудесный мир?",
    "description": null,
    "departure": "2027-11-20",
-   "returnDate": "2026-11-28",
-   "nights": -357,
+   "returnDate": "2027-11-28",
+   "nights": 8,
    "datesNote": null,
    "explicitYear": false,
    "priceFrom": 4000,
@@ -1148,8 +1148,8 @@
     {
      "route": "ЮАР, Зимбабве, Замбия, Ботсвана",
      "departure": "2027-11-20",
-     "returnDate": "2026-11-28",
-     "nights": -357,
+     "returnDate": "2027-11-28",
+     "nights": 8,
      "datesNote": null,
      "explicitYear": false,
      "priceFrom": 4000,
