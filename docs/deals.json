@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T07:30:30.842247Z",
+ "updatedAt": "2026-11-30T07:45:26.243167Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -7169,7 +7169,7 @@
    "to": "Фукуок"
   },
   {
-   "id": "0-3686-0",
+   "id": "0-3724-0",
    "country": "Шри-Ланка",
    "fromCountry": "Шри-Ланка",
    "toCountry": "Казахстан",
@@ -7180,9 +7180,9 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-11-29T07:55:11Z",
-   "expiresAt": "2026-11-30T07:55:11Z",
-   "sourcePostID": 3686,
+   "postedAt": "2026-11-30T07:32:26Z",
+   "expiresAt": "2026-12-01T07:32:26Z",
+   "sourcePostID": 3724,
    "seats": null,
    "from": "Коломбо",
    "to": "Алматы"
@@ -7644,7 +7644,7 @@
    "to": "Алматы"
   },
   {
-   "id": "0-3686-2",
+   "id": "0-3724-2",
    "country": "Шри-Ланка",
    "fromCountry": "Шри-Ланка",
    "toCountry": "Казахстан",
@@ -7655,9 +7655,9 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-11-29T07:55:11Z",
-   "expiresAt": "2026-11-30T07:55:11Z",
-   "sourcePostID": 3686,
+   "postedAt": "2026-11-30T07:32:26Z",
+   "expiresAt": "2026-12-01T07:32:26Z",
+   "sourcePostID": 3724,
    "seats": null,
    "from": "Коломбо",
    "to": "Алматы"
@@ -8043,7 +8043,7 @@
    "to": "Алматы"
   },
   {
-   "id": "0-3688-0",
+   "id": "0-3727-0",
    "country": "Чехия",
    "fromCountry": "Казахстан",
    "toCountry": "Чехия",
@@ -8054,9 +8054,9 @@
    "airline": "Vietjet",
    "baggage": "20 + 5 кг",
    "agency": "",
-   "postedAt": "2026-11-29T07:55:31Z",
-   "expiresAt": "2026-11-30T07:55:31Z",
-   "sourcePostID": 3688,
+   "postedAt": "2026-11-30T07:44:06Z",
+   "expiresAt": "2026-12-01T07:44:06Z",
+   "sourcePostID": 3727,
    "seats": 9,
    "from": "Алматы",
    "to": "Прага"
