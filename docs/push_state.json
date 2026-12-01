@@ -1,7 +1,6 @@
 {
  "day": "2026-12-01",
  "seenDeals": [
-  "0-3727-0",
   "0-3728-0",
   "0-3728-1",
   "0-3728-10",
@@ -634,7 +633,8 @@
   "0-3777-8",
   "0-3777-9",
   "0-3779-0",
-  "0-3779-2"
+  "0-3779-2",
+  "0-3782-0"
  ],
  "seenTours": [
   "108",
@@ -25474,6 +25474,114 @@
    "instant": true,
    "held": [
     "0-3779-2"
+   ],
+   "lang": "kk"
+  },
+  "f_7ba0ff86fbefad42d5a3b2dc": {
+   "instant": true
+  },
+  "f_43366a4aba223925b867aa59": {
+   "held": [
+    "0-3782-0"
+   ],
+   "lang": "ru"
+  },
+  "f_43d1c0238a07c0c5f9ab7ff9": {
+   "instant": true
+  },
+  "f_b7e8f1acbfe48bc79af1d181": {
+   "held": [
+    "0-3782-0"
+   ],
+   "lang": "kk"
+  },
+  "f_4e49fb471ecc0ecd01f25769": {
+   "instant": true
+  },
+  "f_6fbaa7cf11d4839bc5e1bdc2": {
+   "held": [
+    "0-3782-0"
+   ],
+   "lang": "ru"
+  },
+  "f_28141eeea181ccc4745e45da": {
+   "instant": true
+  },
+  "f_b307261ca6d1e761e7c8f2fb": {
+   "held": [
+    "0-3782-0"
+   ],
+   "lang": "kk"
+  },
+  "f_fe332215b296af64a98fe9cb": {
+   "instant": true
+  },
+  "f_b449b6b6df38d7797916456c": {
+   "held": [
+    "0-3782-0"
+   ],
+   "lang": "ru"
+  },
+  "f_885b6bc3b84d42ee9463b0d2": {
+   "instant": true
+  },
+  "f_a1e47c8464e43515717a59d6": {
+   "held": [
+    "0-3782-0"
+   ],
+   "lang": "kk"
+  },
+  "f_172ff0d54fab37754ea02c7a": {
+   "instant": true
+  },
+  "f_6c2b17c8cb30e6fedb75b412": {
+   "held": [
+    "0-3782-0"
+   ],
+   "lang": "ru"
+  },
+  "f_dded1c5890486c8590b36342": {
+   "instant": true
+  },
+  "f_bb17dfbd4cb63b5b363ed607": {
+   "held": [
+    "0-3782-0"
+   ],
+   "lang": "kk"
+  },
+  "f_45ea18605362a64c4caf66ac": {
+   "instant": true
+  },
+  "f_755f08bad2908bc42cfc91cc": {
+   "held": [
+    "0-3782-0"
+   ],
+   "lang": "ru"
+  },
+  "f_81d68d9d5626abe5161ed740": {
+   "instant": true
+  },
+  "f_7e934ab5b8969cabefd04842": {
+   "held": [
+    "0-3782-0"
+   ],
+   "lang": "kk"
+  },
+  "f_e052230dae5d7c1e332c2c6f": {
+   "instant": true
+  },
+  "f_fc9bc9feb754e055e7ac30f3": {
+   "held": [
+    "0-3782-0"
+   ],
+   "lang": "ru"
+  },
+  "f_7c6bae1ea9eca64ed80b4dc1": {
+   "instant": true
+  },
+  "f_cba5433342c65ef27368bab8": {
+   "held": [
+    "0-3782-0"
    ],
    "lang": "kk"
   }

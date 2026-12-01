@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T07:30:24.656875Z",
+ "updatedAt": "2026-12-01T07:45:28.883340Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -10266,7 +10266,7 @@
    "to": "Астана"
   },
   {
-   "id": "0-3727-0",
+   "id": "0-3782-0",
    "country": "Чехия",
    "fromCountry": "Казахстан",
    "toCountry": "Чехия",
@@ -10277,9 +10277,9 @@
    "airline": "Vietjet",
    "baggage": "20 + 5 кг",
    "agency": "",
-   "postedAt": "2026-11-30T07:44:06Z",
-   "expiresAt": "2026-12-01T07:44:06Z",
-   "sourcePostID": 3727,
+   "postedAt": "2026-12-01T07:34:09Z",
+   "expiresAt": "2026-12-02T07:34:09Z",
+   "sourcePostID": 3782,
    "seats": 9,
    "from": "Алматы",
    "to": "Прага"
