@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T11:30:32.910961Z",
+ "updatedAt": "2026-12-01T11:45:22.770053Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -308,6 +308,25 @@
    "seats": 1,
    "from": "Фукуок",
    "to": "Алматы"
+  },
+  {
+   "id": "0-3796-0",
+   "country": "Египет",
+   "fromCountry": "Казахстан",
+   "toCountry": "Египет",
+   "departure": "2026-12-02",
+   "returnDate": "2026-12-08",
+   "price": 133000,
+   "trip": "roundTrip",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-01T11:33:04Z",
+   "expiresAt": "2026-12-02T11:33:04Z",
+   "sourcePostID": 3796,
+   "seats": 2,
+   "from": "Актобе",
+   "to": "Шарм-эш-Шейх"
   },
   {
    "id": "0-3768-0",
