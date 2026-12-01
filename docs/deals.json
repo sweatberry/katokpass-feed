@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T11:45:22.770053Z",
+ "updatedAt": "2026-12-01T12:15:27.087314Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -120,25 +120,6 @@
    "to": "Шымкент"
   },
   {
-   "id": "0-3750-18",
-   "country": "Вьетнам",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-02",
-   "returnDate": null,
-   "price": 54000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-01T06:11:22Z",
-   "expiresAt": "2026-12-02T06:11:22Z",
-   "sourcePostID": 3750,
-   "seats": 3,
-   "from": "Фукуок",
-   "to": "Костанай"
-  },
-  {
    "id": "0-3794-0",
    "country": "Таиланд",
    "fromCountry": "Казахстан",
@@ -194,6 +175,25 @@
    "seats": 1,
    "from": "Костанай",
    "to": "Фукуок"
+  },
+  {
+   "id": "0-3761-12",
+   "country": "Вьетнам",
+   "fromCountry": "Вьетнам",
+   "toCountry": "Казахстан",
+   "departure": "2026-12-02",
+   "returnDate": null,
+   "price": 82000,
+   "trip": "oneWay",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-01T06:11:22Z",
+   "expiresAt": "2026-12-02T06:11:22Z",
+   "sourcePostID": 3761,
+   "seats": 3,
+   "from": "Фукуок",
+   "to": "Костанай"
   },
   {
    "id": "0-3790-0",
@@ -1374,25 +1374,6 @@
    "to": "Алматы"
   },
   {
-   "id": "0-3750-8",
-   "country": "Вьетнам",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-04",
-   "returnDate": null,
-   "price": 102000,
-   "trip": "oneWay",
-   "airline": "Vietjet",
-   "baggage": "20 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-01T10:18:44Z",
-   "expiresAt": "2026-12-02T10:18:44Z",
-   "sourcePostID": 3750,
-   "seats": 3,
-   "from": "Фукуок",
-   "to": "Астана"
-  },
-  {
    "id": "0-3764-3",
    "country": "Китай",
    "fromCountry": "Китай",
@@ -1428,6 +1409,25 @@
    "sourcePostID": 3755,
    "seats": 6,
    "from": "Пхукет",
+   "to": "Астана"
+  },
+  {
+   "id": "0-3788-4",
+   "country": "Вьетнам",
+   "fromCountry": "Вьетнам",
+   "toCountry": "Казахстан",
+   "departure": "2026-12-04",
+   "returnDate": null,
+   "price": 107000,
+   "trip": "oneWay",
+   "airline": "Sun Phuquoc Airlines",
+   "baggage": "23 + 7 кг",
+   "agency": "",
+   "postedAt": "2026-12-01T10:18:44Z",
+   "expiresAt": "2026-12-02T10:18:44Z",
+   "sourcePostID": 3788,
+   "seats": 3,
+   "from": "Фукуок",
    "to": "Астана"
   },
   {
@@ -2474,25 +2474,6 @@
    "seats": 6,
    "from": "Шарм-эш-Шейх",
    "to": "Шымкент"
-  },
-  {
-   "id": "0-3750-33",
-   "country": "Индия",
-   "fromCountry": "Казахстан",
-   "toCountry": "Индия",
-   "departure": "2026-12-06",
-   "returnDate": null,
-   "price": 76000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-11-30T12:06:52Z",
-   "expiresAt": "2026-12-01T12:06:52Z",
-   "sourcePostID": 3750,
-   "seats": 3,
-   "from": "Астана",
-   "to": "Гоа"
   },
   {
    "id": "0-3763-8",
@@ -3996,25 +3977,6 @@
    "to": "Шарм-эш-Шейх"
   },
   {
-   "id": "0-3750-34",
-   "country": "Индия",
-   "fromCountry": "Казахстан",
-   "toCountry": "Индия",
-   "departure": "2026-12-09",
-   "returnDate": null,
-   "price": 102000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-11-30T12:06:52Z",
-   "expiresAt": "2026-12-01T12:06:52Z",
-   "sourcePostID": 3750,
-   "seats": 5,
-   "from": "Астана",
-   "to": "Гоа"
-  },
-  {
    "id": "0-3769-3",
    "country": "ОАЭ",
    "fromCountry": "Казахстан",
@@ -4965,20 +4927,20 @@
    "to": "Пхукет"
   },
   {
-   "id": "0-3750-27",
+   "id": "0-3776-3",
    "country": "Индия",
    "fromCountry": "Индия",
    "toCountry": "Казахстан",
    "departure": "2026-12-11",
    "returnDate": null,
-   "price": 54000,
+   "price": 68000,
    "trip": "oneWay",
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
    "postedAt": "2026-12-01T07:11:45Z",
    "expiresAt": "2026-12-02T07:11:45Z",
-   "sourcePostID": 3750,
+   "sourcePostID": 3776,
    "seats": 6,
    "from": "Гоа",
    "to": "Алматы"
