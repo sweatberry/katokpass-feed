@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T10:30:36.124587Z",
+ "updatedAt": "2026-12-02T10:45:26.306465Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -348,6 +348,25 @@
    "to": "Дубай"
   },
   {
+   "id": "0-3831-0",
+   "country": "Таиланд",
+   "fromCountry": "Казахстан",
+   "toCountry": "Таиланд",
+   "departure": "2026-12-03",
+   "returnDate": "2026-12-10",
+   "price": 222000,
+   "trip": "roundTrip",
+   "airline": "Чартер",
+   "baggage": "23 + 8 кг",
+   "agency": "",
+   "postedAt": "2026-12-02T10:43:24Z",
+   "expiresAt": "2026-12-03T10:43:24Z",
+   "sourcePostID": 3831,
+   "seats": 1,
+   "from": "Алматы",
+   "to": "Пхукет"
+  },
+  {
    "id": "0-3813-0",
    "country": "ОАЭ",
    "fromCountry": "Казахстан",
@@ -393,25 +412,6 @@
    "departure": "2026-12-03",
    "returnDate": "2026-12-11",
    "price": 265000,
-   "trip": "roundTrip",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-02T05:30:22Z",
-   "expiresAt": "2026-12-03T05:30:22Z",
-   "sourcePostID": 3801,
-   "seats": 1,
-   "from": "Алматы",
-   "to": "Пхукет"
-  },
-  {
-   "id": "0-3801-32",
-   "country": "Таиланд",
-   "fromCountry": "Казахстан",
-   "toCountry": "Таиланд",
-   "departure": "2026-12-03",
-   "returnDate": "2026-12-10",
-   "price": 270000,
    "trip": "roundTrip",
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
