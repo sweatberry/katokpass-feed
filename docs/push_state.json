@@ -532,6 +532,7 @@
   "28",
   "30",
   "39",
+  "41",
   "43",
   "62",
   "70",
@@ -624,6 +625,12 @@
    "seats": null,
    "price": 4000,
    "currency": "$",
+   "alerted": null
+  },
+  "41": {
+   "seats": null,
+   "price": 1250000,
+   "currency": "₸",
    "alerted": null
   }
  }
