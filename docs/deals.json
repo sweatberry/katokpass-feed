@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T07:45:22.102950Z",
+ "updatedAt": "2026-12-03T08:00:34.142439Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -196,20 +196,20 @@
    "to": "Астана"
   },
   {
-   "id": "0-3814-10",
+   "id": "0-3846-11",
    "country": "ОАЭ",
    "fromCountry": "ОАЭ",
    "toCountry": "Казахстан",
    "departure": "2026-12-04",
    "returnDate": null,
-   "price": 115000,
+   "price": 117000,
    "trip": "oneWay",
    "airline": "Air Arabia",
    "baggage": "20 + 7 кг",
    "agency": "",
    "postedAt": "2026-12-03T05:53:14Z",
    "expiresAt": "2026-12-04T05:53:14Z",
-   "sourcePostID": 3814,
+   "sourcePostID": 3846,
    "seats": null,
    "from": "Шарджа",
    "to": "Алматы"
@@ -291,25 +291,6 @@
    "to": "Нячанг"
   },
   {
-   "id": "0-3814-1",
-   "country": "ОАЭ",
-   "fromCountry": "Казахстан",
-   "toCountry": "ОАЭ",
-   "departure": "2026-12-04",
-   "returnDate": null,
-   "price": 152000,
-   "trip": "oneWay",
-   "airline": "Air Arabia",
-   "baggage": "20 + 7 кг",
-   "agency": "",
-   "postedAt": "2026-12-03T05:53:14Z",
-   "expiresAt": "2026-12-04T05:53:14Z",
-   "sourcePostID": 3814,
-   "seats": null,
-   "from": "Алматы",
-   "to": "Шарджа"
-  },
-  {
    "id": "0-3840-0",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
@@ -327,6 +308,25 @@
    "seats": 2,
    "from": "Астана",
    "to": "Фукуок"
+  },
+  {
+   "id": "0-3846-0",
+   "country": "ОАЭ",
+   "fromCountry": "Казахстан",
+   "toCountry": "ОАЭ",
+   "departure": "2026-12-04",
+   "returnDate": null,
+   "price": 164000,
+   "trip": "oneWay",
+   "airline": "Air Arabia",
+   "baggage": "20 + 7 кг",
+   "agency": "",
+   "postedAt": "2026-12-03T05:53:14Z",
+   "expiresAt": "2026-12-04T05:53:14Z",
+   "sourcePostID": 3846,
+   "seats": null,
+   "from": "Алматы",
+   "to": "Шарджа"
   },
   {
    "id": "0-3853-5",
@@ -519,20 +519,20 @@
    "to": "Шарм-эш-Шейх"
   },
   {
-   "id": "0-3814-11",
+   "id": "0-3846-12",
    "country": "ОАЭ",
    "fromCountry": "ОАЭ",
    "toCountry": "Казахстан",
    "departure": "2026-12-05",
    "returnDate": null,
-   "price": 114000,
+   "price": 115000,
    "trip": "oneWay",
    "airline": "Air Arabia",
    "baggage": "20 + 7 кг",
    "agency": "",
    "postedAt": "2026-12-03T05:53:14Z",
    "expiresAt": "2026-12-04T05:53:14Z",
-   "sourcePostID": 3814,
+   "sourcePostID": 3846,
    "seats": null,
    "from": "Шарджа",
    "to": "Алматы"
@@ -2210,25 +2210,6 @@
    "to": "Шарджа"
   },
   {
-   "id": "0-3814-15",
-   "country": "ОАЭ",
-   "fromCountry": "ОАЭ",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-09",
-   "returnDate": null,
-   "price": 128000,
-   "trip": "oneWay",
-   "airline": "Air Arabia",
-   "baggage": "20 + 7 кг",
-   "agency": "",
-   "postedAt": "2026-12-03T05:53:14Z",
-   "expiresAt": "2026-12-04T05:53:14Z",
-   "sourcePostID": 3814,
-   "seats": null,
-   "from": "Шарджа",
-   "to": "Алматы"
-  },
-  {
    "id": "0-3825-4",
    "country": "Египет",
    "fromCountry": "Египет",
@@ -2264,6 +2245,25 @@
    "sourcePostID": 3853,
    "seats": 1,
    "from": "Мале",
+   "to": "Алматы"
+  },
+  {
+   "id": "0-3846-16",
+   "country": "ОАЭ",
+   "fromCountry": "ОАЭ",
+   "toCountry": "Казахстан",
+   "departure": "2026-12-09",
+   "returnDate": null,
+   "price": 133000,
+   "trip": "oneWay",
+   "airline": "Air Arabia",
+   "baggage": "20 + 7 кг",
+   "agency": "",
+   "postedAt": "2026-12-03T05:53:14Z",
+   "expiresAt": "2026-12-04T05:53:14Z",
+   "sourcePostID": 3846,
+   "seats": null,
+   "from": "Шарджа",
    "to": "Алматы"
   },
   {
