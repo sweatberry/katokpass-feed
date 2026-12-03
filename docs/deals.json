@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T11:15:21.581696Z",
+ "updatedAt": "2026-12-03T12:00:37.369931Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -82,20 +82,20 @@
    "to": "Алматы"
   },
   {
-   "id": "0-3832-3",
+   "id": "0-3841-5",
    "country": "Вьетнам",
    "fromCountry": "Вьетнам",
    "toCountry": "Казахстан",
    "departure": "2026-12-04",
    "returnDate": null,
-   "price": 54000,
+   "price": 56000,
    "trip": "oneWay",
    "airline": "Чартер",
-   "baggage": "уточняйте",
+   "baggage": "23 + 8 кг",
    "agency": "",
    "postedAt": "2026-12-03T05:04:28Z",
    "expiresAt": "2026-12-04T05:04:28Z",
-   "sourcePostID": 3832,
+   "sourcePostID": 3841,
    "seats": 2,
    "from": "Фукуок",
    "to": "Алматы"
