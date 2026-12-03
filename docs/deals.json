@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T10:15:25.196823Z",
+ "updatedAt": "2026-12-03T10:30:29.094395Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -6124,20 +6124,20 @@
    "to": "Санья"
   },
   {
-   "id": "0-3841-16",
+   "id": "0-3878-1",
    "country": "Вьетнам",
    "fromCountry": "Вьетнам",
    "toCountry": "Казахстан",
    "departure": "2026-12-17",
    "returnDate": null,
-   "price": 121000,
+   "price": 116000,
    "trip": "oneWay",
-   "airline": "Sun Phuquoc Airlines",
-   "baggage": "23 + 7 кг",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-03T05:04:28Z",
-   "expiresAt": "2026-12-04T05:04:28Z",
-   "sourcePostID": 3841,
+   "postedAt": "2026-12-03T10:22:06Z",
+   "expiresAt": "2026-12-04T10:22:06Z",
+   "sourcePostID": 3878,
    "seats": null,
    "from": "Фукуок",
    "to": "Алматы"
@@ -6371,20 +6371,20 @@
    "to": "Алматы"
   },
   {
-   "id": "0-3839-8",
+   "id": "0-3878-0",
    "country": "Вьетнам",
    "fromCountry": "Вьетнам",
    "toCountry": "Казахстан",
    "departure": "2026-12-18",
    "returnDate": null,
-   "price": 146000,
+   "price": 141000,
    "trip": "oneWay",
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-03T05:04:06Z",
-   "expiresAt": "2026-12-04T05:04:06Z",
-   "sourcePostID": 3839,
+   "postedAt": "2026-12-03T10:22:06Z",
+   "expiresAt": "2026-12-04T10:22:06Z",
+   "sourcePostID": 3878,
    "seats": null,
    "from": "Нячанг",
    "to": "Алматы"
