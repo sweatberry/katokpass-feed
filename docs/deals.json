@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T10:45:27.687602Z",
+ "updatedAt": "2026-12-04T11:00:34.462984Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -283,10 +283,10 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-04T06:13:16Z",
-   "expiresAt": "2026-12-05T06:13:16Z",
+   "postedAt": "2026-12-04T10:52:25Z",
+   "expiresAt": "2026-12-05T10:52:25Z",
    "sourcePostID": 3905,
-   "seats": 2,
+   "seats": 1,
    "from": "Алматы",
    "to": "Пхукет"
   },
@@ -403,6 +403,25 @@
    "seats": 2,
    "from": "Алматы",
    "to": "Фукуок"
+  },
+  {
+   "id": "0-3935-0",
+   "country": "Таиланд",
+   "fromCountry": "Казахстан",
+   "toCountry": "Таиланд",
+   "departure": "2026-12-05",
+   "returnDate": "2026-12-16",
+   "price": 219000,
+   "trip": "roundTrip",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-04T10:52:37Z",
+   "expiresAt": "2026-12-05T10:52:37Z",
+   "sourcePostID": 3935,
+   "seats": 5,
+   "from": "Астана",
+   "to": "Пхукет"
   },
   {
    "id": "0-3899-0",
@@ -2875,6 +2894,25 @@
    "to": "Фукуок"
   },
   {
+   "id": "0-3935-1",
+   "country": "Таиланд",
+   "fromCountry": "Казахстан",
+   "toCountry": "Таиланд",
+   "departure": "2026-12-09",
+   "returnDate": "2026-12-16",
+   "price": 298000,
+   "trip": "roundTrip",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-04T10:52:37Z",
+   "expiresAt": "2026-12-05T10:52:37Z",
+   "sourcePostID": 3935,
+   "seats": null,
+   "from": "Астана",
+   "to": "Пхукет"
+  },
+  {
    "id": "0-3885-34",
    "country": "Таиланд",
    "fromCountry": "Казахстан",
@@ -2911,25 +2949,6 @@
    "seats": 2,
    "from": "Астана",
    "to": "Фукуок"
-  },
-  {
-   "id": "0-3886-18",
-   "country": "Таиланд",
-   "fromCountry": "Казахстан",
-   "toCountry": "Таиланд",
-   "departure": "2026-12-09",
-   "returnDate": "2026-12-16",
-   "price": 326000,
-   "trip": "roundTrip",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-04T04:58:35Z",
-   "expiresAt": "2026-12-05T04:58:35Z",
-   "sourcePostID": 3886,
-   "seats": null,
-   "from": "Астана",
-   "to": "Пхукет"
   },
   {
    "id": "0-3886-17",
