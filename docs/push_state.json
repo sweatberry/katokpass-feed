@@ -548,6 +548,7 @@
  "seenTours": [
   "108",
   "122",
+  "126",
   "17",
   "25",
   "28",
@@ -651,6 +652,12 @@
   "41": {
    "seats": null,
    "price": 1250000,
+   "currency": "₸",
+   "alerted": null
+  },
+  "126": {
+   "seats": null,
+   "price": 890000,
    "currency": "₸",
    "alerted": null
   }
