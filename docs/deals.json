@@ -1,10 +1,29 @@
 {
- "updatedAt": "2026-12-04T10:30:26.465859Z",
+ "updatedAt": "2026-12-04T10:45:27.687602Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
  },
  "deals": [
+  {
+   "id": "0-3933-0",
+   "country": "Египет",
+   "fromCountry": "Казахстан",
+   "toCountry": "Египет",
+   "departure": "2026-12-05",
+   "returnDate": null,
+   "price": 36000,
+   "trip": "oneWay",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-04T10:33:36Z",
+   "expiresAt": "2026-12-05T10:33:36Z",
+   "sourcePostID": 3933,
+   "seats": 6,
+   "from": "Костанай",
+   "to": "Шарм-эш-Шейх"
+  },
   {
    "id": "0-3922-0",
    "country": "Египет",
@@ -61,25 +80,6 @@
    "seats": 1,
    "from": "Шарм-эш-Шейх",
    "to": "Астана"
-  },
-  {
-   "id": "0-3924-11",
-   "country": "Египет",
-   "fromCountry": "Казахстан",
-   "toCountry": "Египет",
-   "departure": "2026-12-05",
-   "returnDate": null,
-   "price": 54000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-04T07:52:05Z",
-   "expiresAt": "2026-12-05T07:52:05Z",
-   "sourcePostID": 3924,
-   "seats": 6,
-   "from": "Костанай",
-   "to": "Шарм-эш-Шейх"
   },
   {
    "id": "0-3917-7",
@@ -690,6 +690,25 @@
    "to": "Астана"
   },
   {
+   "id": "0-3932-0",
+   "country": "Китай",
+   "fromCountry": "Казахстан",
+   "toCountry": "Китай",
+   "departure": "2026-12-06",
+   "returnDate": null,
+   "price": 102000,
+   "trip": "oneWay",
+   "airline": "Чартер",
+   "baggage": "23 + 8 кг",
+   "agency": "",
+   "postedAt": "2026-12-04T10:33:26Z",
+   "expiresAt": "2026-12-05T10:33:26Z",
+   "sourcePostID": 3932,
+   "seats": null,
+   "from": "Астана",
+   "to": "Санья"
+  },
+  {
    "id": "0-3885-11",
    "country": "Таиланд",
    "fromCountry": "Таиланд",
@@ -764,25 +783,6 @@
    "seats": null,
    "from": "Алматы",
    "to": "Шарм-эш-Шейх"
-  },
-  {
-   "id": "0-3894-0",
-   "country": "Китай",
-   "fromCountry": "Казахстан",
-   "toCountry": "Китай",
-   "departure": "2026-12-06",
-   "returnDate": null,
-   "price": 151000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-04T05:39:01Z",
-   "expiresAt": "2026-12-05T05:39:01Z",
-   "sourcePostID": 3894,
-   "seats": null,
-   "from": "Астана",
-   "to": "Санья"
   },
   {
    "id": "0-3889-0",
