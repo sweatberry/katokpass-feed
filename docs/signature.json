@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T19:00:38.862255Z",
+ "updatedAt": "2026-12-04T19:00:41.019528Z",
  "tours": [
   {
    "id": "30",
@@ -130,9 +130,9 @@
     },
     {
      "route": "Бангкок — Паттайя",
-     "departure": "2026-12-04",
+     "departure": "2027-12-04",
      "returnDate": "2026-12-10",
-     "nights": 6,
+     "nights": -359,
      "datesNote": null,
      "explicitYear": false,
      "priceFrom": 1590000,
