@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T11:00:34.462984Z",
+ "updatedAt": "2026-12-04T11:15:27.686606Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -1146,20 +1146,20 @@
    "to": "Алматы"
   },
   {
-   "id": "0-3880-4",
+   "id": "0-3924-0",
    "country": "Египет",
    "fromCountry": "Казахстан",
    "toCountry": "Египет",
    "departure": "2026-12-07",
    "returnDate": null,
-   "price": 82000,
+   "price": 83000,
    "trip": "oneWay",
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
    "postedAt": "2026-12-04T07:52:05Z",
    "expiresAt": "2026-12-05T07:52:05Z",
-   "sourcePostID": 3880,
+   "sourcePostID": 3924,
    "seats": 8,
    "from": "Шымкент",
    "to": "Шарм-эш-Шейх"
@@ -2321,25 +2321,6 @@
    "sourcePostID": 3881,
    "seats": 4,
    "from": "Анталия",
-   "to": "Алматы"
-  },
-  {
-   "id": "0-3880-3",
-   "country": "Египет",
-   "fromCountry": "Египет",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-09",
-   "returnDate": null,
-   "price": 82000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-03T11:01:31Z",
-   "expiresAt": "2026-12-04T11:01:31Z",
-   "sourcePostID": 3880,
-   "seats": 1,
-   "from": "Шарм-эш-Шейх",
    "to": "Алматы"
   },
   {
