@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T05:00:31.044556Z",
+ "updatedAt": "2026-12-05T05:15:21.064111Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -2267,25 +2267,6 @@
    "to": "Дубай"
   },
   {
-   "id": "0-3892-6",
-   "country": "Вьетнам",
-   "fromCountry": "Казахстан",
-   "toCountry": "Вьетнам",
-   "departure": "2026-12-10",
-   "returnDate": "2026-12-20",
-   "price": 254000,
-   "trip": "roundTrip",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-04T05:02:48Z",
-   "expiresAt": "2026-12-05T05:02:48Z",
-   "sourcePostID": 3892,
-   "seats": 1,
-   "from": "Шымкент",
-   "to": "Фукуок"
-  },
-  {
    "id": "0-3894-8",
    "country": "Китай",
    "fromCountry": "Казахстан",
@@ -3065,25 +3046,6 @@
    "to": "Шарджа"
   },
   {
-   "id": "0-3892-3",
-   "country": "Вьетнам",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-13",
-   "returnDate": null,
-   "price": 126000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-04T05:02:48Z",
-   "expiresAt": "2026-12-05T05:02:48Z",
-   "sourcePostID": 3892,
-   "seats": 8,
-   "from": "Фукуок",
-   "to": "Шымкент"
-  },
-  {
    "id": "0-3900-5",
    "country": "ОАЭ",
    "fromCountry": "Казахстан",
@@ -3329,25 +3291,6 @@
    "seats": 2,
    "from": "Астана",
    "to": "Дубай"
-  },
-  {
-   "id": "0-3892-12",
-   "country": "Вьетнам",
-   "fromCountry": "Казахстан",
-   "toCountry": "Вьетнам",
-   "departure": "2026-12-13",
-   "returnDate": "2026-12-23",
-   "price": 254000,
-   "trip": "roundTrip",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-04T05:02:48Z",
-   "expiresAt": "2026-12-05T05:02:48Z",
-   "sourcePostID": 3892,
-   "seats": null,
-   "from": "Костанай",
-   "to": "Фукуок"
   },
   {
    "id": "0-3894-9",
@@ -3612,25 +3555,6 @@
    "expiresAt": "2026-12-05T07:31:19Z",
    "sourcePostID": 3917,
    "seats": 1,
-   "from": "Шымкент",
-   "to": "Фукуок"
-  },
-  {
-   "id": "0-3892-8",
-   "country": "Вьетнам",
-   "fromCountry": "Казахстан",
-   "toCountry": "Вьетнам",
-   "departure": "2026-12-14",
-   "returnDate": "2026-12-23",
-   "price": 355000,
-   "trip": "roundTrip",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-04T05:02:48Z",
-   "expiresAt": "2026-12-05T05:02:48Z",
-   "sourcePostID": 3892,
-   "seats": 2,
    "from": "Шымкент",
    "to": "Фукуок"
   },
@@ -4129,25 +4053,6 @@
    "to": "Санья"
   },
   {
-   "id": "0-3892-10",
-   "country": "Вьетнам",
-   "fromCountry": "Казахстан",
-   "toCountry": "Вьетнам",
-   "departure": "2026-12-16",
-   "returnDate": null,
-   "price": 224000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-04T05:02:48Z",
-   "expiresAt": "2026-12-05T05:02:48Z",
-   "sourcePostID": 3892,
-   "seats": 2,
-   "from": "Актобе",
-   "to": "Фукуок"
-  },
-  {
    "id": "0-3923-10",
    "country": "Египет",
    "fromCountry": "Казахстан",
@@ -4374,25 +4279,6 @@
    "seats": null,
    "from": "Астана",
    "to": "Дубай"
-  },
-  {
-   "id": "0-3892-9",
-   "country": "Вьетнам",
-   "fromCountry": "Казахстан",
-   "toCountry": "Вьетнам",
-   "departure": "2026-12-17",
-   "returnDate": "2026-12-27",
-   "price": 355000,
-   "trip": "roundTrip",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-04T05:02:48Z",
-   "expiresAt": "2026-12-05T05:02:48Z",
-   "sourcePostID": 3892,
-   "seats": null,
-   "from": "Шымкент",
-   "to": "Фукуок"
   },
   {
    "id": "0-3894-12",
@@ -5210,25 +5096,6 @@
    "seats": null,
    "from": "Астана",
    "to": "Санья"
-  },
-  {
-   "id": "0-3892-13",
-   "country": "Вьетнам",
-   "fromCountry": "Казахстан",
-   "toCountry": "Вьетнам",
-   "departure": "2026-12-23",
-   "returnDate": "2027-01-02",
-   "price": 369000,
-   "trip": "roundTrip",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-04T05:02:48Z",
-   "expiresAt": "2026-12-05T05:02:48Z",
-   "sourcePostID": 3892,
-   "seats": null,
-   "from": "Костанай",
-   "to": "Фукуок"
   },
   {
    "id": "0-3893-29",
