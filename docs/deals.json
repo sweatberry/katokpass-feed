@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T09:30:27.653929Z",
+ "updatedAt": "2026-12-05T09:45:18.504960Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -289,6 +289,25 @@
    "seats": 5,
    "from": "Алматы",
    "to": "Фукуок"
+  },
+  {
+   "id": "0-3960-1",
+   "country": "Саудовская Аравия",
+   "fromCountry": "Казахстан",
+   "toCountry": "Саудовская Аравия",
+   "departure": "2026-12-06",
+   "returnDate": "2026-12-13",
+   "price": 330000,
+   "trip": "roundTrip",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-05T09:30:38Z",
+   "expiresAt": "2026-12-06T09:30:38Z",
+   "sourcePostID": 3960,
+   "seats": null,
+   "from": "Актау",
+   "to": "Джидда"
   },
   {
    "id": "0-3939-52",
@@ -5437,6 +5456,25 @@
    "sourcePostID": 3959,
    "seats": null,
    "from": "Мале",
+   "to": "Алматы"
+  },
+  {
+   "id": "0-3960-0",
+   "country": "Саудовская Аравия",
+   "fromCountry": "Саудовская Аравия",
+   "toCountry": "Казахстан",
+   "departure": "2026-12-31",
+   "returnDate": null,
+   "price": 129000,
+   "trip": "oneWay",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-05T09:30:38Z",
+   "expiresAt": "2026-12-06T09:30:38Z",
+   "sourcePostID": 3960,
+   "seats": null,
+   "from": "Медина",
    "to": "Алматы"
   },
   {
