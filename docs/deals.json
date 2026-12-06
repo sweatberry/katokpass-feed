@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T08:45:23.612315Z",
+ "updatedAt": "2026-12-06T09:15:31.034039Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -6143,25 +6143,6 @@
    "to": "Пхукет"
   },
   {
-   "id": "0-3957-11",
-   "country": "Индия",
-   "fromCountry": "Казахстан",
-   "toCountry": "Индия",
-   "departure": "2026-12-21",
-   "returnDate": "2026-12-28",
-   "price": 186000,
-   "trip": "roundTrip",
-   "airline": "Чартер",
-   "baggage": "уточняйте",
-   "agency": "",
-   "postedAt": "2026-12-06T06:55:30Z",
-   "expiresAt": "2026-12-07T06:55:30Z",
-   "sourcePostID": 3957,
-   "seats": 2,
-   "from": "Алматы",
-   "to": "Гоа"
-  },
-  {
    "id": "0-3980-12",
    "country": "Вьетнам",
    "fromCountry": "Вьетнам",
@@ -6179,6 +6160,25 @@
    "seats": 1,
    "from": "Фукуок",
    "to": "Астана"
+  },
+  {
+   "id": "0-3991-11",
+   "country": "Индия",
+   "fromCountry": "Казахстан",
+   "toCountry": "Индия",
+   "departure": "2026-12-21",
+   "returnDate": "2026-12-28",
+   "price": 220000,
+   "trip": "roundTrip",
+   "airline": "Чартер",
+   "baggage": "уточняйте",
+   "agency": "",
+   "postedAt": "2026-12-06T06:55:30Z",
+   "expiresAt": "2026-12-07T06:55:30Z",
+   "sourcePostID": 3991,
+   "seats": 2,
+   "from": "Алматы",
+   "to": "Гоа"
   },
   {
    "id": "0-3969-17",
@@ -6808,20 +6808,20 @@
    "to": "Прага"
   },
   {
-   "id": "0-3957-12",
+   "id": "0-3991-12",
    "country": "Индия",
    "fromCountry": "Казахстан",
    "toCountry": "Индия",
    "departure": "2026-12-24",
    "returnDate": "2026-12-31",
-   "price": 183000,
+   "price": 184000,
    "trip": "roundTrip",
    "airline": "Чартер",
    "baggage": "уточняйте",
    "agency": "",
    "postedAt": "2026-12-06T06:55:30Z",
    "expiresAt": "2026-12-07T06:55:30Z",
-   "sourcePostID": 3957,
+   "sourcePostID": 3991,
    "seats": null,
    "from": "Алматы",
    "to": "Гоа"
@@ -8081,20 +8081,20 @@
    "to": "Санья"
   },
   {
-   "id": "0-3957-14",
+   "id": "0-3991-14",
    "country": "Индия",
    "fromCountry": "Казахстан",
    "toCountry": "Индия",
    "departure": "2026-12-31",
    "returnDate": "2027-01-07",
-   "price": 498000,
+   "price": 499000,
    "trip": "roundTrip",
    "airline": "Чартер",
    "baggage": "уточняйте",
    "agency": "",
    "postedAt": "2026-12-06T06:55:30Z",
    "expiresAt": "2026-12-07T06:55:30Z",
-   "sourcePostID": 3957,
+   "sourcePostID": 3991,
    "seats": null,
    "from": "Алматы",
    "to": "Гоа"
