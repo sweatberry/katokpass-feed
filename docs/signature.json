@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T19:00:41.019528Z",
+ "updatedAt": "2026-12-07T19:00:37.371680Z",
  "tours": [
   {
    "id": "30",
@@ -121,8 +121,8 @@
     {
      "route": "Бангкок",
      "departure": "2027-12-03",
-     "returnDate": "2026-12-07",
-     "nights": -361,
+     "returnDate": "2027-12-07",
+     "nights": 4,
      "datesNote": null,
      "explicitYear": false,
      "priceFrom": 1290000,
@@ -1204,8 +1204,8 @@
    "summary": "Ну всё, теперь никаких секретов 🔥 Организаторы наконец раскрыли последнего хедлайнера концертной программы - Jennifer Lopez! 4 декабря после пятничных заездов на сцену выйдет J.Lo . On The Floor, Let’s Get Loud, Jenny from the Block - кажется, этот вечер мы запомним надолго 💃",
    "description": "Теперь лайнап нашего F1-уикенда собран полностью: Jennifer Lopez, Imagine Dragons, The Chainsmokers, The Script, Lewis Capaldi, Kings of Leon и Alex Warren. А между концертами - финал сезона Formula 1, ревущие болиды, трибуны Yas Marina и несколько дней в Абу-Даби. Многие в прошлом году летели с нами ради концертов, а вернулись уже фанатами Формулы-1 🏎",
    "departure": "2027-12-02",
-   "returnDate": "2026-12-07",
-   "nights": -360,
+   "returnDate": "2027-12-07",
+   "nights": 5,
    "datesNote": null,
    "explicitYear": false,
    "priceFrom": 1250000,
@@ -1272,8 +1272,8 @@
    "summary": "В декабре летим в ОАЭ на концерт Imagine Dragons! Услышим вживую легендарные Believer, Radioactive, Thunder, Demons и другие хиты, под которые выросло целое поколение. Нас ждёт одно из самых ярких музыкальных событий этой зимы! 🎸",
    "description": "Но одним концертом не ограничимся! Погуляем по Дубай, увидим знаменитый Burj Khalifa, отдохнём на пляжах Персидского залива и посетим футуристический музей teamLab Phenomena и Лувр Абу-Даби. А желающие смогут отправиться на сафари по пустыне, полетать на вертолёте или даже прыгнуть с парашютом! 🚁\n\nХочешь услышать Imagine Dragons вживую и провести несколько дней в солнечных Эмиратах? Летим с нами! ✈",
    "departure": "2027-12-03",
-   "returnDate": "2026-12-07",
-   "nights": -361,
+   "returnDate": "2027-12-07",
+   "nights": 4,
    "datesNote": null,
    "explicitYear": false,
    "priceFrom": 890000,
