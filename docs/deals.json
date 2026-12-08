@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T07:15:22.361699Z",
+ "updatedAt": "2026-12-08T07:30:26.434425Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -7986,7 +7986,7 @@
    "to": "Санья"
   },
   {
-   "id": "0-4061-55",
+   "id": "0-4092-0",
    "country": "Шри-Ланка",
    "fromCountry": "Шри-Ланка",
    "toCountry": "Казахстан",
@@ -7997,9 +7997,9 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-07T12:35:10Z",
-   "expiresAt": "2026-12-08T12:35:10Z",
-   "sourcePostID": 4061,
+   "postedAt": "2026-12-08T07:19:29Z",
+   "expiresAt": "2026-12-09T07:19:29Z",
+   "sourcePostID": 4092,
    "seats": null,
    "from": "Коломбо",
    "to": "Алматы"
@@ -8784,7 +8784,7 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4061-56",
+   "id": "0-4092-2",
    "country": "Шри-Ланка",
    "fromCountry": "Шри-Ланка",
    "toCountry": "Казахстан",
@@ -8795,9 +8795,9 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-07T12:35:10Z",
-   "expiresAt": "2026-12-08T12:35:10Z",
-   "sourcePostID": 4061,
+   "postedAt": "2026-12-08T07:19:29Z",
+   "expiresAt": "2026-12-09T07:19:29Z",
+   "sourcePostID": 4092,
    "seats": null,
    "from": "Коломбо",
    "to": "Алматы"
