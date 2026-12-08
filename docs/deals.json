@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T11:00:36.712941Z",
+ "updatedAt": "2026-12-08T11:30:30.366672Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -747,6 +747,25 @@
    "to": "Алматы"
   },
   {
+   "id": "0-4112-0",
+   "country": "Вьетнам",
+   "fromCountry": "Вьетнам",
+   "toCountry": "Казахстан",
+   "departure": "2026-12-10",
+   "returnDate": null,
+   "price": 79000,
+   "trip": "oneWay",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-08T11:18:07Z",
+   "expiresAt": "2026-12-09T11:18:07Z",
+   "sourcePostID": 4112,
+   "seats": 9,
+   "from": "Фукуок",
+   "to": "Астана"
+  },
+  {
    "id": "0-4090-0",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
@@ -777,31 +796,12 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-08T07:52:10Z",
-   "expiresAt": "2026-12-09T07:52:10Z",
+   "postedAt": "2026-12-08T11:18:07Z",
+   "expiresAt": "2026-12-09T11:18:07Z",
    "sourcePostID": 4083,
    "seats": 1,
    "from": "Пхукет",
    "to": "Алматы"
-  },
-  {
-   "id": "0-4106-1",
-   "country": "Вьетнам",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-10",
-   "returnDate": null,
-   "price": 106000,
-   "trip": "oneWay",
-   "airline": "Sun Phuquoc Airlines",
-   "baggage": "23 + 7 кг",
-   "agency": "",
-   "postedAt": "2026-12-08T10:58:54Z",
-   "expiresAt": "2026-12-09T10:58:54Z",
-   "sourcePostID": 4106,
-   "seats": 1,
-   "from": "Фукуок",
-   "to": "Астана"
   },
   {
    "id": "0-4087-0",
@@ -1393,6 +1393,25 @@
    "to": "Алматы"
   },
   {
+   "id": "0-4112-1",
+   "country": "Вьетнам",
+   "fromCountry": "Вьетнам",
+   "toCountry": "Казахстан",
+   "departure": "2026-12-11",
+   "returnDate": null,
+   "price": 79000,
+   "trip": "oneWay",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-08T11:18:07Z",
+   "expiresAt": "2026-12-09T11:18:07Z",
+   "sourcePostID": 4112,
+   "seats": 1,
+   "from": "Фукуок",
+   "to": "Астана"
+  },
+  {
    "id": "0-4074-2",
    "country": "Китай",
    "fromCountry": "Китай",
@@ -1448,25 +1467,6 @@
    "seats": 8,
    "from": "Анталия",
    "to": "Алматы"
-  },
-  {
-   "id": "0-4082-1",
-   "country": "Вьетнам",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-11",
-   "returnDate": null,
-   "price": 95000,
-   "trip": "oneWay",
-   "airline": "Vietjet",
-   "baggage": "20 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-08T06:25:13Z",
-   "expiresAt": "2026-12-09T06:25:13Z",
-   "sourcePostID": 4082,
-   "seats": 1,
-   "from": "Фукуок",
-   "to": "Астана"
   },
   {
    "id": "0-4098-8",
