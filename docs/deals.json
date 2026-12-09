@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T11:15:30.545572Z",
+ "updatedAt": "2026-12-09T11:30:36.490520Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -61,25 +61,6 @@
    "seats": null,
    "from": "Алматы",
    "to": "Фукуок"
-  },
-  {
-   "id": "0-4112-2",
-   "country": "Таиланд",
-   "fromCountry": "Таиланд",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-10",
-   "returnDate": null,
-   "price": 151000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-08T11:18:07Z",
-   "expiresAt": "2026-12-09T11:18:07Z",
-   "sourcePostID": 4112,
-   "seats": 1,
-   "from": "Пхукет",
-   "to": "Алматы"
   },
   {
    "id": "0-4117-0",
