@@ -1,63 +1,6 @@
 {
  "day": "2026-12-09",
  "seenDeals": [
-  "0-4070-1",
-  "0-4070-10",
-  "0-4070-11",
-  "0-4070-12",
-  "0-4070-17",
-  "0-4070-2",
-  "0-4070-23",
-  "0-4070-24",
-  "0-4070-25",
-  "0-4070-26",
-  "0-4070-27",
-  "0-4070-29",
-  "0-4070-30",
-  "0-4070-31",
-  "0-4070-32",
-  "0-4070-33",
-  "0-4070-9",
-  "0-4071-10",
-  "0-4071-11",
-  "0-4071-13",
-  "0-4071-14",
-  "0-4071-20",
-  "0-4071-22",
-  "0-4071-27",
-  "0-4071-28",
-  "0-4071-29",
-  "0-4071-30",
-  "0-4071-31",
-  "0-4071-32",
-  "0-4071-37",
-  "0-4071-42",
-  "0-4071-43",
-  "0-4071-45",
-  "0-4071-46",
-  "0-4071-48",
-  "0-4071-49",
-  "0-4071-50",
-  "0-4071-52",
-  "0-4071-54",
-  "0-4071-55",
-  "0-4071-56",
-  "0-4071-58",
-  "0-4071-59",
-  "0-4071-61",
-  "0-4071-62",
-  "0-4071-63",
-  "0-4071-8",
-  "0-4071-9",
-  "0-4072-10",
-  "0-4072-11",
-  "0-4072-12",
-  "0-4072-3",
-  "0-4072-4",
-  "0-4072-6",
-  "0-4072-7",
-  "0-4072-8",
-  "0-4072-9",
   "0-4073-12",
   "0-4073-13",
   "0-4073-14",
@@ -235,6 +178,7 @@
   "0-4082-0",
   "0-4082-2",
   "0-4082-3",
+  "0-4082-4",
   "0-4082-5",
   "0-4082-6",
   "0-4083-0",
@@ -342,6 +286,7 @@
   "0-4106-16",
   "0-4106-2",
   "0-4106-20",
+  "0-4106-21",
   "0-4106-22",
   "0-4106-23",
   "0-4106-24",
@@ -362,6 +307,7 @@
   "0-4114-2",
   "0-4114-21",
   "0-4114-22",
+  "0-4114-23",
   "0-4114-24",
   "0-4114-25",
   "0-4114-27",
@@ -418,7 +364,548 @@
   "9",
   "97"
  ],
- "topics": {},
+ "topics": {
+  "f_bcf476bc70ead3d27ca5ea7d": {
+   "instant": true
+  },
+  "f_89ac5f85a21e238e4c6c88ee": {
+   "held": [
+    "0-4114-23"
+   ],
+   "lang": "ru"
+  },
+  "f_35f6233edf7be1fc2c266479": {
+   "instant": true
+  },
+  "f_a4c8fe1d574885544d150458": {
+   "held": [
+    "0-4114-23"
+   ],
+   "lang": "kk"
+  },
+  "f_230dc2cc52b7700b42555491": {
+   "instant": true
+  },
+  "f_87f83e0fd70d14d50ac52b34": {
+   "held": [
+    "0-4114-23"
+   ],
+   "lang": "ru"
+  },
+  "f_83ea37d6bc8712b08dde8cac": {
+   "instant": true
+  },
+  "f_35e0fceced377b9d8705884c": {
+   "held": [
+    "0-4114-23"
+   ],
+   "lang": "kk"
+  },
+  "f_c1d2476037217a804e80f2ba": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_1a71f7e828e311ce58dec9e2": {
+   "held": [
+    "0-4114-23",
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_5e888e7b4cb3a26c2358f532": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_4d6f9dffd140240eb7efb2e6": {
+   "held": [
+    "0-4114-23",
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_f25e50b2b84baa74d677cc80": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_0baffa5c46e4c52708b7002d": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_3894a1ae7aa0160a1817452d": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_d776c0ef948492afd572a850": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_1c0bfc3cf126199428da844a": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_410e09bdcb522654a782e828": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_e9153c7231eeb9aa79b4297a": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_bc06db3add015f6d87e7bdf3": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_a9ab9dd33ae11301ddd3c668": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_202fdde1cfd91a913273dbf0": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_2008f1055943ef14e5041572": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_79a5c611ab34557ba46415e7": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_050d2b40b794a9a64c5ee62a": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_cd629c6e6e2a26642fa952f4": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_1cfc089fc5b2f18b52df6ef2": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_867bd6a1120fe24771ceb84e": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_5ff9b5312598e00ed2c13ec3": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_68bc03bfa9616410f2378f14": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_6e0976ea2ade5525fe5cf6d3": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_771505daabab08f170ef3ec5": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_a621f2971563fac123821533": {
+   "instant": true
+  },
+  "f_94fc8520daeba7d10c96e422": {
+   "held": [
+    "0-4114-23"
+   ],
+   "lang": "ru"
+  },
+  "f_c85fe0e0cd759953c9aa7f98": {
+   "instant": true
+  },
+  "f_49b6f3ae6fef402a3183d4e7": {
+   "held": [
+    "0-4114-23"
+   ],
+   "lang": "kk"
+  },
+  "f_3b9ea67d6375e80e7009ee8b": {
+   "instant": true
+  },
+  "f_27d40faacb806b2578653dc4": {
+   "held": [
+    "0-4114-23"
+   ],
+   "lang": "ru"
+  },
+  "f_8cd336744d3891819b35cca8": {
+   "instant": true
+  },
+  "f_637c8810c9fbf7cce5d3a318": {
+   "held": [
+    "0-4114-23"
+   ],
+   "lang": "kk"
+  },
+  "f_b3105fc90d5cb08a8aabe618": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_8113e230f50df0b07475fd45": {
+   "held": [
+    "0-4114-23",
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_a79510bc19c94b9be25c3d4b": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_4fbde59eb2772a000dcb6a91": {
+   "held": [
+    "0-4114-23",
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_491d23fa7089ce4741412b06": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_6a902929247aaed4bda2c35d": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_f46d5eb3ea01091327048a7c": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_cbafe398799010e94b758bc2": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_3f6cf90c9b76c51fb4c4f90b": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_4de89678dc79e1080457f139": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_ff8319262d9c748172be849e": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_00285921ceb86e830ebbbb00": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_fb5819df0cc95051d3452e64": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_14bd2a187d10390291f56aa4": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_aaf838c0c79b59938200cfeb": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_879f01a6f1b2424c4c5ed5ad": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_d4e3ca093fdc7963dd595333": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_ff775caf6cd43cb953b3d207": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_7328a5a4fa264054927e3ddc": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_bcc701a0fcba7af0bc37a93f": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_650f3de8705082e30c4f134e": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_f2dab72fc39b496e7724b5bc": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "ru"
+  },
+  "f_9c10800bfafd75005d3e0ab4": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_df572e5c10ba157261eb0b65": {
+   "instant": true,
+   "held": [
+    "0-4082-4"
+   ],
+   "lang": "kk"
+  },
+  "f_c97e5ded7029ff2bb10f65c4": {
+   "instant": true
+  },
+  "f_c6afb96861e4f0f03899049f": {
+   "held": [
+    "0-4106-21"
+   ],
+   "lang": "ru"
+  },
+  "f_754fcada54a9d7a63e9b86f2": {
+   "instant": true
+  },
+  "f_f3b74941b279eed7ba124386": {
+   "held": [
+    "0-4106-21"
+   ],
+   "lang": "kk"
+  },
+  "f_1a78ab7ba6ac9ae520c76549": {
+   "instant": true
+  },
+  "f_80f78703e616740518084b35": {
+   "held": [
+    "0-4106-21"
+   ],
+   "lang": "ru"
+  },
+  "f_bf0a0651aaf3dc9cab3ec45f": {
+   "instant": true
+  },
+  "f_3b05656dffc6ad77f75e4670": {
+   "held": [
+    "0-4106-21"
+   ],
+   "lang": "kk"
+  },
+  "f_157a625890a06eee027d9532": {
+   "instant": true
+  },
+  "f_a3daa9da4e9596859c094815": {
+   "held": [
+    "0-4106-21"
+   ],
+   "lang": "ru"
+  },
+  "f_297a531e68c1d20e5e4728f1": {
+   "instant": true
+  },
+  "f_afa90963010837fc838286a5": {
+   "held": [
+    "0-4106-21"
+   ],
+   "lang": "kk"
+  },
+  "f_c6772b4475bf72d183a4fd9b": {
+   "instant": true
+  },
+  "f_49387a9c668518a6a7fa3936": {
+   "instant": true
+  },
+  "f_e8dc6840aa45f2b89828ce03": {
+   "instant": true
+  },
+  "f_18a3b8653b36f97265084f05": {
+   "instant": true
+  },
+  "f_b9dc9dbc8e3d89e6a65db827": {
+   "instant": true
+  },
+  "f_5e407d4a99feab7ec9f1eac8": {
+   "held": [
+    "0-4106-21"
+   ],
+   "lang": "ru"
+  },
+  "f_022debe378fe71f1aa626358": {
+   "instant": true
+  },
+  "f_479d2904cbcdd25fa792a9c0": {
+   "held": [
+    "0-4106-21"
+   ],
+   "lang": "kk"
+  },
+  "f_5b633e8707be2c10dda300ea": {
+   "instant": true
+  },
+  "f_3fd83b460252f281a1abef84": {
+   "held": [
+    "0-4106-21"
+   ],
+   "lang": "ru"
+  },
+  "f_8c2f201b5fd7b558cb04c81a": {
+   "instant": true
+  },
+  "f_14e73975cf4c62edd5674385": {
+   "held": [
+    "0-4106-21"
+   ],
+   "lang": "kk"
+  },
+  "f_d13761efb467225b58fa004c": {
+   "instant": true
+  },
+  "f_66aac6afaeacd5312c11bb32": {
+   "held": [
+    "0-4106-21"
+   ],
+   "lang": "ru"
+  },
+  "f_9f9be99bf82f05403343d427": {
+   "instant": true
+  },
+  "f_01c19263fd5baea5a883ba03": {
+   "held": [
+    "0-4106-21"
+   ],
+   "lang": "kk"
+  },
+  "f_d6ec6f65ba44b8b53ce131e3": {
+   "instant": true
+  },
+  "f_73843f2fcdef177ddbd4dc60": {
+   "instant": true
+  },
+  "f_6849afbf44ab0e6dc15e52dc": {
+   "instant": true
+  },
+  "f_e566f3c6327be77ea304f95e": {
+   "instant": true
+  }
+ },
  "tourSnap": {
   "30": {
    "seats": null,
