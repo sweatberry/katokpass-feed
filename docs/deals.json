@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T09:00:31.330341Z",
+ "updatedAt": "2026-12-09T10:00:36.576645Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -359,10 +359,10 @@
    "airline": "SCAT",
    "baggage": "23 + 10 кг",
    "agency": "",
-   "postedAt": "2026-12-09T07:10:52Z",
-   "expiresAt": "2026-12-10T07:10:52Z",
+   "postedAt": "2026-12-09T09:50:57Z",
+   "expiresAt": "2026-12-10T09:50:57Z",
    "sourcePostID": 4131,
-   "seats": 5,
+   "seats": 2,
    "from": "Алматы",
    "to": "Пхукет"
   },
@@ -625,8 +625,8 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-09T07:10:52Z",
-   "expiresAt": "2026-12-10T07:10:52Z",
+   "postedAt": "2026-12-09T09:50:57Z",
+   "expiresAt": "2026-12-10T09:50:57Z",
    "sourcePostID": 4114,
    "seats": 6,
    "from": "Пхукет",
@@ -1241,7 +1241,7 @@
    "to": "Костанай"
   },
   {
-   "id": "0-4134-2",
+   "id": "0-4136-15",
    "country": "Китай",
    "fromCountry": "Китай",
    "toCountry": "Казахстан",
@@ -1252,10 +1252,10 @@
    "airline": "SCAT",
    "baggage": "23 + 10 кг",
    "agency": "",
-   "postedAt": "2026-12-09T07:11:14Z",
-   "expiresAt": "2026-12-10T07:11:14Z",
-   "sourcePostID": 4134,
-   "seats": 3,
+   "postedAt": "2026-12-09T09:50:57Z",
+   "expiresAt": "2026-12-10T09:50:57Z",
+   "sourcePostID": 4136,
+   "seats": 1,
    "from": "Санья",
    "to": "Астана"
   },
@@ -1355,7 +1355,7 @@
    "to": "Астана"
   },
   {
-   "id": "0-4133-0",
+   "id": "0-4136-6",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
    "toCountry": "Вьетнам",
@@ -1366,9 +1366,9 @@
    "airline": "SCAT",
    "baggage": "23 + 10 кг",
    "agency": "",
-   "postedAt": "2026-12-09T07:11:07Z",
-   "expiresAt": "2026-12-10T07:11:07Z",
-   "sourcePostID": 4133,
+   "postedAt": "2026-12-09T09:50:57Z",
+   "expiresAt": "2026-12-10T09:50:57Z",
+   "sourcePostID": 4136,
    "seats": null,
    "from": "Алматы",
    "to": "Фукуок"
@@ -1442,10 +1442,10 @@
    "airline": "SCAT",
    "baggage": "23 + 10 кг",
    "agency": "",
-   "postedAt": "2026-12-09T06:02:42Z",
-   "expiresAt": "2026-12-10T06:02:42Z",
+   "postedAt": "2026-12-09T09:50:57Z",
+   "expiresAt": "2026-12-10T09:50:57Z",
    "sourcePostID": 4118,
-   "seats": null,
+   "seats": 1,
    "from": "Астана",
    "to": "Пхукет"
   },
@@ -1640,7 +1640,7 @@
    "to": "Шарм-эш-Шейх"
   },
   {
-   "id": "0-4133-1",
+   "id": "0-4136-7",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
    "toCountry": "Вьетнам",
@@ -1651,9 +1651,9 @@
    "airline": "SCAT",
    "baggage": "23 + 10 кг",
    "agency": "",
-   "postedAt": "2026-12-09T07:11:07Z",
-   "expiresAt": "2026-12-10T07:11:07Z",
-   "sourcePostID": 4133,
+   "postedAt": "2026-12-09T09:50:57Z",
+   "expiresAt": "2026-12-10T09:50:57Z",
+   "sourcePostID": 4136,
    "seats": null,
    "from": "Алматы",
    "to": "Фукуок"
@@ -1925,7 +1925,7 @@
    "to": "Астана"
   },
   {
-   "id": "0-4134-0",
+   "id": "0-4136-13",
    "country": "Китай",
    "fromCountry": "Казахстан",
    "toCountry": "Китай",
@@ -1936,9 +1936,9 @@
    "airline": "SCAT",
    "baggage": "23 + 10 кг",
    "agency": "",
-   "postedAt": "2026-12-09T07:11:14Z",
-   "expiresAt": "2026-12-10T07:11:14Z",
-   "sourcePostID": 4134,
+   "postedAt": "2026-12-09T09:50:57Z",
+   "expiresAt": "2026-12-10T09:50:57Z",
+   "sourcePostID": 4136,
    "seats": 1,
    "from": "Астана",
    "to": "Санья"
@@ -2069,10 +2069,10 @@
    "airline": "SCAT",
    "baggage": "23 + 10 кг",
    "agency": "",
-   "postedAt": "2026-12-09T06:02:42Z",
-   "expiresAt": "2026-12-10T06:02:42Z",
+   "postedAt": "2026-12-09T09:50:57Z",
+   "expiresAt": "2026-12-10T09:50:57Z",
    "sourcePostID": 4118,
-   "seats": null,
+   "seats": 1,
    "from": "Астана",
    "to": "Пхукет"
   },
@@ -2305,7 +2305,7 @@
    "to": "Астана"
   },
   {
-   "id": "0-4133-2",
+   "id": "0-4136-8",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
    "toCountry": "Вьетнам",
@@ -2316,9 +2316,9 @@
    "airline": "SCAT",
    "baggage": "23 + 10 кг",
    "agency": "",
-   "postedAt": "2026-12-09T07:11:07Z",
-   "expiresAt": "2026-12-10T07:11:07Z",
-   "sourcePostID": 4133,
+   "postedAt": "2026-12-09T09:50:57Z",
+   "expiresAt": "2026-12-10T09:50:57Z",
+   "sourcePostID": 4136,
    "seats": null,
    "from": "Алматы",
    "to": "Фукуок"
@@ -2552,6 +2552,25 @@
    "to": "Алматы"
   },
   {
+   "id": "0-4136-4",
+   "country": "Таиланд",
+   "fromCountry": "Таиланд",
+   "toCountry": "Казахстан",
+   "departure": "2026-12-18",
+   "returnDate": null,
+   "price": 109000,
+   "trip": "oneWay",
+   "airline": "SCAT",
+   "baggage": "23 + 10 кг",
+   "agency": "",
+   "postedAt": "2026-12-09T09:50:57Z",
+   "expiresAt": "2026-12-10T09:50:57Z",
+   "sourcePostID": 4136,
+   "seats": 9,
+   "from": "Бангкок",
+   "to": "Шымкент"
+  },
+  {
    "id": "0-4119-1",
    "country": "Таиланд",
    "fromCountry": "Таиланд",
@@ -2569,25 +2588,6 @@
    "seats": 3,
    "from": "Бангкок",
    "to": "Алматы"
-  },
-  {
-   "id": "0-4119-18",
-   "country": "Таиланд",
-   "fromCountry": "Таиланд",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-18",
-   "returnDate": null,
-   "price": 118000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-09T06:02:52Z",
-   "expiresAt": "2026-12-10T06:02:52Z",
-   "sourcePostID": 4119,
-   "seats": 9,
-   "from": "Бангкок",
-   "to": "Шымкент"
   },
   {
    "id": "0-4130-9",
@@ -2666,7 +2666,7 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4133-3",
+   "id": "0-4136-9",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
    "toCountry": "Вьетнам",
@@ -2677,9 +2677,9 @@
    "airline": "SCAT",
    "baggage": "23 + 10 кг",
    "agency": "",
-   "postedAt": "2026-12-09T07:11:07Z",
-   "expiresAt": "2026-12-10T07:11:07Z",
-   "sourcePostID": 4133,
+   "postedAt": "2026-12-09T09:50:57Z",
+   "expiresAt": "2026-12-10T09:50:57Z",
+   "sourcePostID": 4136,
    "seats": null,
    "from": "Алматы",
    "to": "Фукуок"
@@ -2875,7 +2875,7 @@
    "to": "Пхукет"
   },
   {
-   "id": "0-4134-1",
+   "id": "0-4136-14",
    "country": "Китай",
    "fromCountry": "Казахстан",
    "toCountry": "Китай",
@@ -2886,15 +2886,15 @@
    "airline": "SCAT",
    "baggage": "23 + 10 кг",
    "agency": "",
-   "postedAt": "2026-12-09T07:11:14Z",
-   "expiresAt": "2026-12-10T07:11:14Z",
-   "sourcePostID": 4134,
+   "postedAt": "2026-12-09T09:50:57Z",
+   "expiresAt": "2026-12-10T09:50:57Z",
+   "sourcePostID": 4136,
    "seats": 8,
    "from": "Астана",
    "to": "Санья"
   },
   {
-   "id": "0-4133-4",
+   "id": "0-4136-10",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
    "toCountry": "Вьетнам",
@@ -2905,9 +2905,9 @@
    "airline": "SCAT",
    "baggage": "23 + 10 кг",
    "agency": "",
-   "postedAt": "2026-12-09T07:11:07Z",
-   "expiresAt": "2026-12-10T07:11:07Z",
-   "sourcePostID": 4133,
+   "postedAt": "2026-12-09T09:50:57Z",
+   "expiresAt": "2026-12-10T09:50:57Z",
+   "sourcePostID": 4136,
    "seats": null,
    "from": "Алматы",
    "to": "Фукуок"
@@ -3198,7 +3198,7 @@
    "to": "Анталия"
   },
   {
-   "id": "0-4133-5",
+   "id": "0-4136-11",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
    "toCountry": "Вьетнам",
@@ -3209,9 +3209,9 @@
    "airline": "SCAT",
    "baggage": "23 + 10 кг",
    "agency": "",
-   "postedAt": "2026-12-09T07:11:07Z",
-   "expiresAt": "2026-12-10T07:11:07Z",
-   "sourcePostID": 4133,
+   "postedAt": "2026-12-09T09:50:57Z",
+   "expiresAt": "2026-12-10T09:50:57Z",
+   "sourcePostID": 4136,
    "seats": null,
    "from": "Алматы",
    "to": "Фукуок"
@@ -5185,8 +5185,8 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-09T06:46:27Z",
-   "expiresAt": "2026-12-10T06:46:27Z",
+   "postedAt": "2026-12-09T09:50:57Z",
+   "expiresAt": "2026-12-10T09:50:57Z",
    "sourcePostID": 4114,
    "seats": null,
    "from": "Санья",
@@ -5535,20 +5535,20 @@
    "to": "Фукуок"
   },
   {
-   "id": "0-4114-6",
+   "id": "0-4136-5",
    "country": "Вьетнам",
    "fromCountry": "Вьетнам",
    "toCountry": "Казахстан",
    "departure": "2027-01-02",
    "returnDate": null,
-   "price": 86000,
+   "price": 80000,
    "trip": "oneWay",
    "airline": "Vietjet",
    "baggage": "20 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-09T06:17:52Z",
-   "expiresAt": "2026-12-10T06:17:52Z",
-   "sourcePostID": 4114,
+   "postedAt": "2026-12-09T09:50:57Z",
+   "expiresAt": "2026-12-10T09:50:57Z",
+   "sourcePostID": 4136,
    "seats": null,
    "from": "Нячанг",
    "to": "Астана"
