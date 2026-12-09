@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T08:15:22.294764Z",
+ "updatedAt": "2026-12-09T09:00:31.330341Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -1790,25 +1790,6 @@
    "seats": null,
    "from": "Актобе",
    "to": "Шарм-эш-Шейх"
-  },
-  {
-   "id": "0-4104-0",
-   "country": "Мальдивы",
-   "fromCountry": "Мальдивы",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-15",
-   "returnDate": null,
-   "price": 203000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-08T08:58:35Z",
-   "expiresAt": "2026-12-09T08:58:35Z",
-   "sourcePostID": 4104,
-   "seats": 1,
-   "from": "Мале",
-   "to": "Астана"
   },
   {
    "id": "0-4117-33",
