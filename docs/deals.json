@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T08:00:32.978442Z",
+ "updatedAt": "2026-12-10T08:30:26.742894Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -177,6 +177,25 @@
    "to": "Алматы"
   },
   {
+   "id": "0-4164-0",
+   "country": "Таиланд",
+   "fromCountry": "Таиланд",
+   "toCountry": "Казахстан",
+   "departure": "2026-12-11",
+   "returnDate": null,
+   "price": 120000,
+   "trip": "oneWay",
+   "airline": "Чартер",
+   "baggage": "23 + 8 кг",
+   "agency": "",
+   "postedAt": "2026-12-10T08:21:19Z",
+   "expiresAt": "2026-12-11T08:21:19Z",
+   "sourcePostID": 4164,
+   "seats": 1,
+   "from": "Пхукет",
+   "to": "Алматы"
+  },
+  {
    "id": "0-4154-0",
    "country": "ОАЭ",
    "fromCountry": "Казахстан",
@@ -213,25 +232,6 @@
    "seats": null,
    "from": "Алматы",
    "to": "Шарджа"
-  },
-  {
-   "id": "0-4141-11",
-   "country": "Таиланд",
-   "fromCountry": "Таиланд",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-11",
-   "returnDate": null,
-   "price": 129000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-10T04:45:33Z",
-   "expiresAt": "2026-12-11T04:45:33Z",
-   "sourcePostID": 4141,
-   "seats": 1,
-   "from": "Пхукет",
-   "to": "Алматы"
   },
   {
    "id": "0-4154-10",
@@ -4813,6 +4813,25 @@
    "to": "Пхукет"
   },
   {
+   "id": "0-4166-0",
+   "country": "Шри-Ланка",
+   "fromCountry": "Шри-Ланка",
+   "toCountry": "Казахстан",
+   "departure": "2026-12-24",
+   "returnDate": null,
+   "price": 82000,
+   "trip": "oneWay",
+   "airline": "Чартер",
+   "baggage": "23 + 8 кг",
+   "agency": "",
+   "postedAt": "2026-12-10T08:21:36Z",
+   "expiresAt": "2026-12-11T08:21:36Z",
+   "sourcePostID": 4166,
+   "seats": null,
+   "from": "Коломбо",
+   "to": "Алматы"
+  },
+  {
    "id": "0-4155-3",
    "country": "Узбекистан",
    "fromCountry": "ОАЭ",
@@ -4963,6 +4982,44 @@
    "seats": null,
    "from": "Алматы",
    "to": "Пхукет"
+  },
+  {
+   "id": "0-4166-5",
+   "country": "Шри-Ланка",
+   "fromCountry": "Казахстан",
+   "toCountry": "Шри-Ланка",
+   "departure": "2026-12-24",
+   "returnDate": "2026-12-30",
+   "price": 368000,
+   "trip": "roundTrip",
+   "airline": "Чартер",
+   "baggage": "23 + 8 кг",
+   "agency": "",
+   "postedAt": "2026-12-10T08:21:36Z",
+   "expiresAt": "2026-12-11T08:21:36Z",
+   "sourcePostID": 4166,
+   "seats": null,
+   "from": "Алматы",
+   "to": "Коломбо"
+  },
+  {
+   "id": "0-4166-6",
+   "country": "Шри-Ланка",
+   "fromCountry": "Казахстан",
+   "toCountry": "Шри-Ланка",
+   "departure": "2026-12-24",
+   "returnDate": "2026-12-31",
+   "price": 368000,
+   "trip": "roundTrip",
+   "airline": "Чартер",
+   "baggage": "23 + 8 кг",
+   "agency": "",
+   "postedAt": "2026-12-10T08:21:36Z",
+   "expiresAt": "2026-12-11T08:21:36Z",
+   "sourcePostID": 4166,
+   "seats": null,
+   "from": "Алматы",
+   "to": "Коломбо"
   },
   {
    "id": "0-4151-13",
@@ -5573,6 +5630,25 @@
    "to": "Алматы"
   },
   {
+   "id": "0-4166-2",
+   "country": "Шри-Ланка",
+   "fromCountry": "Шри-Ланка",
+   "toCountry": "Казахстан",
+   "departure": "2026-12-28",
+   "returnDate": null,
+   "price": 82000,
+   "trip": "oneWay",
+   "airline": "Чартер",
+   "baggage": "23 + 8 кг",
+   "agency": "",
+   "postedAt": "2026-12-10T08:21:36Z",
+   "expiresAt": "2026-12-11T08:21:36Z",
+   "sourcePostID": 4166,
+   "seats": null,
+   "from": "Коломбо",
+   "to": "Алматы"
+  },
+  {
    "id": "0-4159-10",
    "country": "Вьетнам",
    "fromCountry": "Вьетнам",
@@ -6048,6 +6124,25 @@
    "to": "Алматы"
   },
   {
+   "id": "0-4166-4",
+   "country": "Шри-Ланка",
+   "fromCountry": "Шри-Ланка",
+   "toCountry": "Казахстан",
+   "departure": "2026-12-30",
+   "returnDate": null,
+   "price": 87000,
+   "trip": "oneWay",
+   "airline": "Чартер",
+   "baggage": "23 + 8 кг",
+   "agency": "",
+   "postedAt": "2026-12-10T08:21:36Z",
+   "expiresAt": "2026-12-11T08:21:36Z",
+   "sourcePostID": 4166,
+   "seats": null,
+   "from": "Коломбо",
+   "to": "Алматы"
+  },
+  {
    "id": "0-4147-28",
    "country": "Вьетнам",
    "fromCountry": "Вьетнам",
@@ -6103,6 +6198,25 @@
    "seats": null,
    "from": "Пхукет",
    "to": "Алматы"
+  },
+  {
+   "id": "0-4166-7",
+   "country": "Шри-Ланка",
+   "fromCountry": "Казахстан",
+   "toCountry": "Шри-Ланка",
+   "departure": "2026-12-30",
+   "returnDate": "2027-01-06",
+   "price": 463000,
+   "trip": "roundTrip",
+   "airline": "Чартер",
+   "baggage": "23 + 8 кг",
+   "agency": "",
+   "postedAt": "2026-12-10T08:21:36Z",
+   "expiresAt": "2026-12-11T08:21:36Z",
+   "sourcePostID": 4166,
+   "seats": null,
+   "from": "Алматы",
+   "to": "Коломбо"
   },
   {
    "id": "0-4147-29",
@@ -6369,6 +6483,25 @@
    "seats": null,
    "from": "Алматы",
    "to": "Фукуок"
+  },
+  {
+   "id": "0-4169-0",
+   "country": "Чехия",
+   "fromCountry": "Казахстан",
+   "toCountry": "Чехия",
+   "departure": "2027-01-02",
+   "returnDate": "2027-01-12",
+   "price": 299000,
+   "trip": "roundTrip",
+   "airline": "Vietjet",
+   "baggage": "20 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-10T08:28:05Z",
+   "expiresAt": "2026-12-11T08:28:05Z",
+   "sourcePostID": 4169,
+   "seats": 9,
+   "from": "Алматы",
+   "to": "Прага"
   },
   {
    "id": "0-4143-2",
