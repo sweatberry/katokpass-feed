@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T07:45:23.425582Z",
+ "updatedAt": "2026-12-11T08:30:27.358241Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -8421,25 +8421,6 @@
    "seats": 1,
    "from": "Алматы",
    "to": "Фукуок"
-  },
-  {
-   "id": "0-4169-0",
-   "country": "Чехия",
-   "fromCountry": "Казахстан",
-   "toCountry": "Чехия",
-   "departure": "2027-01-02",
-   "returnDate": "2027-01-12",
-   "price": 299000,
-   "trip": "roundTrip",
-   "airline": "Vietjet",
-   "baggage": "20 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-10T08:28:05Z",
-   "expiresAt": "2026-12-11T08:28:05Z",
-   "sourcePostID": 4169,
-   "seats": 9,
-   "from": "Алматы",
-   "to": "Прага"
   },
   {
    "id": "0-4187-2",
