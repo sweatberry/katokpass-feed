@@ -593,9 +593,9 @@
   "0-4234-50",
   "0-4234-51",
   "0-4234-52",
-  "0-4234-6",
   "0-4234-8",
-  "0-4234-9"
+  "0-4234-9",
+  "0-4236-0"
  ],
  "seenTours": [
   "108",
@@ -1951,7 +1951,8 @@
   "f_973c68dd128230a20ede29b7": {
    "held": [],
    "lang": "ru",
-   "digest": true
+   "digest": true,
+   "instant": true
   },
   "f_84e7dcf707829b238eb47566": {
    "instant": true,
@@ -1962,7 +1963,8 @@
   "f_5f4d612284c994a738d6ca62": {
    "held": [],
    "lang": "kk",
-   "digest": true
+   "digest": true,
+   "instant": true
   },
   "f_b272a91103729a752ae2652c": {
    "instant": true,
@@ -10687,7 +10689,8 @@
   "f_35cfd8cf7f86932d368166dc": {
    "held": [],
    "lang": "ru",
-   "digest": true
+   "digest": true,
+   "instant": true
   },
   "f_2b47ce620ecd9ea09245fe6c": {
    "instant": true,
@@ -10696,6 +10699,67 @@
    "digest": true
   },
   "f_ce472ebd3fe7d7f34d7957d4": {
+   "held": [],
+   "lang": "kk",
+   "digest": true,
+   "instant": true
+  },
+  "f_43fe86ecce9c6c26401229b2": {
+   "instant": true,
+   "digest": true,
+   "held": []
+  },
+  "f_4935781d971aa35263bb45d1": {
+   "held": [],
+   "lang": "ru",
+   "digest": true
+  },
+  "f_d39c3e2a9a3eb3689e5a9d96": {
+   "instant": true,
+   "digest": true,
+   "held": []
+  },
+  "f_75dc43017aeea6be03288d5c": {
+   "held": [],
+   "lang": "kk",
+   "digest": true
+  },
+  "f_defacb0e3c107fc21c2c5259": {
+   "instant": true,
+   "digest": true,
+   "held": []
+  },
+  "f_fe97504d56bd2aa9ddd6e28e": {
+   "held": [],
+   "lang": "ru",
+   "digest": true
+  },
+  "f_22f65ae3a2693bfeb6d1a5e9": {
+   "instant": true,
+   "digest": true,
+   "held": []
+  },
+  "f_2967cafb1f887569d4bbf726": {
+   "held": [],
+   "lang": "kk",
+   "digest": true
+  },
+  "f_296af7701738a48247e590da": {
+   "instant": true,
+   "digest": true,
+   "held": []
+  },
+  "f_e2599beafab0b88a8178c202": {
+   "held": [],
+   "lang": "ru",
+   "digest": true
+  },
+  "f_929ef39d57c0373829958eca": {
+   "instant": true,
+   "digest": true,
+   "held": []
+  },
+  "f_ce7b09973f4f56c53e19e748": {
    "held": [],
    "lang": "kk",
    "digest": true
