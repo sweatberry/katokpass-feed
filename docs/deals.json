@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-11T11:00:42.262809Z",
+ "updatedAt": "2026-12-11T11:15:20.678381Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
  },
  "deals": [
   {
-   "id": "0-4224-9",
+   "id": "0-4230-1",
    "country": "Китай",
    "fromCountry": "Казахстан",
    "toCountry": "Китай",
@@ -17,10 +17,10 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-11T09:39:39Z",
-   "expiresAt": "2026-12-12T09:39:39Z",
-   "sourcePostID": 4224,
-   "seats": 1,
+   "postedAt": "2026-12-11T11:01:03Z",
+   "expiresAt": "2026-12-12T11:01:03Z",
+   "sourcePostID": 4230,
+   "seats": null,
    "from": "Шымкент",
    "to": "Санья"
   },
@@ -101,7 +101,7 @@
    "to": "Шарм-эш-Шейх"
   },
   {
-   "id": "0-4211-27",
+   "id": "0-4230-0",
    "country": "Таиланд",
    "fromCountry": "Казахстан",
    "toCountry": "Таиланд",
@@ -112,9 +112,9 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-11T08:39:30Z",
-   "expiresAt": "2026-12-12T08:39:30Z",
-   "sourcePostID": 4211,
+   "postedAt": "2026-12-11T11:01:03Z",
+   "expiresAt": "2026-12-12T11:01:03Z",
+   "sourcePostID": 4230,
    "seats": null,
    "from": "Шымкент",
    "to": "Бангкок"
