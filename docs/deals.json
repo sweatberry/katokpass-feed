@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T11:00:32.965107Z",
+ "updatedAt": "2026-12-12T12:15:24.322757Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -1124,25 +1124,6 @@
    "sourcePostID": 4249,
    "seats": 4,
    "from": "Астана",
-   "to": "Пхукет"
-  },
-  {
-   "id": "0-4232-4",
-   "country": "Таиланд",
-   "fromCountry": "Казахстан",
-   "toCountry": "Таиланд",
-   "departure": "2026-12-14",
-   "returnDate": "2026-12-22",
-   "price": 246000,
-   "trip": "roundTrip",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-11T12:08:59Z",
-   "expiresAt": "2026-12-12T12:08:59Z",
-   "sourcePostID": 4232,
-   "seats": 1,
-   "from": "Алматы",
    "to": "Пхукет"
   },
   {
