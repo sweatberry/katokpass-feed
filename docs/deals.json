@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T09:45:22.387604Z",
+ "updatedAt": "2026-12-13T10:00:32.025279Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -462,25 +462,6 @@
    "to": "Пхукет"
   },
   {
-   "id": "0-4270-58",
-   "country": "Турция",
-   "fromCountry": "Казахстан",
-   "toCountry": "Турция",
-   "departure": "2026-12-15",
-   "returnDate": null,
-   "price": 73000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-12T09:58:41Z",
-   "expiresAt": "2026-12-13T09:58:41Z",
-   "sourcePostID": 4270,
-   "seats": 7,
-   "from": "Алматы",
-   "to": "Анталия"
-  },
-  {
    "id": "0-4302-3",
    "country": "Египет",
    "fromCountry": "Египет",
@@ -785,25 +766,6 @@
    "to": "Пхукет"
   },
   {
-   "id": "0-4270-27",
-   "country": "Вьетнам",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-16",
-   "returnDate": null,
-   "price": 75000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-13T05:24:16Z",
-   "expiresAt": "2026-12-14T05:24:16Z",
-   "sourcePostID": 4270,
-   "seats": null,
-   "from": "Фукуок",
-   "to": "Алматы"
-  },
-  {
    "id": "0-4285-1",
    "country": "Китай",
    "fromCountry": "Китай",
@@ -859,6 +821,25 @@
    "seats": 6,
    "from": "Фукуок",
    "to": "Астана"
+  },
+  {
+   "id": "0-4282-18",
+   "country": "Вьетнам",
+   "fromCountry": "Вьетнам",
+   "toCountry": "Казахстан",
+   "departure": "2026-12-16",
+   "returnDate": null,
+   "price": 84000,
+   "trip": "oneWay",
+   "airline": "Чартер",
+   "baggage": "23 + 8 кг",
+   "agency": "",
+   "postedAt": "2026-12-13T05:24:16Z",
+   "expiresAt": "2026-12-14T05:24:16Z",
+   "sourcePostID": 4282,
+   "seats": null,
+   "from": "Фукуок",
+   "to": "Алматы"
   },
   {
    "id": "0-4301-2",
@@ -1735,20 +1716,20 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4267-13",
+   "id": "0-4302-15",
    "country": "Египет",
    "fromCountry": "Египет",
    "toCountry": "Казахстан",
    "departure": "2026-12-18",
    "returnDate": null,
-   "price": 111000,
+   "price": 112000,
    "trip": "oneWay",
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
    "postedAt": "2026-12-13T07:27:11Z",
    "expiresAt": "2026-12-14T07:27:11Z",
-   "sourcePostID": 4267,
+   "sourcePostID": 4302,
    "seats": 7,
    "from": "Шарм-эш-Шейх",
    "to": "Уральск"
@@ -1811,25 +1792,6 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4267-12",
-   "country": "Египет",
-   "fromCountry": "Казахстан",
-   "toCountry": "Египет",
-   "departure": "2026-12-18",
-   "returnDate": null,
-   "price": 123000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-13T07:27:11Z",
-   "expiresAt": "2026-12-14T07:27:11Z",
-   "sourcePostID": 4267,
-   "seats": null,
-   "from": "Уральск",
-   "to": "Шарм-эш-Шейх"
-  },
-  {
    "id": "0-4282-6",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
@@ -1866,6 +1828,25 @@
    "seats": 7,
    "from": "Алматы",
    "to": "Пхукет"
+  },
+  {
+   "id": "0-4302-14",
+   "country": "Египет",
+   "fromCountry": "Казахстан",
+   "toCountry": "Египет",
+   "departure": "2026-12-18",
+   "returnDate": null,
+   "price": 124000,
+   "trip": "oneWay",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-13T07:27:11Z",
+   "expiresAt": "2026-12-14T07:27:11Z",
+   "sourcePostID": 4302,
+   "seats": null,
+   "from": "Уральск",
+   "to": "Шарм-эш-Шейх"
   },
   {
    "id": "0-4288-4",
@@ -5820,25 +5801,6 @@
    "to": "Фукуок"
   },
   {
-   "id": "0-4266-13",
-   "country": "Египет",
-   "fromCountry": "Казахстан",
-   "toCountry": "Египет",
-   "departure": "2026-12-28",
-   "returnDate": "2027-01-05",
-   "price": 406000,
-   "trip": "roundTrip",
-   "airline": "Red Sea",
-   "baggage": "20 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-12T09:58:07Z",
-   "expiresAt": "2026-12-13T09:58:07Z",
-   "sourcePostID": 4266,
-   "seats": null,
-   "from": "Астана",
-   "to": "Шарм-эш-Шейх"
-  },
-  {
    "id": "0-4279-2",
    "country": "Вьетнам",
    "fromCountry": "Вьетнам",
@@ -6808,25 +6770,6 @@
    "to": "Анталия"
   },
   {
-   "id": "0-4266-14",
-   "country": "Египет",
-   "fromCountry": "Казахстан",
-   "toCountry": "Египет",
-   "departure": "2027-01-03",
-   "returnDate": "2027-01-10",
-   "price": 327000,
-   "trip": "roundTrip",
-   "airline": "SCAT / Red Sea",
-   "baggage": "зависит от авиакомпании: SCAT — 23 + 5 кг, Red Sea — 20 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-12T09:58:07Z",
-   "expiresAt": "2026-12-13T09:58:07Z",
-   "sourcePostID": 4266,
-   "seats": 6,
-   "from": "Астана",
-   "to": "Шарм-эш-Шейх"
-  },
-  {
    "id": "0-4282-15",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
@@ -6844,25 +6787,6 @@
    "seats": 1,
    "from": "Алматы",
    "to": "Фукуок"
-  },
-  {
-   "id": "0-4266-15",
-   "country": "Египет",
-   "fromCountry": "Казахстан",
-   "toCountry": "Египет",
-   "departure": "2027-01-04",
-   "returnDate": "2027-01-12",
-   "price": 307000,
-   "trip": "roundTrip",
-   "airline": "Red Sea",
-   "baggage": "20 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-12T09:58:07Z",
-   "expiresAt": "2026-12-13T09:58:07Z",
-   "sourcePostID": 4266,
-   "seats": null,
-   "from": "Астана",
-   "to": "Шарм-эш-Шейх"
   },
   {
    "id": "0-4280-6",
@@ -6901,25 +6825,6 @@
    "seats": 6,
    "from": "Алматы",
    "to": "Анталия"
-  },
-  {
-   "id": "0-4267-7",
-   "country": "Египет",
-   "fromCountry": "Казахстан",
-   "toCountry": "Египет",
-   "departure": "2027-01-05",
-   "returnDate": "2027-01-12",
-   "price": 323000,
-   "trip": "roundTrip",
-   "airline": "Air Cairo",
-   "baggage": "20 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-12T09:58:15Z",
-   "expiresAt": "2026-12-13T09:58:15Z",
-   "sourcePostID": 4267,
-   "seats": 1,
-   "from": "Актобе",
-   "to": "Шарм-эш-Шейх"
   },
   {
    "id": "0-4279-8",
@@ -9048,25 +8953,6 @@
    "seats": null,
    "from": "Алматы",
    "to": "Анталия"
-  },
-  {
-   "id": "0-4266-23",
-   "country": "Египет",
-   "fromCountry": "Казахстан",
-   "toCountry": "Египет",
-   "departure": "2027-01-31",
-   "returnDate": "2027-02-07",
-   "price": 248000,
-   "trip": "roundTrip",
-   "airline": "SCAT / Red Sea",
-   "baggage": "зависит от авиакомпании: SCAT — 23 + 5 кг, Red Sea — 20 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-12T09:58:07Z",
-   "expiresAt": "2026-12-13T09:58:07Z",
-   "sourcePostID": 4266,
-   "seats": null,
-   "from": "Астана",
-   "to": "Шарм-эш-Шейх"
   },
   {
    "id": "0-4285-22",
