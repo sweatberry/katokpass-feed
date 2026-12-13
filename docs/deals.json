@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T09:00:35.410175Z",
+ "updatedAt": "2026-12-13T09:15:31.854109Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -101,7 +101,7 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4270-19",
+   "id": "0-4304-1",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
    "toCountry": "Вьетнам",
@@ -109,13 +109,13 @@
    "returnDate": null,
    "price": 75000,
    "trip": "oneWay",
-   "airline": "Sun PhuQuoc Airlines",
-   "baggage": "23 + 7 кг",
+   "airline": "Чартер",
+   "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-13T05:24:16Z",
-   "expiresAt": "2026-12-14T05:24:16Z",
-   "sourcePostID": 4270,
-   "seats": null,
+   "postedAt": "2026-12-13T09:08:43Z",
+   "expiresAt": "2026-12-14T09:08:43Z",
+   "sourcePostID": 4304,
+   "seats": 6,
    "from": "Алматы",
    "to": "Фукуок"
   },
@@ -2609,20 +2609,20 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4282-7",
+   "id": "0-4304-2",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
    "toCountry": "Вьетнам",
    "departure": "2026-12-19",
    "returnDate": null,
-   "price": 99000,
+   "price": 75000,
    "trip": "oneWay",
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-13T05:24:16Z",
-   "expiresAt": "2026-12-14T05:24:16Z",
-   "sourcePostID": 4282,
+   "postedAt": "2026-12-13T09:08:43Z",
+   "expiresAt": "2026-12-14T09:08:43Z",
+   "sourcePostID": 4304,
    "seats": null,
    "from": "Алматы",
    "to": "Фукуок"
@@ -2723,6 +2723,25 @@
    "to": "Астана"
   },
   {
+   "id": "0-4304-3",
+   "country": "Таиланд",
+   "fromCountry": "Казахстан",
+   "toCountry": "Таиланд",
+   "departure": "2026-12-19",
+   "returnDate": null,
+   "price": 133000,
+   "trip": "oneWay",
+   "airline": "Sun PhuQuoc Airlines",
+   "baggage": "23 + 7 кг",
+   "agency": "",
+   "postedAt": "2026-12-13T09:08:43Z",
+   "expiresAt": "2026-12-14T09:08:43Z",
+   "sourcePostID": 4304,
+   "seats": null,
+   "from": "Алматы",
+   "to": "Пхукет"
+  },
+  {
    "id": "0-4276-18",
    "country": "Таиланд",
    "fromCountry": "Таиланд",
@@ -2778,25 +2797,6 @@
    "seats": null,
    "from": "Алматы",
    "to": "Фукуок"
-  },
-  {
-   "id": "0-4275-6",
-   "country": "Таиланд",
-   "fromCountry": "Казахстан",
-   "toCountry": "Таиланд",
-   "departure": "2026-12-19",
-   "returnDate": null,
-   "price": 160000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-13T04:51:06Z",
-   "expiresAt": "2026-12-14T04:51:06Z",
-   "sourcePostID": 4275,
-   "seats": 1,
-   "from": "Алматы",
-   "to": "Пхукет"
   },
   {
    "id": "0-4258-36",
@@ -3312,6 +3312,25 @@
    "to": "Абу-Даби"
   },
   {
+   "id": "0-4275-8",
+   "country": "Таиланд",
+   "fromCountry": "Казахстан",
+   "toCountry": "Таиланд",
+   "departure": "2026-12-20",
+   "returnDate": null,
+   "price": 155000,
+   "trip": "oneWay",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-13T09:08:43Z",
+   "expiresAt": "2026-12-14T09:08:43Z",
+   "sourcePostID": 4275,
+   "seats": null,
+   "from": "Алматы",
+   "to": "Пхукет"
+  },
+  {
    "id": "0-4281-5",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
@@ -3329,25 +3348,6 @@
    "seats": 1,
    "from": "Астана",
    "to": "Фукуок"
-  },
-  {
-   "id": "0-4275-8",
-   "country": "Таиланд",
-   "fromCountry": "Казахстан",
-   "toCountry": "Таиланд",
-   "departure": "2026-12-20",
-   "returnDate": null,
-   "price": 155000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-13T04:51:06Z",
-   "expiresAt": "2026-12-14T04:51:06Z",
-   "sourcePostID": 4275,
-   "seats": 3,
-   "from": "Алматы",
-   "to": "Пхукет"
   },
   {
    "id": "0-4258-40",
