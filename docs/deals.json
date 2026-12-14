@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T11:00:33.785867Z",
+ "updatedAt": "2026-12-14T11:15:22.320715Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -93,10 +93,10 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-14T10:17:29Z",
-   "expiresAt": "2026-12-15T10:17:29Z",
+   "postedAt": "2026-12-14T11:02:47Z",
+   "expiresAt": "2026-12-15T11:02:47Z",
    "sourcePostID": 4312,
-   "seats": 1,
+   "seats": 2,
    "from": "Алматы",
    "to": "Пхукет"
   },
@@ -671,6 +671,25 @@
    "to": "Астана"
   },
   {
+   "id": "0-4358-2",
+   "country": "Таиланд",
+   "fromCountry": "Казахстан",
+   "toCountry": "Таиланд",
+   "departure": "2026-12-16",
+   "returnDate": null,
+   "price": 143000,
+   "trip": "oneWay",
+   "airline": "Чартер",
+   "baggage": "23 + 8 кг",
+   "agency": "",
+   "postedAt": "2026-12-14T11:02:47Z",
+   "expiresAt": "2026-12-15T11:02:47Z",
+   "sourcePostID": 4358,
+   "seats": 7,
+   "from": "Алматы",
+   "to": "Пхукет"
+  },
+  {
    "id": "0-4347-5",
    "country": "Египет",
    "fromCountry": "Казахстан",
@@ -745,25 +764,6 @@
    "seats": null,
    "from": "Алматы",
    "to": "Дубай"
-  },
-  {
-   "id": "0-4312-1",
-   "country": "Таиланд",
-   "fromCountry": "Казахстан",
-   "toCountry": "Таиланд",
-   "departure": "2026-12-16",
-   "returnDate": null,
-   "price": 155000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-14T05:31:38Z",
-   "expiresAt": "2026-12-15T05:31:38Z",
-   "sourcePostID": 4312,
-   "seats": 2,
-   "from": "Алматы",
-   "to": "Пхукет"
   },
   {
    "id": "0-4313-0",
@@ -1716,6 +1716,25 @@
    "to": "Астана"
   },
   {
+   "id": "0-4358-0",
+   "country": "Таиланд",
+   "fromCountry": "Таиланд",
+   "toCountry": "Казахстан",
+   "departure": "2026-12-18",
+   "returnDate": null,
+   "price": 80000,
+   "trip": "oneWay",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-14T11:02:47Z",
+   "expiresAt": "2026-12-15T11:02:47Z",
+   "sourcePostID": 4358,
+   "seats": 7,
+   "from": "Бангкок",
+   "to": "Шымкент"
+  },
+  {
    "id": "0-4322-2",
    "country": "Китай",
    "fromCountry": "Китай",
@@ -1790,25 +1809,6 @@
    "seats": 3,
    "from": "Нячанг",
    "to": "Алматы"
-  },
-  {
-   "id": "0-4314-8",
-   "country": "Таиланд",
-   "fromCountry": "Таиланд",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-18",
-   "returnDate": null,
-   "price": 105000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-14T05:32:08Z",
-   "expiresAt": "2026-12-15T05:32:08Z",
-   "sourcePostID": 4314,
-   "seats": 7,
-   "from": "Бангкок",
-   "to": "Шымкент"
   },
   {
    "id": "0-4311-17",
