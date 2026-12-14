@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T12:00:39.468018Z",
+ "updatedAt": "2026-12-14T12:15:26.006417Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -4146,6 +4146,25 @@
    "seats": null,
    "from": "Шымкент",
    "to": "Фукуок"
+  },
+  {
+   "id": "0-4363-0",
+   "country": "Саудовская Аравия",
+   "fromCountry": "Казахстан",
+   "toCountry": "Саудовская Аравия",
+   "departure": "2026-12-21",
+   "returnDate": "2026-12-29",
+   "price": 435000,
+   "trip": "roundTrip",
+   "airline": "Чартер",
+   "baggage": "23 + 8 кг",
+   "agency": "",
+   "postedAt": "2026-12-14T12:01:51Z",
+   "expiresAt": "2026-12-15T12:01:51Z",
+   "sourcePostID": 4363,
+   "seats": null,
+   "from": "Алматы",
+   "to": "Джидда"
   },
   {
    "id": "0-4321-11",
