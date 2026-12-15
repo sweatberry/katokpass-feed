@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T11:15:22.769105Z",
+ "updatedAt": "2026-12-15T11:30:25.181808Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -690,6 +690,25 @@
    "to": "Пхукет"
   },
   {
+   "id": "0-4422-0",
+   "country": "Вьетнам",
+   "fromCountry": "Вьетнам",
+   "toCountry": "Казахстан",
+   "departure": "2026-12-17",
+   "returnDate": null,
+   "price": 46000,
+   "trip": "oneWay",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-15T11:24:45Z",
+   "expiresAt": "2026-12-16T11:24:45Z",
+   "sourcePostID": 4422,
+   "seats": null,
+   "from": "Фукуок",
+   "to": "Астана"
+  },
+  {
    "id": "0-4375-19",
    "country": "Вьетнам",
    "fromCountry": "Вьетнам",
@@ -707,25 +726,6 @@
    "seats": null,
    "from": "Фукуок",
    "to": "Алматы"
-  },
-  {
-   "id": "0-4374-9",
-   "country": "Вьетнам",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-17",
-   "returnDate": null,
-   "price": 55000,
-   "trip": "oneWay",
-   "airline": "Sun PhuQuoc Airlines",
-   "baggage": "23 + 7 кг",
-   "agency": "",
-   "postedAt": "2026-12-15T05:19:27Z",
-   "expiresAt": "2026-12-16T05:19:27Z",
-   "sourcePostID": 4374,
-   "seats": null,
-   "from": "Фукуок",
-   "to": "Астана"
   },
   {
    "id": "0-4364-52",
@@ -3538,6 +3538,25 @@
    "seats": null,
    "from": "Алматы",
    "to": "Пхукет"
+  },
+  {
+   "id": "0-4421-0",
+   "country": "Саудовская Аравия",
+   "fromCountry": "Казахстан",
+   "toCountry": "Саудовская Аравия",
+   "departure": "2026-12-20",
+   "returnDate": "2026-12-27",
+   "price": 391000,
+   "trip": "roundTrip",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-15T11:23:15Z",
+   "expiresAt": "2026-12-16T11:23:15Z",
+   "sourcePostID": 4421,
+   "seats": null,
+   "from": "Астана",
+   "to": "Джидда"
   },
   {
    "id": "0-4374-12",
