@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T11:15:23.397724Z",
+ "updatedAt": "2026-12-16T11:30:22.734188Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -1619,25 +1619,6 @@
    "seats": null,
    "from": "Алматы",
    "to": "Пхукет"
-  },
-  {
-   "id": "0-4421-0",
-   "country": "Саудовская Аравия",
-   "fromCountry": "Казахстан",
-   "toCountry": "Саудовская Аравия",
-   "departure": "2026-12-20",
-   "returnDate": "2026-12-27",
-   "price": 391000,
-   "trip": "roundTrip",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-15T11:23:15Z",
-   "expiresAt": "2026-12-16T11:23:15Z",
-   "sourcePostID": 4421,
-   "seats": null,
-   "from": "Астана",
-   "to": "Джидда"
   },
   {
    "id": "0-4448-10",
