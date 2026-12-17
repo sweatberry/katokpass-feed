@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T07:15:38.977691Z",
+ "updatedAt": "2026-12-17T07:45:23.766864Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -1298,6 +1298,25 @@
    "to": "Пхукет"
   },
   {
+   "id": "0-4490-1",
+   "country": "Вьетнам",
+   "fromCountry": "Вьетнам",
+   "toCountry": "Казахстан",
+   "departure": "2026-12-20",
+   "returnDate": null,
+   "price": 55000,
+   "trip": "oneWay",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-17T07:45:21Z",
+   "expiresAt": "2026-12-18T07:45:21Z",
+   "sourcePostID": 4490,
+   "seats": 1,
+   "from": "Фукуок",
+   "to": "Алматы"
+  },
+  {
    "id": "0-4463-19",
    "country": "Таиланд",
    "fromCountry": "Таиланд",
@@ -1334,25 +1353,6 @@
    "seats": null,
    "from": "Санья",
    "to": "Шымкент"
-  },
-  {
-   "id": "0-4468-21",
-   "country": "Вьетнам",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-20",
-   "returnDate": null,
-   "price": 80000,
-   "trip": "oneWay",
-   "airline": "Sun PhuQuoc Airlines",
-   "baggage": "23 + 7 кг",
-   "agency": "",
-   "postedAt": "2026-12-17T05:03:09Z",
-   "expiresAt": "2026-12-18T05:03:09Z",
-   "sourcePostID": 4468,
-   "seats": 1,
-   "from": "Фукуок",
-   "to": "Алматы"
   },
   {
    "id": "0-4460-12",
@@ -4007,8 +4007,8 @@
    "airline": "Sun PhuQuoc Airlines",
    "baggage": "23 + 7 кг",
    "agency": "",
-   "postedAt": "2026-12-17T05:03:00Z",
-   "expiresAt": "2026-12-18T05:03:00Z",
+   "postedAt": "2026-12-17T07:45:21Z",
+   "expiresAt": "2026-12-18T07:45:21Z",
    "sourcePostID": 4467,
    "seats": null,
    "from": "Фукуок",
@@ -4585,25 +4585,6 @@
    "to": "Шарджа"
   },
   {
-   "id": "0-4441-1",
-   "country": "Китай",
-   "fromCountry": "Казахстан",
-   "toCountry": "Китай",
-   "departure": "2026-12-26",
-   "returnDate": null,
-   "price": 158000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-17T05:29:59Z",
-   "expiresAt": "2026-12-18T05:29:59Z",
-   "sourcePostID": 4441,
-   "seats": 8,
-   "from": "Шымкент",
-   "to": "Санья"
-  },
-  {
    "id": "0-4469-9",
    "country": "Вьетнам",
    "fromCountry": "Вьетнам",
@@ -4642,6 +4623,25 @@
    "to": "Санья"
   },
   {
+   "id": "0-4472-1",
+   "country": "Китай",
+   "fromCountry": "Казахстан",
+   "toCountry": "Китай",
+   "departure": "2026-12-26",
+   "returnDate": null,
+   "price": 203000,
+   "trip": "oneWay",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-17T05:29:59Z",
+   "expiresAt": "2026-12-18T05:29:59Z",
+   "sourcePostID": 4472,
+   "seats": 8,
+   "from": "Шымкент",
+   "to": "Санья"
+  },
+  {
    "id": "0-4468-7",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
@@ -4659,25 +4659,6 @@
    "seats": 1,
    "from": "Алматы",
    "to": "Фукуок"
-  },
-  {
-   "id": "0-4441-9",
-   "country": "Китай",
-   "fromCountry": "Казахстан",
-   "toCountry": "Китай",
-   "departure": "2026-12-26",
-   "returnDate": "2027-01-03",
-   "price": 258000,
-   "trip": "roundTrip",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-16T07:38:55Z",
-   "expiresAt": "2026-12-17T07:38:55Z",
-   "sourcePostID": 4441,
-   "seats": 1,
-   "from": "Шымкент",
-   "to": "Санья"
   },
   {
    "id": "0-4470-24",
@@ -6806,25 +6787,6 @@
    "seats": null,
    "from": "Санья",
    "to": "Алматы"
-  },
-  {
-   "id": "0-4441-5",
-   "country": "Китай",
-   "fromCountry": "Китай",
-   "toCountry": "Казахстан",
-   "departure": "2027-01-03",
-   "returnDate": null,
-   "price": 132000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-16T07:38:55Z",
-   "expiresAt": "2026-12-17T07:38:55Z",
-   "sourcePostID": 4441,
-   "seats": 2,
-   "from": "Санья",
-   "to": "Шымкент"
   },
   {
    "id": "0-4463-5",
