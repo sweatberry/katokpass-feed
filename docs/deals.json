@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T08:30:31.526791Z",
+ "updatedAt": "2026-12-17T08:45:27.216446Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -289,25 +289,6 @@
    "seats": 1,
    "from": "Пхукет",
    "to": "Алматы"
-  },
-  {
-   "id": "0-4447-1",
-   "country": "Мальдивы",
-   "fromCountry": "Казахстан",
-   "toCountry": "Мальдивы",
-   "departure": "2026-12-18",
-   "returnDate": null,
-   "price": 124000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-16T08:41:36Z",
-   "expiresAt": "2026-12-17T08:41:36Z",
-   "sourcePostID": 4447,
-   "seats": null,
-   "from": "Алматы",
-   "to": "Мале"
   },
   {
    "id": "0-4495-0",
@@ -686,25 +667,6 @@
    "expiresAt": "2026-12-18T06:53:23Z",
    "sourcePostID": 4482,
    "seats": 7,
-   "from": "Мале",
-   "to": "Алматы"
-  },
-  {
-   "id": "0-4447-23",
-   "country": "Мальдивы",
-   "fromCountry": "Мальдивы",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-18",
-   "returnDate": "2026-12-28",
-   "price": 235000,
-   "trip": "roundTrip",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-16T08:41:36Z",
-   "expiresAt": "2026-12-17T08:41:36Z",
-   "sourcePostID": 4447,
-   "seats": 9,
    "from": "Мале",
    "to": "Алматы"
   },
@@ -1108,25 +1070,6 @@
    "to": "Астана"
   },
   {
-   "id": "0-4447-2",
-   "country": "Мальдивы",
-   "fromCountry": "Казахстан",
-   "toCountry": "Мальдивы",
-   "departure": "2026-12-19",
-   "returnDate": null,
-   "price": 134000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-16T08:41:36Z",
-   "expiresAt": "2026-12-17T08:41:36Z",
-   "sourcePostID": 4447,
-   "seats": null,
-   "from": "Алматы",
-   "to": "Мале"
-  },
-  {
    "id": "0-4461-37",
    "country": "Таиланд",
    "fromCountry": "Казахстан",
@@ -1507,25 +1450,6 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4447-28",
-   "country": "Мальдивы",
-   "fromCountry": "Мальдивы",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-19",
-   "returnDate": "2026-12-28",
-   "price": 235000,
-   "trip": "roundTrip",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-16T08:41:36Z",
-   "expiresAt": "2026-12-17T08:41:36Z",
-   "sourcePostID": 4447,
-   "seats": null,
-   "from": "Мале",
-   "to": "Алматы"
-  },
-  {
    "id": "0-4462-17",
    "country": "Таиланд",
    "fromCountry": "Казахстан",
@@ -1830,25 +1754,6 @@
    "to": "Шымкент"
   },
   {
-   "id": "0-4447-3",
-   "country": "Мальдивы",
-   "fromCountry": "Казахстан",
-   "toCountry": "Мальдивы",
-   "departure": "2026-12-20",
-   "returnDate": null,
-   "price": 134000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-16T08:41:36Z",
-   "expiresAt": "2026-12-17T08:41:36Z",
-   "sourcePostID": 4447,
-   "seats": 1,
-   "from": "Алматы",
-   "to": "Мале"
-  },
-  {
    "id": "0-4473-1",
    "country": "Таиланд",
    "fromCountry": "Казахстан",
@@ -2113,25 +2018,6 @@
    "seats": 3,
    "from": "Алматы",
    "to": "Пхукет"
-  },
-  {
-   "id": "0-4447-31",
-   "country": "Мальдивы",
-   "fromCountry": "Мальдивы",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-20",
-   "returnDate": "2026-12-28",
-   "price": 211000,
-   "trip": "roundTrip",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-16T08:41:36Z",
-   "expiresAt": "2026-12-17T08:41:36Z",
-   "sourcePostID": 4447,
-   "seats": null,
-   "from": "Мале",
-   "to": "Алматы"
   },
   {
    "id": "0-4467-25",
@@ -2588,25 +2474,6 @@
    "seats": null,
    "from": "Дубай",
    "to": "Алматы"
-  },
-  {
-   "id": "0-4447-4",
-   "country": "Мальдивы",
-   "fromCountry": "Казахстан",
-   "toCountry": "Мальдивы",
-   "departure": "2026-12-21",
-   "returnDate": null,
-   "price": 134000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-16T08:41:36Z",
-   "expiresAt": "2026-12-17T08:41:36Z",
-   "sourcePostID": 4447,
-   "seats": null,
-   "from": "Алматы",
-   "to": "Мале"
   },
   {
    "id": "0-4461-6",
@@ -6200,25 +6067,6 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4447-11",
-   "country": "Мальдивы",
-   "fromCountry": "Мальдивы",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-28",
-   "returnDate": null,
-   "price": 148000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-16T08:41:36Z",
-   "expiresAt": "2026-12-17T08:41:36Z",
-   "sourcePostID": 4447,
-   "seats": 5,
-   "from": "Мале",
-   "to": "Алматы"
-  },
-  {
    "id": "0-4470-1",
    "country": "Китай",
    "fromCountry": "Казахстан",
@@ -6673,25 +6521,6 @@
    "seats": 5,
    "from": "Алматы",
    "to": "Бангкок"
-  },
-  {
-   "id": "0-4447-5",
-   "country": "Мальдивы",
-   "fromCountry": "Казахстан",
-   "toCountry": "Мальдивы",
-   "departure": "2026-12-29",
-   "returnDate": null,
-   "price": 283000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-16T08:41:36Z",
-   "expiresAt": "2026-12-17T08:41:36Z",
-   "sourcePostID": 4447,
-   "seats": 6,
-   "from": "Алматы",
-   "to": "Мале"
   },
   {
    "id": "0-4453-12",
@@ -7661,25 +7490,6 @@
    "seats": 1,
    "from": "Алматы",
    "to": "Пхукет"
-  },
-  {
-   "id": "0-4447-6",
-   "country": "Мальдивы",
-   "fromCountry": "Казахстан",
-   "toCountry": "Мальдивы",
-   "departure": "2027-01-01",
-   "returnDate": null,
-   "price": 283000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-16T08:41:36Z",
-   "expiresAt": "2026-12-17T08:41:36Z",
-   "sourcePostID": 4447,
-   "seats": 1,
-   "from": "Алматы",
-   "to": "Мале"
   },
   {
    "id": "0-4460-29",
