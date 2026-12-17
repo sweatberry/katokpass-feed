@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T11:45:29.250486Z",
+ "updatedAt": "2026-12-17T12:15:20.153946Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -5432,10 +5432,10 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-17T05:03:00Z",
-   "expiresAt": "2026-12-18T05:03:00Z",
+   "postedAt": "2026-12-17T12:00:46Z",
+   "expiresAt": "2026-12-18T12:00:46Z",
    "sourcePostID": 4467,
-   "seats": null,
+   "seats": 3,
    "from": "Фукуок",
    "to": "Астана"
   },
