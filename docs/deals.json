@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T04:45:22.192262Z",
+ "updatedAt": "2026-12-18T05:00:31.786036Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -1657,25 +1657,6 @@
    "seats": 1,
    "from": "Дубай",
    "to": "Ташкент"
-  },
-  {
-   "id": "0-4466-2",
-   "country": "Вьетнам",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-21",
-   "returnDate": null,
-   "price": 105000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-17T04:45:52Z",
-   "expiresAt": "2026-12-18T04:45:52Z",
-   "sourcePostID": 4466,
-   "seats": 1,
-   "from": "Нячанг",
-   "to": "Алматы"
   },
   {
    "id": "0-4468-3",
@@ -4623,25 +4604,6 @@
    "to": "Паттайя"
   },
   {
-   "id": "0-4466-9",
-   "country": "Вьетнам",
-   "fromCountry": "Казахстан",
-   "toCountry": "Вьетнам",
-   "departure": "2026-12-25",
-   "returnDate": "2027-01-01",
-   "price": 473000,
-   "trip": "roundTrip",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-17T04:45:52Z",
-   "expiresAt": "2026-12-18T04:45:52Z",
-   "sourcePostID": 4466,
-   "seats": 4,
-   "from": "Алматы",
-   "to": "Нячанг"
-  },
-  {
    "id": "0-4520-48",
    "country": "Таиланд",
    "fromCountry": "Казахстан",
@@ -6428,25 +6390,6 @@
    "to": "Астана"
   },
   {
-   "id": "0-4466-5",
-   "country": "Вьетнам",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-30",
-   "returnDate": null,
-   "price": 105000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-17T04:45:52Z",
-   "expiresAt": "2026-12-18T04:45:52Z",
-   "sourcePostID": 4466,
-   "seats": 1,
-   "from": "Нячанг",
-   "to": "Алматы"
-  },
-  {
    "id": "0-4495-24",
    "country": "ОАЭ",
    "fromCountry": "ОАЭ",
@@ -6692,25 +6635,6 @@
    "seats": null,
    "from": "Астана",
    "to": "Фукуок"
-  },
-  {
-   "id": "0-4466-10",
-   "country": "Вьетнам",
-   "fromCountry": "Казахстан",
-   "toCountry": "Вьетнам",
-   "departure": "2026-12-30",
-   "returnDate": "2027-01-06",
-   "price": 515000,
-   "trip": "roundTrip",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-17T04:45:52Z",
-   "expiresAt": "2026-12-18T04:45:52Z",
-   "sourcePostID": 4466,
-   "seats": null,
-   "from": "Алматы",
-   "to": "Нячанг"
   },
   {
    "id": "0-4517-28",
@@ -7091,25 +7015,6 @@
    "seats": null,
    "from": "Санья",
    "to": "Шымкент"
-  },
-  {
-   "id": "0-4466-6",
-   "country": "Вьетнам",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Казахстан",
-   "departure": "2027-01-01",
-   "returnDate": null,
-   "price": 145000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-17T04:45:52Z",
-   "expiresAt": "2026-12-18T04:45:52Z",
-   "sourcePostID": 4466,
-   "seats": null,
-   "from": "Нячанг",
-   "to": "Алматы"
   },
   {
    "id": "0-4468-38",
@@ -7663,25 +7568,6 @@
    "to": "Фукуок"
   },
   {
-   "id": "0-4466-7",
-   "country": "Вьетнам",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Казахстан",
-   "departure": "2027-01-05",
-   "returnDate": null,
-   "price": 253000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-17T04:45:52Z",
-   "expiresAt": "2026-12-18T04:45:52Z",
-   "sourcePostID": 4466,
-   "seats": null,
-   "from": "Нячанг",
-   "to": "Алматы"
-  },
-  {
    "id": "0-4498-15",
    "country": "Египет",
    "fromCountry": "Казахстан",
@@ -7815,25 +7701,6 @@
    "to": "Шарм-эш-Шейх"
   },
   {
-   "id": "0-4466-8",
-   "country": "Вьетнам",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Казахстан",
-   "departure": "2027-01-06",
-   "returnDate": null,
-   "price": 253000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-17T04:45:52Z",
-   "expiresAt": "2026-12-18T04:45:52Z",
-   "sourcePostID": 4466,
-   "seats": null,
-   "from": "Нячанг",
-   "to": "Алматы"
-  },
-  {
    "id": "0-4499-12",
    "country": "Египет",
    "fromCountry": "Казахстан",
@@ -7870,25 +7737,6 @@
    "seats": null,
    "from": "Алматы",
    "to": "Гоа"
-  },
-  {
-   "id": "0-4466-11",
-   "country": "Вьетнам",
-   "fromCountry": "Казахстан",
-   "toCountry": "Вьетнам",
-   "departure": "2027-01-06",
-   "returnDate": "2027-01-13",
-   "price": 417000,
-   "trip": "roundTrip",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-17T04:45:52Z",
-   "expiresAt": "2026-12-18T04:45:52Z",
-   "sourcePostID": 4466,
-   "seats": null,
-   "from": "Алматы",
-   "to": "Нячанг"
   },
   {
    "id": "0-4486-5",
@@ -8155,25 +8003,6 @@
    "seats": null,
    "from": "Алматы",
    "to": "Гоа"
-  },
-  {
-   "id": "0-4466-12",
-   "country": "Вьетнам",
-   "fromCountry": "Казахстан",
-   "toCountry": "Вьетнам",
-   "departure": "2027-01-08",
-   "returnDate": "2027-01-15",
-   "price": 374000,
-   "trip": "roundTrip",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-17T04:45:52Z",
-   "expiresAt": "2026-12-18T04:45:52Z",
-   "sourcePostID": 4466,
-   "seats": null,
-   "from": "Алматы",
-   "to": "Нячанг"
   },
   {
    "id": "0-4523-1",
@@ -8478,25 +8307,6 @@
    "seats": null,
    "from": "Астана",
    "to": "Фукуок"
-  },
-  {
-   "id": "0-4466-13",
-   "country": "Вьетнам",
-   "fromCountry": "Казахстан",
-   "toCountry": "Вьетнам",
-   "departure": "2027-01-10",
-   "returnDate": "2027-01-18",
-   "price": 374000,
-   "trip": "roundTrip",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-17T04:45:52Z",
-   "expiresAt": "2026-12-18T04:45:52Z",
-   "sourcePostID": 4466,
-   "seats": 9,
-   "from": "Алматы",
-   "to": "Нячанг"
   },
   {
    "id": "0-4521-32",
@@ -9069,25 +8879,6 @@
    "to": "Гоа"
   },
   {
-   "id": "0-4466-14",
-   "country": "Вьетнам",
-   "fromCountry": "Казахстан",
-   "toCountry": "Вьетнам",
-   "departure": "2027-01-13",
-   "returnDate": "2027-01-20",
-   "price": 371000,
-   "trip": "roundTrip",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-17T04:45:52Z",
-   "expiresAt": "2026-12-18T04:45:52Z",
-   "sourcePostID": 4466,
-   "seats": null,
-   "from": "Алматы",
-   "to": "Нячанг"
-  },
-  {
    "id": "0-4471-12",
    "country": "Китай",
    "fromCountry": "Казахстан",
@@ -9297,25 +9088,6 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4466-0",
-   "country": "Вьетнам",
-   "fromCountry": "Казахстан",
-   "toCountry": "Вьетнам",
-   "departure": "2027-01-15",
-   "returnDate": null,
-   "price": 179000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-17T04:45:52Z",
-   "expiresAt": "2026-12-18T04:45:52Z",
-   "sourcePostID": 4466,
-   "seats": null,
-   "from": "Алматы",
-   "to": "Нячанг"
-  },
-  {
    "id": "0-4476-11",
    "country": "ОАЭ",
    "fromCountry": "Казахстан",
@@ -9409,25 +9181,6 @@
    "seats": null,
    "from": "Алматы",
    "to": "Паттайя"
-  },
-  {
-   "id": "0-4466-15",
-   "country": "Вьетнам",
-   "fromCountry": "Казахстан",
-   "toCountry": "Вьетнам",
-   "departure": "2027-01-15",
-   "returnDate": "2027-01-22",
-   "price": 371000,
-   "trip": "roundTrip",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-17T04:45:52Z",
-   "expiresAt": "2026-12-18T04:45:52Z",
-   "sourcePostID": 4466,
-   "seats": null,
-   "from": "Алматы",
-   "to": "Нячанг"
   },
   {
    "id": "0-4498-19",
@@ -9561,25 +9314,6 @@
    "seats": null,
    "from": "Астана",
    "to": "Шарм-эш-Шейх"
-  },
-  {
-   "id": "0-4466-16",
-   "country": "Вьетнам",
-   "fromCountry": "Казахстан",
-   "toCountry": "Вьетнам",
-   "departure": "2027-01-17",
-   "returnDate": "2027-01-25",
-   "price": 352000,
-   "trip": "roundTrip",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-17T04:45:52Z",
-   "expiresAt": "2026-12-18T04:45:52Z",
-   "sourcePostID": 4466,
-   "seats": null,
-   "from": "Алматы",
-   "to": "Нячанг"
   },
   {
    "id": "0-4471-15",
@@ -9848,25 +9582,6 @@
    "to": "Санья"
   },
   {
-   "id": "0-4466-17",
-   "country": "Вьетнам",
-   "fromCountry": "Казахстан",
-   "toCountry": "Вьетнам",
-   "departure": "2027-01-20",
-   "returnDate": "2027-01-27",
-   "price": 371000,
-   "trip": "roundTrip",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-17T04:45:52Z",
-   "expiresAt": "2026-12-18T04:45:52Z",
-   "sourcePostID": 4466,
-   "seats": null,
-   "from": "Алматы",
-   "to": "Нячанг"
-  },
-  {
    "id": "0-4470-33",
    "country": "Китай",
    "fromCountry": "Казахстан",
@@ -10017,25 +9732,6 @@
    "seats": null,
    "from": "Алматы",
    "to": "Паттайя"
-  },
-  {
-   "id": "0-4466-18",
-   "country": "Вьетнам",
-   "fromCountry": "Казахстан",
-   "toCountry": "Вьетнам",
-   "departure": "2027-01-22",
-   "returnDate": "2027-01-29",
-   "price": 374000,
-   "trip": "roundTrip",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-17T04:45:52Z",
-   "expiresAt": "2026-12-18T04:45:52Z",
-   "sourcePostID": 4466,
-   "seats": null,
-   "from": "Алматы",
-   "to": "Нячанг"
   },
   {
    "id": "0-4467-34",
@@ -10416,25 +10112,6 @@
    "seats": null,
    "from": "Алматы",
    "to": "Санья"
-  },
-  {
-   "id": "0-4466-20",
-   "country": "Вьетнам",
-   "fromCountry": "Казахстан",
-   "toCountry": "Вьетнам",
-   "departure": "2027-01-27",
-   "returnDate": "2027-02-03",
-   "price": 462000,
-   "trip": "roundTrip",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-17T04:45:52Z",
-   "expiresAt": "2026-12-18T04:45:52Z",
-   "sourcePostID": 4466,
-   "seats": null,
-   "from": "Алматы",
-   "to": "Нячанг"
   },
   {
    "id": "0-4472-14",
