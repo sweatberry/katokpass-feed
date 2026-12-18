@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T13:15:42.183671Z",
+ "updatedAt": "2026-12-18T13:45:37.273761Z",
  "tours": [
   {
    "id": "39",
@@ -417,6 +417,114 @@
    "telegram": "https://t.me/sweatberry_app/146"
   },
   {
+   "id": "156",
+   "title": "Япония, Южная Корея",
+   "country": "Япония",
+   "countries": [
+    "Япония",
+    "Южная Корея"
+   ],
+   "flags": [
+    "🇯🇵",
+    "🇰🇷"
+   ],
+   "summary": "Япония — страна восхитительной культуры и удивительных достижений.",
+   "description": null,
+   "departure": "2027-03-23",
+   "returnDate": "2027-04-03",
+   "nights": 11,
+   "datesNote": null,
+   "explicitYear": true,
+   "priceFrom": 1590000,
+   "currency": "₸",
+   "variants": [
+    {
+     "route": "Япония – Южная Корея:",
+     "departure": "2027-03-23",
+     "returnDate": "2027-04-03",
+     "nights": 11,
+     "datesNote": null,
+     "explicitYear": true,
+     "priceFrom": 2340000,
+     "currency": "₸"
+    },
+    {
+     "route": "Япония",
+     "departure": "2027-03-23",
+     "returnDate": "2027-03-30",
+     "nights": 7,
+     "datesNote": null,
+     "explicitYear": true,
+     "priceFrom": 1590000,
+     "currency": "₸"
+    },
+    {
+     "route": "Япония – Южная Корея",
+     "departure": "2027-04-02",
+     "returnDate": "2027-04-13",
+     "nights": 11,
+     "datesNote": null,
+     "explicitYear": true,
+     "priceFrom": 1790000,
+     "currency": "₸"
+    },
+    {
+     "route": "Япония",
+     "departure": "2027-04-02",
+     "returnDate": "2027-04-09",
+     "nights": 7,
+     "datesNote": null,
+     "explicitYear": true,
+     "priceFrom": 1590000,
+     "currency": "₸"
+    }
+   ],
+   "route": [
+    {
+     "title": "🇯🇵 Япония",
+     "text": "Япония — страна восхитительной культуры и удивительных достижений. Исследуем новые города и окунемся в мир цветущих сакур! Не можем дождаться, когда посетим императорский дворец и попробуем настоящую японскую кухню! 🍣"
+    },
+    {
+     "title": "🇰🇷 Южная Корея",
+     "text": "Во второй части тура вас ждут Пусан и Сеул — два крупнейших города Южной Кореи. Вы окунетесь в уникальную атмосферу этих мест, сочетающих в себе древние традиции и передовые технологии. Гуляя по улицам Сеула, вы сможете посетить места, где снимались знаменитые корейские дорамы, и почувствовать себя героем любимых сериалов."
+    }
+   ],
+   "highlights": null,
+   "programme": null,
+   "includes": null,
+   "excludes": null,
+   "prepayment": "500 000 ₸",
+   "groupSize": null,
+   "seatsLeft": null,
+   "note": null,
+   "photos": [
+    "signature/5271916174109254779.jpg",
+    "signature/5271916174109254780.jpg",
+    "signature/5271916174109254781.jpg",
+    "signature/5271916174109254782.jpg",
+    "signature/5271916174109254783.jpg",
+    "signature/5271916174109254784.jpg",
+    "signature/5271916174109254785.jpg",
+    "signature/5271916174109254786.jpg",
+    "signature/5271916174109254787.jpg"
+   ],
+   "whatsApp": "77787379977",
+   "isSoldOut": false,
+   "thumbs": [
+    "signature/thumbs/5271916174109254779.jpg",
+    "signature/thumbs/5271916174109254780.jpg",
+    "signature/thumbs/5271916174109254781.jpg",
+    "signature/thumbs/5271916174109254782.jpg",
+    "signature/thumbs/5271916174109254783.jpg",
+    "signature/thumbs/5271916174109254784.jpg",
+    "signature/thumbs/5271916174109254785.jpg",
+    "signature/thumbs/5271916174109254786.jpg",
+    "signature/thumbs/5271916174109254787.jpg"
+   ],
+   "postedAt": "2026-12-18T13:38:10Z",
+   "telegram": "https://t.me/sweatberry_app/156"
+  },
+  {
    "id": "122",
    "title": "Англия — Шотландия — Ирландия",
    "country": "Англия",
@@ -518,6 +626,61 @@
    ],
    "postedAt": "2026-11-03T10:51:11Z",
    "telegram": "https://t.me/sweatberry_app/122"
+  },
+  {
+   "id": "159",
+   "title": "Летим на концерт Димаша Кудайбергена в Абу-Даби!",
+   "country": "Казахстан",
+   "countries": [
+    "Казахстан",
+    "ОАЭ"
+   ],
+   "flags": [
+    "🇰🇿",
+    "🇦🇪"
+   ],
+   "summary": "В мае отправляемся в ОАЭ на концерт нашего соотечественника, который своим невероятным голосом покорил миллионы слушателей по всему миру! Шесть октав, удивительное сочетание классического и современного вокала и исполнение, от которого мурашки по коже. Уже 9 мая 2027 года Димаш выступит на Etihad Arena в рамках своего мирового тура DIMENSIONS, и мы станем частью этого музыкального события! ❤",
+   "description": "Но одним концертом не ограничимся! Погуляем по Дубаю, увидим знаменитый Burj Khalifa, отдохнём на пляжах Персидского залива и посетим футуристический музей teamLab Phenomena и Лувр Абу-Даби.\n\nХочешь услышать невероятный голос Димаша вживую, поддержать нашего артиста на мировой сцене и провести несколько дней в солнечных Эмиратах? Полетели с нами! 🫂",
+   "departure": "2027-05-06",
+   "returnDate": "2027-05-10",
+   "nights": 4,
+   "datesNote": null,
+   "explicitYear": true,
+   "priceFrom": 690000,
+   "currency": "₸",
+   "variants": null,
+   "route": null,
+   "highlights": null,
+   "programme": null,
+   "includes": [
+    "Проживание в отеле TRYP by Wyndham 4* в Дубае, двухместное размещение",
+    "Завтраки",
+    "Трансфер с/в аэропорта в отель",
+    "Трансфер с/в отеля в Абу-Даби на концерт Димаша Кудайбергена",
+    "Билет на концерт Димаша Кудайбергена",
+    "Входные билеты в музей Louvre Abu Dhabi и Team Lab",
+    "Сопровождение",
+    "Страховка"
+   ],
+   "excludes": [
+    "Международные перелёты",
+    "Питание",
+    "Карманные расходы"
+   ],
+   "prepayment": "300 000 ₸",
+   "groupSize": null,
+   "seatsLeft": null,
+   "note": null,
+   "photos": [
+    "signature/5271916174109254790.jpg"
+   ],
+   "whatsApp": "77787379977",
+   "isSoldOut": false,
+   "thumbs": [
+    "signature/thumbs/5271916174109254790.jpg"
+   ],
+   "postedAt": "2026-12-18T13:43:19Z",
+   "telegram": "https://t.me/sweatberry_app/159"
   },
   {
    "id": "139",
