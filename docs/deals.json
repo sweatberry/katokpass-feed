@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T12:15:28.848002Z",
+ "updatedAt": "2026-12-18T12:29:31.786480Z",
  "settings": {
   "whatsApp": "77001112070",
   "ttlHours": 24.0
@@ -253,25 +253,6 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4516-0",
-   "country": "ОАЭ",
-   "fromCountry": "Казахстан",
-   "toCountry": "ОАЭ",
-   "departure": "2026-12-19",
-   "returnDate": null,
-   "price": 108000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "уточняйте",
-   "agency": "",
-   "postedAt": "2026-12-18T06:11:19Z",
-   "expiresAt": "2026-12-19T06:11:19Z",
-   "sourcePostID": 4516,
-   "seats": 9,
-   "from": "Алматы",
-   "to": "Дубай"
-  },
-  {
    "id": "0-4553-48",
    "country": "Таиланд",
    "fromCountry": "Казахстан",
@@ -289,6 +270,25 @@
    "seats": 1,
    "from": "Шымкент",
    "to": "Бангкок"
+  },
+  {
+   "id": "0-4533-0",
+   "country": "ОАЭ",
+   "fromCountry": "Казахстан",
+   "toCountry": "ОАЭ",
+   "departure": "2026-12-19",
+   "returnDate": null,
+   "price": 128000,
+   "trip": "oneWay",
+   "airline": "Чартер",
+   "baggage": "23 + 8 кг",
+   "agency": "",
+   "postedAt": "2026-12-18T06:11:19Z",
+   "expiresAt": "2026-12-19T06:11:19Z",
+   "sourcePostID": 4533,
+   "seats": 9,
+   "from": "Алматы",
+   "to": "Дубай"
   },
   {
    "id": "0-4533-11",
@@ -937,44 +937,6 @@
    "to": "Шымкент"
   },
   {
-   "id": "0-4516-10",
-   "country": "ОАЭ",
-   "fromCountry": "Казахстан",
-   "toCountry": "ОАЭ",
-   "departure": "2026-12-20",
-   "returnDate": "2026-12-27",
-   "price": 116000,
-   "trip": "roundTrip",
-   "airline": "Чартер",
-   "baggage": "уточняйте",
-   "agency": "",
-   "postedAt": "2026-12-18T10:46:05Z",
-   "expiresAt": "2026-12-19T10:46:05Z",
-   "sourcePostID": 4516,
-   "seats": 2,
-   "from": "Астана",
-   "to": "Дубай"
-  },
-  {
-   "id": "0-4516-3",
-   "country": "ОАЭ",
-   "fromCountry": "Казахстан",
-   "toCountry": "ОАЭ",
-   "departure": "2026-12-20",
-   "returnDate": "2026-12-27",
-   "price": 116000,
-   "trip": "roundTrip",
-   "airline": "Чартер",
-   "baggage": "уточняйте",
-   "agency": "",
-   "postedAt": "2026-12-18T10:45:58Z",
-   "expiresAt": "2026-12-19T10:45:58Z",
-   "sourcePostID": 4516,
-   "seats": 3,
-   "from": "Алматы",
-   "to": "Дубай"
-  },
-  {
    "id": "0-4534-1",
    "country": "ОАЭ",
    "fromCountry": "Казахстан",
@@ -1222,6 +1184,25 @@
    "to": "Алматы"
   },
   {
+   "id": "0-4556-14",
+   "country": "ОАЭ",
+   "fromCountry": "Казахстан",
+   "toCountry": "ОАЭ",
+   "departure": "2026-12-20",
+   "returnDate": "2026-12-27",
+   "price": 156000,
+   "trip": "roundTrip",
+   "airline": "Чартер",
+   "baggage": "23 + 8 кг",
+   "agency": "",
+   "postedAt": "2026-12-18T10:45:58Z",
+   "expiresAt": "2026-12-19T10:45:58Z",
+   "sourcePostID": 4556,
+   "seats": 3,
+   "from": "Алматы",
+   "to": "Дубай"
+  },
+  {
    "id": "0-4534-13",
    "country": "ОАЭ",
    "fromCountry": "ОАЭ",
@@ -1239,6 +1220,25 @@
    "seats": null,
    "from": "Дубай",
    "to": "Астана"
+  },
+  {
+   "id": "0-4557-12",
+   "country": "ОАЭ",
+   "fromCountry": "Казахстан",
+   "toCountry": "ОАЭ",
+   "departure": "2026-12-20",
+   "returnDate": "2026-12-27",
+   "price": 160000,
+   "trip": "roundTrip",
+   "airline": "Чартер",
+   "baggage": "23 + 8 кг",
+   "agency": "",
+   "postedAt": "2026-12-18T10:46:05Z",
+   "expiresAt": "2026-12-19T10:46:05Z",
+   "sourcePostID": 4557,
+   "seats": 2,
+   "from": "Астана",
+   "to": "Дубай"
   },
   {
    "id": "0-4536-1",
@@ -6806,25 +6806,6 @@
    "seats": 2,
    "from": "Алматы",
    "to": "Фукуок"
-  },
-  {
-   "id": "0-4516-18",
-   "country": "ОАЭ",
-   "fromCountry": "Казахстан",
-   "toCountry": "ОАЭ",
-   "departure": "2026-12-28",
-   "returnDate": "2027-01-04",
-   "price": 405000,
-   "trip": "roundTrip",
-   "airline": "Чартер",
-   "baggage": "уточняйте",
-   "agency": "",
-   "postedAt": "2026-12-17T12:15:55Z",
-   "expiresAt": "2026-12-18T12:15:55Z",
-   "sourcePostID": 4516,
-   "seats": 2,
-   "from": "Астана",
-   "to": "Дубай"
   },
   {
    "id": "0-4521-26",
