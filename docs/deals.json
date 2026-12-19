@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T06:30:27.845255Z",
+ "updatedAt": "2026-12-19T06:45:26.505024Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -710,25 +710,6 @@
    "to": "Шарм-эш-Шейх"
   },
   {
-   "id": "0-4538-2",
-   "country": "ОАЭ",
-   "fromCountry": "ОАЭ",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-21",
-   "returnDate": null,
-   "price": 97000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-18T06:33:55Z",
-   "expiresAt": "2026-12-19T06:33:55Z",
-   "sourcePostID": 4538,
-   "seats": 6,
-   "from": "Дубай",
-   "to": "Алматы"
-  },
-  {
    "id": "0-4541-2",
    "country": "Мальдивы",
    "fromCountry": "Мальдивы",
@@ -746,25 +727,6 @@
    "seats": null,
    "from": "Мале",
    "to": "Алматы"
-  },
-  {
-   "id": "0-4538-4",
-   "country": "ОАЭ",
-   "fromCountry": "ОАЭ",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-21",
-   "returnDate": null,
-   "price": 108000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-18T06:33:55Z",
-   "expiresAt": "2026-12-19T06:33:55Z",
-   "sourcePostID": 4538,
-   "seats": null,
-   "from": "Дубай",
-   "to": "Астана"
   },
   {
    "id": "0-4560-2",
@@ -1221,25 +1183,6 @@
    "seats": null,
    "from": "Астана",
    "to": "Шарм-эш-Шейх"
-  },
-  {
-   "id": "0-4538-5",
-   "country": "ОАЭ",
-   "fromCountry": "ОАЭ",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-22",
-   "returnDate": null,
-   "price": 97000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-18T06:33:55Z",
-   "expiresAt": "2026-12-19T06:33:55Z",
-   "sourcePostID": 4538,
-   "seats": 9,
-   "from": "Дубай",
-   "to": "Астана"
   },
   {
    "id": "0-4582-2",
@@ -1717,25 +1660,6 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4538-6",
-   "country": "ОАЭ",
-   "fromCountry": "ОАЭ",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-23",
-   "returnDate": null,
-   "price": 97000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-18T06:33:55Z",
-   "expiresAt": "2026-12-19T06:33:55Z",
-   "sourcePostID": 4538,
-   "seats": 7,
-   "from": "Дубай",
-   "to": "Астана"
-  },
-  {
    "id": "0-4570-2",
    "country": "ОАЭ",
    "fromCountry": "Казахстан",
@@ -1791,25 +1715,6 @@
    "seats": 1,
    "from": "Астана",
    "to": "Фукуок"
-  },
-  {
-   "id": "0-4538-0",
-   "country": "ОАЭ",
-   "fromCountry": "Казахстан",
-   "toCountry": "ОАЭ",
-   "departure": "2026-12-23",
-   "returnDate": null,
-   "price": 123000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-18T06:33:55Z",
-   "expiresAt": "2026-12-19T06:33:55Z",
-   "sourcePostID": 4538,
-   "seats": null,
-   "from": "Алматы",
-   "to": "Дубай"
   },
   {
    "id": "0-4585-1",
@@ -2246,25 +2151,6 @@
    "sourcePostID": 4581,
    "seats": 1,
    "from": "Фукуок",
-   "to": "Астана"
-  },
-  {
-   "id": "0-4538-7",
-   "country": "ОАЭ",
-   "fromCountry": "ОАЭ",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-24",
-   "returnDate": null,
-   "price": 93000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-18T06:33:55Z",
-   "expiresAt": "2026-12-19T06:33:55Z",
-   "sourcePostID": 4538,
-   "seats": null,
-   "from": "Дубай",
    "to": "Астана"
   },
   {
@@ -2895,25 +2781,6 @@
    "to": "Уральск"
   },
   {
-   "id": "0-4538-8",
-   "country": "ОАЭ",
-   "fromCountry": "ОАЭ",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-25",
-   "returnDate": null,
-   "price": 93000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-18T06:33:55Z",
-   "expiresAt": "2026-12-19T06:33:55Z",
-   "sourcePostID": 4538,
-   "seats": null,
-   "from": "Дубай",
-   "to": "Астана"
-  },
-  {
    "id": "0-4541-3",
    "country": "Мальдивы",
    "fromCountry": "Мальдивы",
@@ -3007,25 +2874,6 @@
    "seats": 4,
    "from": "Бангкок",
    "to": "Алматы"
-  },
-  {
-   "id": "0-4538-1",
-   "country": "ОАЭ",
-   "fromCountry": "Казахстан",
-   "toCountry": "ОАЭ",
-   "departure": "2026-12-25",
-   "returnDate": null,
-   "price": 153000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-18T06:33:55Z",
-   "expiresAt": "2026-12-19T06:33:55Z",
-   "sourcePostID": 4538,
-   "seats": null,
-   "from": "Алматы",
-   "to": "Дубай"
   },
   {
    "id": "0-4561-3",
