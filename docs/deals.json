@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T07:45:30.368820Z",
+ "updatedAt": "2026-12-20T08:00:42.849661Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -368,7 +368,7 @@
    "to": "Дубай"
   },
   {
-   "id": "0-4598-10",
+   "id": "0-4625-8",
    "country": "Египет",
    "fromCountry": "Египет",
    "toCountry": "Казахстан",
@@ -379,9 +379,9 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-19T08:05:18Z",
-   "expiresAt": "2026-12-20T08:05:18Z",
-   "sourcePostID": 4598,
+   "postedAt": "2026-12-20T07:48:47Z",
+   "expiresAt": "2026-12-21T07:48:47Z",
+   "sourcePostID": 4625,
    "seats": null,
    "from": "Шарм-эш-Шейх",
    "to": "Актобе"
@@ -406,6 +406,25 @@
    "to": "Шымкент"
   },
   {
+   "id": "0-4625-5",
+   "country": "Египет",
+   "fromCountry": "Казахстан",
+   "toCountry": "Египет",
+   "departure": "2026-12-22",
+   "returnDate": null,
+   "price": 66000,
+   "trip": "oneWay",
+   "airline": "Air Cairo",
+   "baggage": "20 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-20T07:48:47Z",
+   "expiresAt": "2026-12-21T07:48:47Z",
+   "sourcePostID": 4625,
+   "seats": 1,
+   "from": "Актобе",
+   "to": "Шарм-эш-Шейх"
+  },
+  {
    "id": "0-4624-4",
    "country": "Египет",
    "fromCountry": "Египет",
@@ -423,25 +442,6 @@
    "seats": null,
    "from": "Шарм-эш-Шейх",
    "to": "Астана"
-  },
-  {
-   "id": "0-4598-7",
-   "country": "Египет",
-   "fromCountry": "Казахстан",
-   "toCountry": "Египет",
-   "departure": "2026-12-22",
-   "returnDate": null,
-   "price": 66000,
-   "trip": "oneWay",
-   "airline": "Air Cairo",
-   "baggage": "20 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-19T08:05:18Z",
-   "expiresAt": "2026-12-20T08:05:18Z",
-   "sourcePostID": 4598,
-   "seats": null,
-   "from": "Актобе",
-   "to": "Шарм-эш-Шейх"
   },
   {
    "id": "0-4624-1",
@@ -919,7 +919,7 @@
    "to": "Фукуок"
   },
   {
-   "id": "0-4598-12",
+   "id": "0-4625-10",
    "country": "Египет",
    "fromCountry": "Казахстан",
    "toCountry": "Египет",
@@ -930,10 +930,10 @@
    "airline": "Air Cairo / SCAT",
    "baggage": "зависит от авиакомпании: Air Cairo — 20 + 5 кг, SCAT — 23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-19T08:05:18Z",
-   "expiresAt": "2026-12-20T08:05:18Z",
-   "sourcePostID": 4598,
-   "seats": null,
+   "postedAt": "2026-12-20T07:48:47Z",
+   "expiresAt": "2026-12-21T07:48:47Z",
+   "sourcePostID": 4625,
+   "seats": 1,
    "from": "Актобе",
    "to": "Шарм-эш-Шейх"
   },
@@ -2230,6 +2230,44 @@
    "to": "Астана"
   },
   {
+   "id": "0-4625-19",
+   "country": "Египет",
+   "fromCountry": "Казахстан",
+   "toCountry": "Египет",
+   "departure": "2026-12-25",
+   "returnDate": null,
+   "price": 90000,
+   "trip": "oneWay",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-20T07:48:47Z",
+   "expiresAt": "2026-12-21T07:48:47Z",
+   "sourcePostID": 4625,
+   "seats": null,
+   "from": "Уральск",
+   "to": "Шарм-эш-Шейх"
+  },
+  {
+   "id": "0-4625-20",
+   "country": "Египет",
+   "fromCountry": "Египет",
+   "toCountry": "Казахстан",
+   "departure": "2026-12-25",
+   "returnDate": null,
+   "price": 90000,
+   "trip": "oneWay",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-20T07:48:47Z",
+   "expiresAt": "2026-12-21T07:48:47Z",
+   "sourcePostID": 4625,
+   "seats": 1,
+   "from": "Шарм-эш-Шейх",
+   "to": "Уральск"
+  },
+  {
    "id": "0-4591-7",
    "country": "ОАЭ",
    "fromCountry": "ОАЭ",
@@ -2380,6 +2418,25 @@
    "seats": null,
    "from": "Алматы",
    "to": "Шарджа"
+  },
+  {
+   "id": "0-4625-21",
+   "country": "Египет",
+   "fromCountry": "Казахстан",
+   "toCountry": "Египет",
+   "departure": "2026-12-25",
+   "returnDate": "2027-01-01",
+   "price": 150000,
+   "trip": "roundTrip",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-20T07:48:47Z",
+   "expiresAt": "2026-12-21T07:48:47Z",
+   "sourcePostID": 4625,
+   "seats": null,
+   "from": "Уральск",
+   "to": "Шарм-эш-Шейх"
   },
   {
    "id": "0-4592-1",
@@ -4160,8 +4217,8 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-19T08:05:18Z",
-   "expiresAt": "2026-12-20T08:05:18Z",
+   "postedAt": "2026-12-20T07:48:47Z",
+   "expiresAt": "2026-12-21T07:48:47Z",
    "sourcePostID": 4598,
    "seats": 1,
    "from": "Шарм-эш-Шейх",
@@ -4244,7 +4301,7 @@
    "to": "Фукуок"
   },
   {
-   "id": "0-4598-13",
+   "id": "0-4625-11",
    "country": "Египет",
    "fromCountry": "Казахстан",
    "toCountry": "Египет",
@@ -4255,9 +4312,9 @@
    "airline": "Air Cairo / SCAT",
    "baggage": "зависит от авиакомпании: Air Cairo — 20 + 5 кг, SCAT — 23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-19T08:05:18Z",
-   "expiresAt": "2026-12-20T08:05:18Z",
-   "sourcePostID": 4598,
+   "postedAt": "2026-12-20T07:48:47Z",
+   "expiresAt": "2026-12-21T07:48:47Z",
+   "sourcePostID": 4625,
    "seats": 2,
    "from": "Актобе",
    "to": "Шарм-эш-Шейх"
@@ -4624,7 +4681,7 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4598-8",
+   "id": "0-4625-6",
    "country": "Египет",
    "fromCountry": "Казахстан",
    "toCountry": "Египет",
@@ -4635,9 +4692,9 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-19T08:05:18Z",
-   "expiresAt": "2026-12-20T08:05:18Z",
-   "sourcePostID": 4598,
+   "postedAt": "2026-12-20T07:48:47Z",
+   "expiresAt": "2026-12-21T07:48:47Z",
+   "sourcePostID": 4625,
    "seats": 1,
    "from": "Актобе",
    "to": "Шарм-эш-Шейх"
@@ -5061,7 +5118,7 @@
    "to": "Пхукет"
   },
   {
-   "id": "0-4598-18",
+   "id": "0-4625-17",
    "country": "Египет",
    "fromCountry": "Египет",
    "toCountry": "Казахстан",
@@ -5072,9 +5129,9 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-19T08:05:18Z",
-   "expiresAt": "2026-12-20T08:05:18Z",
-   "sourcePostID": 4598,
+   "postedAt": "2026-12-20T07:48:47Z",
+   "expiresAt": "2026-12-21T07:48:47Z",
+   "sourcePostID": 4625,
    "seats": null,
    "from": "Шарм-эш-Шейх",
    "to": "Костанай"
@@ -5745,6 +5802,25 @@
    "to": "Фукуок"
   },
   {
+   "id": "0-4625-0",
+   "country": "Египет",
+   "fromCountry": "Казахстан",
+   "toCountry": "Египет",
+   "departure": "2027-01-04",
+   "returnDate": null,
+   "price": 201000,
+   "trip": "oneWay",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-20T07:48:47Z",
+   "expiresAt": "2026-12-21T07:48:47Z",
+   "sourcePostID": 4625,
+   "seats": 1,
+   "from": "Шымкент",
+   "to": "Шарм-эш-Шейх"
+  },
+  {
    "id": "0-4610-2",
    "country": "Китай",
    "fromCountry": "Казахстан",
@@ -5762,25 +5838,6 @@
    "seats": 3,
    "from": "Алматы",
    "to": "Санья"
-  },
-  {
-   "id": "0-4598-1",
-   "country": "Египет",
-   "fromCountry": "Казахстан",
-   "toCountry": "Египет",
-   "departure": "2027-01-04",
-   "returnDate": null,
-   "price": 201000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-19T08:05:18Z",
-   "expiresAt": "2026-12-20T08:05:18Z",
-   "sourcePostID": 4598,
-   "seats": 1,
-   "from": "Шымкент",
-   "to": "Шарм-эш-Шейх"
   },
   {
    "id": "0-4615-7",
@@ -5992,7 +6049,7 @@
    "to": "Пхукет"
   },
   {
-   "id": "0-4598-9",
+   "id": "0-4625-7",
    "country": "Египет",
    "fromCountry": "Казахстан",
    "toCountry": "Египет",
@@ -6003,9 +6060,9 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-19T08:05:18Z",
-   "expiresAt": "2026-12-20T08:05:18Z",
-   "sourcePostID": 4598,
+   "postedAt": "2026-12-20T07:48:47Z",
+   "expiresAt": "2026-12-21T07:48:47Z",
+   "sourcePostID": 4625,
    "seats": 1,
    "from": "Актобе",
    "to": "Шарм-эш-Шейх"
@@ -6201,7 +6258,7 @@
    "to": "Фукуок"
   },
   {
-   "id": "0-4598-2",
+   "id": "0-4625-1",
    "country": "Египет",
    "fromCountry": "Казахстан",
    "toCountry": "Египет",
@@ -6212,9 +6269,9 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-19T08:05:18Z",
-   "expiresAt": "2026-12-20T08:05:18Z",
-   "sourcePostID": 4598,
+   "postedAt": "2026-12-20T07:48:47Z",
+   "expiresAt": "2026-12-21T07:48:47Z",
+   "sourcePostID": 4625,
    "seats": 1,
    "from": "Шымкент",
    "to": "Шарм-эш-Шейх"
@@ -6516,8 +6573,8 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-19T08:05:18Z",
-   "expiresAt": "2026-12-20T08:05:18Z",
+   "postedAt": "2026-12-20T07:48:47Z",
+   "expiresAt": "2026-12-21T07:48:47Z",
    "sourcePostID": 4598,
    "seats": null,
    "from": "Костанай",
@@ -6999,7 +7056,7 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4598-14",
+   "id": "0-4625-12",
    "country": "Египет",
    "fromCountry": "Казахстан",
    "toCountry": "Египет",
@@ -7007,12 +7064,12 @@
    "returnDate": "2027-01-19",
    "price": 255000,
    "trip": "roundTrip",
-   "airline": "Air Cairo / SCAT",
-   "baggage": "зависит от авиакомпании: Air Cairo — 20 + 5 кг, SCAT — 23 + 5 кг",
+   "airline": "Air Cairo",
+   "baggage": "20 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-19T08:05:18Z",
-   "expiresAt": "2026-12-20T08:05:18Z",
-   "sourcePostID": 4598,
+   "postedAt": "2026-12-20T07:48:47Z",
+   "expiresAt": "2026-12-21T07:48:47Z",
+   "sourcePostID": 4625,
    "seats": null,
    "from": "Актобе",
    "to": "Шарм-эш-Шейх"
@@ -7151,7 +7208,7 @@
    "to": "Санья"
   },
   {
-   "id": "0-4598-4",
+   "id": "0-4625-2",
    "country": "Египет",
    "fromCountry": "Египет",
    "toCountry": "Казахстан",
@@ -7162,9 +7219,9 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-19T08:05:18Z",
-   "expiresAt": "2026-12-20T08:05:18Z",
-   "sourcePostID": 4598,
+   "postedAt": "2026-12-20T07:48:47Z",
+   "expiresAt": "2026-12-21T07:48:47Z",
+   "sourcePostID": 4625,
    "seats": 9,
    "from": "Шарм-эш-Шейх",
    "to": "Шымкент"
@@ -7816,7 +7873,7 @@
    "to": "Санья"
   },
   {
-   "id": "0-4598-5",
+   "id": "0-4625-3",
    "country": "Египет",
    "fromCountry": "Египет",
    "toCountry": "Казахстан",
@@ -7827,9 +7884,9 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-19T08:05:18Z",
-   "expiresAt": "2026-12-20T08:05:18Z",
-   "sourcePostID": 4598,
+   "postedAt": "2026-12-20T07:48:47Z",
+   "expiresAt": "2026-12-21T07:48:47Z",
+   "sourcePostID": 4625,
    "seats": null,
    "from": "Шарм-эш-Шейх",
    "to": "Шымкент"
@@ -8006,7 +8063,7 @@
    "to": "Бангкок"
   },
   {
-   "id": "0-4598-15",
+   "id": "0-4625-13",
    "country": "Египет",
    "fromCountry": "Казахстан",
    "toCountry": "Египет",
@@ -8014,12 +8071,12 @@
    "returnDate": "2027-01-26",
    "price": 243000,
    "trip": "roundTrip",
-   "airline": "Air Cairo / SCAT",
-   "baggage": "зависит от авиакомпании: Air Cairo — 20 + 5 кг, SCAT — 23 + 5 кг",
+   "airline": "Air Cairo",
+   "baggage": "20 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-19T08:05:18Z",
-   "expiresAt": "2026-12-20T08:05:18Z",
-   "sourcePostID": 4598,
+   "postedAt": "2026-12-20T07:48:47Z",
+   "expiresAt": "2026-12-21T07:48:47Z",
+   "sourcePostID": 4625,
    "seats": null,
    "from": "Актобе",
    "to": "Шарм-эш-Шейх"
@@ -8139,7 +8196,7 @@
    "to": "Пхукет"
   },
   {
-   "id": "0-4598-6",
+   "id": "0-4625-4",
    "country": "Египет",
    "fromCountry": "Египет",
    "toCountry": "Казахстан",
@@ -8150,9 +8207,9 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-19T08:05:18Z",
-   "expiresAt": "2026-12-20T08:05:18Z",
-   "sourcePostID": 4598,
+   "postedAt": "2026-12-20T07:48:47Z",
+   "expiresAt": "2026-12-21T07:48:47Z",
+   "sourcePostID": 4625,
    "seats": 1,
    "from": "Шарм-эш-Шейх",
    "to": "Шымкент"
@@ -8690,7 +8747,7 @@
    "to": "Санья"
   },
   {
-   "id": "0-4598-16",
+   "id": "0-4625-14",
    "country": "Египет",
    "fromCountry": "Казахстан",
    "toCountry": "Египет",
@@ -8698,12 +8755,12 @@
    "returnDate": "2027-02-02",
    "price": 201000,
    "trip": "roundTrip",
-   "airline": "Air Cairo / SCAT",
-   "baggage": "зависит от авиакомпании: Air Cairo — 20 + 5 кг, SCAT — 23 + 5 кг",
+   "airline": "Air Cairo",
+   "baggage": "20 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-19T08:05:18Z",
-   "expiresAt": "2026-12-20T08:05:18Z",
-   "sourcePostID": 4598,
+   "postedAt": "2026-12-20T07:48:47Z",
+   "expiresAt": "2026-12-21T07:48:47Z",
+   "sourcePostID": 4625,
    "seats": null,
    "from": "Актобе",
    "to": "Шарм-эш-Шейх"
@@ -8975,6 +9032,25 @@
    "to": "Санья"
   },
   {
+   "id": "0-4625-18",
+   "country": "Египет",
+   "fromCountry": "Египет",
+   "toCountry": "Казахстан",
+   "departure": "2027-01-29",
+   "returnDate": null,
+   "price": 79000,
+   "trip": "oneWay",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-20T07:48:47Z",
+   "expiresAt": "2026-12-21T07:48:47Z",
+   "sourcePostID": 4625,
+   "seats": null,
+   "from": "Шарм-эш-Шейх",
+   "to": "Костанай"
+  },
+  {
    "id": "0-4600-9",
    "country": "Турция",
    "fromCountry": "Казахстан",
@@ -9106,6 +9182,25 @@
    "seats": null,
    "from": "Алматы",
    "to": "Санья"
+  },
+  {
+   "id": "0-4625-16",
+   "country": "Египет",
+   "fromCountry": "Казахстан",
+   "toCountry": "Египет",
+   "departure": "2027-01-30",
+   "returnDate": null,
+   "price": 177000,
+   "trip": "oneWay",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-20T07:48:47Z",
+   "expiresAt": "2026-12-21T07:48:47Z",
+   "sourcePostID": 4625,
+   "seats": null,
+   "from": "Костанай",
+   "to": "Шарм-эш-Шейх"
   },
   {
    "id": "0-4612-11",
