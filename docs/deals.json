@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T08:30:23.501347Z",
+ "updatedAt": "2026-12-21T08:45:25.247419Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -1014,21 +1014,21 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4654-1",
+   "id": "0-4672-0",
    "country": "Таиланд",
    "fromCountry": "Таиланд",
    "toCountry": "Казахстан",
    "departure": "2026-12-24",
    "returnDate": null,
-   "price": 79000,
+   "price": 64000,
    "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-21T06:41:30Z",
-   "expiresAt": "2026-12-22T06:41:30Z",
-   "sourcePostID": 4654,
-   "seats": 7,
+   "postedAt": "2026-12-21T08:36:05Z",
+   "expiresAt": "2026-12-22T08:36:05Z",
+   "sourcePostID": 4672,
+   "seats": null,
    "from": "Пхукет",
    "to": "Алматы"
   },
