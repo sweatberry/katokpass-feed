@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T10:00:50.154341Z",
+ "updatedAt": "2026-12-21T10:15:27.292806Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -4375,25 +4375,6 @@
    "seats": null,
    "from": "Санья",
    "to": "Алматы"
-  },
-  {
-   "id": "0-4630-1",
-   "country": "Египет",
-   "fromCountry": "Египет",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-31",
-   "returnDate": null,
-   "price": 55000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-20T10:14:19Z",
-   "expiresAt": "2026-12-21T10:14:19Z",
-   "sourcePostID": 4630,
-   "seats": 6,
-   "from": "Шарм-эш-Шейх",
-   "to": "Астана"
   },
   {
    "id": "0-4663-2",
