@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T09:30:28.380726Z",
+ "updatedAt": "2026-12-21T10:00:50.154341Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -24,6 +24,25 @@
    "seats": null,
    "from": "Шарм-эш-Шейх",
    "to": "Актобе"
+  },
+  {
+   "id": "0-4670-0",
+   "country": "Индия",
+   "fromCountry": "Казахстан",
+   "toCountry": "Индия",
+   "departure": "2026-12-22",
+   "returnDate": "2026-12-29",
+   "price": 56000,
+   "trip": "roundTrip",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-21T08:15:37Z",
+   "expiresAt": "2026-12-22T08:15:37Z",
+   "sourcePostID": 4670,
+   "seats": null,
+   "from": "Астана",
+   "to": "Гоа"
   },
   {
    "id": "0-4640-16",
@@ -404,6 +423,25 @@
    "seats": 1,
    "from": "Алматы",
    "to": "Шарм-эш-Шейх"
+  },
+  {
+   "id": "0-4670-1",
+   "country": "Индия",
+   "fromCountry": "Казахстан",
+   "toCountry": "Индия",
+   "departure": "2026-12-22",
+   "returnDate": "2027-01-05",
+   "price": 357000,
+   "trip": "roundTrip",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-21T08:15:37Z",
+   "expiresAt": "2026-12-22T08:15:37Z",
+   "sourcePostID": 4670,
+   "seats": null,
+   "from": "Астана",
+   "to": "Гоа"
   },
   {
    "id": "0-4645-9",
@@ -1090,7 +1128,7 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4670-0",
+   "id": "0-4670-3",
    "country": "Индия",
    "fromCountry": "Казахстан",
    "toCountry": "Индия",
@@ -3332,7 +3370,7 @@
    "to": "Шарм-эш-Шейх"
   },
   {
-   "id": "0-4670-1",
+   "id": "0-4670-4",
    "country": "Индия",
    "fromCountry": "Казахстан",
    "toCountry": "Индия",
@@ -3826,6 +3864,25 @@
    "to": "Анталия"
   },
   {
+   "id": "0-4670-2",
+   "country": "Индия",
+   "fromCountry": "Казахстан",
+   "toCountry": "Индия",
+   "departure": "2026-12-29",
+   "returnDate": "2027-01-05",
+   "price": 384000,
+   "trip": "roundTrip",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-21T08:15:37Z",
+   "expiresAt": "2026-12-22T08:15:37Z",
+   "sourcePostID": 4670,
+   "seats": null,
+   "from": "Астана",
+   "to": "Гоа"
+  },
+  {
    "id": "0-4638-27",
    "country": "Таиланд",
    "fromCountry": "Казахстан",
@@ -4242,6 +4299,25 @@
    "seats": 3,
    "from": "Алматы",
    "to": "Шарм-эш-Шейх"
+  },
+  {
+   "id": "0-4659-5",
+   "country": "Индия",
+   "fromCountry": "Казахстан",
+   "toCountry": "Индия",
+   "departure": "2026-12-30",
+   "returnDate": "2027-01-06",
+   "price": 397000,
+   "trip": "roundTrip",
+   "airline": "Чартер",
+   "baggage": "уточняйте",
+   "agency": "",
+   "postedAt": "2026-12-21T07:19:54Z",
+   "expiresAt": "2026-12-22T07:19:54Z",
+   "sourcePostID": 4659,
+   "seats": 7,
+   "from": "Астана",
+   "to": "Гоа"
   },
   {
    "id": "0-4638-28",
@@ -6752,6 +6828,25 @@
    "to": "Шарм-эш-Шейх"
   },
   {
+   "id": "0-4659-2",
+   "country": "Индия",
+   "fromCountry": "Казахстан",
+   "toCountry": "Индия",
+   "departure": "2027-01-12",
+   "returnDate": "2027-01-19",
+   "price": 335000,
+   "trip": "roundTrip",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-21T07:19:54Z",
+   "expiresAt": "2026-12-22T07:19:54Z",
+   "sourcePostID": 4659,
+   "seats": null,
+   "from": "Астана",
+   "to": "Гоа"
+  },
+  {
    "id": "0-4644-26",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
@@ -6958,6 +7053,25 @@
    "sourcePostID": 4658,
    "seats": null,
    "from": "Алматы",
+   "to": "Гоа"
+  },
+  {
+   "id": "0-4659-6",
+   "country": "Индия",
+   "fromCountry": "Казахстан",
+   "toCountry": "Индия",
+   "departure": "2027-01-13",
+   "returnDate": "2027-01-20",
+   "price": 324000,
+   "trip": "roundTrip",
+   "airline": "Чартер",
+   "baggage": "уточняйте",
+   "agency": "",
+   "postedAt": "2026-12-21T07:19:54Z",
+   "expiresAt": "2026-12-22T07:19:54Z",
+   "sourcePostID": 4659,
+   "seats": null,
+   "from": "Астана",
    "to": "Гоа"
   },
   {
@@ -7721,6 +7835,25 @@
    "to": "Шарм-эш-Шейх"
   },
   {
+   "id": "0-4659-3",
+   "country": "Индия",
+   "fromCountry": "Казахстан",
+   "toCountry": "Индия",
+   "departure": "2027-01-19",
+   "returnDate": "2027-01-26",
+   "price": 297000,
+   "trip": "roundTrip",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-21T07:19:54Z",
+   "expiresAt": "2026-12-22T07:19:54Z",
+   "sourcePostID": 4659,
+   "seats": null,
+   "from": "Астана",
+   "to": "Гоа"
+  },
+  {
    "id": "0-4644-30",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
@@ -7908,6 +8041,25 @@
    "sourcePostID": 4658,
    "seats": null,
    "from": "Алматы",
+   "to": "Гоа"
+  },
+  {
+   "id": "0-4659-7",
+   "country": "Индия",
+   "fromCountry": "Казахстан",
+   "toCountry": "Индия",
+   "departure": "2027-01-20",
+   "returnDate": "2027-01-27",
+   "price": 304000,
+   "trip": "roundTrip",
+   "airline": "Чартер",
+   "baggage": "уточняйте",
+   "agency": "",
+   "postedAt": "2026-12-21T07:19:54Z",
+   "expiresAt": "2026-12-22T07:19:54Z",
+   "sourcePostID": 4659,
+   "seats": null,
+   "from": "Астана",
    "to": "Гоа"
   },
   {
@@ -8462,6 +8614,25 @@
    "to": "Шарм-эш-Шейх"
   },
   {
+   "id": "0-4659-4",
+   "country": "Индия",
+   "fromCountry": "Казахстан",
+   "toCountry": "Индия",
+   "departure": "2027-01-26",
+   "returnDate": "2027-02-02",
+   "price": 287000,
+   "trip": "roundTrip",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-21T07:19:54Z",
+   "expiresAt": "2026-12-22T07:19:54Z",
+   "sourcePostID": 4659,
+   "seats": null,
+   "from": "Астана",
+   "to": "Гоа"
+  },
+  {
    "id": "0-4644-33",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
@@ -8611,6 +8782,25 @@
    "sourcePostID": 4658,
    "seats": null,
    "from": "Алматы",
+   "to": "Гоа"
+  },
+  {
+   "id": "0-4659-8",
+   "country": "Индия",
+   "fromCountry": "Казахстан",
+   "toCountry": "Индия",
+   "departure": "2027-01-27",
+   "returnDate": "2027-02-03",
+   "price": 289000,
+   "trip": "roundTrip",
+   "airline": "Чартер",
+   "baggage": "уточняйте",
+   "agency": "",
+   "postedAt": "2026-12-21T07:19:54Z",
+   "expiresAt": "2026-12-22T07:19:54Z",
+   "sourcePostID": 4659,
+   "seats": null,
+   "from": "Астана",
    "to": "Гоа"
   },
   {
