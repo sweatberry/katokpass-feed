@@ -1,16 +1,6 @@
 {
  "day": "2026-12-22",
  "seenDeals": [
-  "0-4650-10",
-  "0-4650-12",
-  "0-4650-13",
-  "0-4650-15",
-  "0-4650-3",
-  "0-4650-4",
-  "0-4650-6",
-  "0-4650-7",
-  "0-4650-8",
-  "0-4650-9",
   "0-4651-1",
   "0-4651-10",
   "0-4651-11",
@@ -179,6 +169,7 @@
   "0-4674-7",
   "0-4674-8",
   "0-4674-9",
+  "0-4675-0",
   "0-4675-1",
   "0-4675-10",
   "0-4675-13",
@@ -14671,6 +14662,162 @@
     "0-4703-8"
    ],
    "lang": "kk"
+  },
+  "f_3894e8ffab053cc873e00c91": {
+   "instant": true
+  },
+  "f_c78f234b62bcb92b22a3f8de": {
+   "held": [
+    "0-4675-0"
+   ],
+   "lang": "ru"
+  },
+  "f_9e567b7c473a122d29258f4e": {
+   "instant": true
+  },
+  "f_fe536217ee8560a95effbb5d": {
+   "held": [
+    "0-4675-0"
+   ],
+   "lang": "kk"
+  },
+  "f_d3d7e5e940d766178c94866d": {
+   "instant": true
+  },
+  "f_6f62e49258e6201cf815d05f": {
+   "held": [
+    "0-4675-0"
+   ],
+   "lang": "ru"
+  },
+  "f_4a1bd4a599920dfc57d23cd2": {
+   "instant": true
+  },
+  "f_f313665c622a814b1dc950f7": {
+   "held": [
+    "0-4675-0"
+   ],
+   "lang": "kk"
+  },
+  "f_0c49d774be6e8521fce25e90": {
+   "instant": true
+  },
+  "f_4533fb1f012cbdea11f73380": {
+   "held": [
+    "0-4675-0"
+   ],
+   "lang": "ru"
+  },
+  "f_f8701be435aa5ed74c4b0b7c": {
+   "instant": true
+  },
+  "f_504d80c5dd94cdfe41254740": {
+   "held": [
+    "0-4675-0"
+   ],
+   "lang": "kk"
+  },
+  "f_0f8910d996b94f2e2a663794": {
+   "instant": true
+  },
+  "f_600ead3ede41db2c65585767": {
+   "instant": true
+  },
+  "f_03f10f5a7c47d7e8c66003dd": {
+   "instant": true
+  },
+  "f_043f0ffb0e51809bd7f9c46f": {
+   "instant": true
+  },
+  "f_e4fbb0969c24a32b8500f34d": {
+   "instant": true
+  },
+  "f_9c6718d912e8edb47aa14659": {
+   "instant": true
+  },
+  "f_d37289a41ee2e7a6fa42e7d2": {
+   "instant": true
+  },
+  "f_3824c90e32f37e6a3cbc01b0": {
+   "instant": true
+  },
+  "f_3b85671626b48281e3a03943": {
+   "instant": true
+  },
+  "f_5a659fd000fca55d818b13ce": {
+   "held": [
+    "0-4675-0"
+   ],
+   "lang": "ru"
+  },
+  "f_f92c86a464fa42106b2e2c55": {
+   "instant": true
+  },
+  "f_e5b8eca1a178530a7657400f": {
+   "held": [
+    "0-4675-0"
+   ],
+   "lang": "kk"
+  },
+  "f_808e564bd69a97ce6d5cf494": {
+   "instant": true
+  },
+  "f_d384063a9cf36da4edc92fb8": {
+   "held": [
+    "0-4675-0"
+   ],
+   "lang": "ru"
+  },
+  "f_842afcbd30efbf52f3047393": {
+   "instant": true
+  },
+  "f_fe9a065f13c1021d7b1526f6": {
+   "held": [
+    "0-4675-0"
+   ],
+   "lang": "kk"
+  },
+  "f_116faff97b329daf45ae918f": {
+   "instant": true
+  },
+  "f_4a83dc705b73d276cb8026e6": {
+   "held": [
+    "0-4675-0"
+   ],
+   "lang": "ru"
+  },
+  "f_72f8b0b72c3dcea621a0e725": {
+   "instant": true
+  },
+  "f_953b1aaebf1a8257021293b6": {
+   "held": [
+    "0-4675-0"
+   ],
+   "lang": "kk"
+  },
+  "f_9f71a1b6378aac75b82bc358": {
+   "instant": true
+  },
+  "f_fd6dec891b811f64ba33cdfc": {
+   "instant": true
+  },
+  "f_4d889268e795149abf958166": {
+   "instant": true
+  },
+  "f_fa56d24022aaafe87196065a": {
+   "instant": true
+  },
+  "f_5dfbd06a6af20c77528ee5b4": {
+   "instant": true
+  },
+  "f_1f998238b35299292d422527": {
+   "instant": true
+  },
+  "f_273e4e56b58b018bbc04e069": {
+   "instant": true
+  },
+  "f_00cbe57176e6ddf380c8aa00": {
+   "instant": true
   }
  },
  "tourSnap": {
