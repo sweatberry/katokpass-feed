@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T11:30:30.711818Z",
+ "updatedAt": "2026-12-22T11:45:28.419083Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -289,6 +289,25 @@
    "sourcePostID": 4716,
    "seats": 1,
    "from": "Мале",
+   "to": "Алматы"
+  },
+  {
+   "id": "0-4738-0",
+   "country": "Саудовская Аравия",
+   "fromCountry": "Саудовская Аравия",
+   "toCountry": "Казахстан",
+   "departure": "2026-12-23",
+   "returnDate": null,
+   "price": 156000,
+   "trip": "oneWay",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-22T11:35:52Z",
+   "expiresAt": "2026-12-23T11:35:52Z",
+   "sourcePostID": 4738,
+   "seats": 1,
+   "from": "Медина",
    "to": "Алматы"
   },
   {
