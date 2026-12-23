@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T10:00:37.140145Z",
+ "updatedAt": "2026-12-23T10:30:28.659801Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -3039,10 +3039,10 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-23T05:46:40Z",
-   "expiresAt": "2026-12-24T05:46:40Z",
+   "postedAt": "2026-12-23T10:15:30Z",
+   "expiresAt": "2026-12-24T10:15:30Z",
    "sourcePostID": 4730,
-   "seats": 2,
+   "seats": 1,
    "from": "Астана",
    "to": "Пхукет"
   },
