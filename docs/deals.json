@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T11:30:45.597553Z",
+ "updatedAt": "2026-12-23T12:00:38.611173Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -729,25 +729,6 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4739-0",
-   "country": "Таиланд",
-   "fromCountry": "Казахстан",
-   "toCountry": "Таиланд",
-   "departure": "2026-12-26",
-   "returnDate": null,
-   "price": 149000,
-   "trip": "oneWay",
-   "airline": "Air Asia",
-   "baggage": "20 + 7 кг",
-   "agency": "",
-   "postedAt": "2026-12-22T11:57:58Z",
-   "expiresAt": "2026-12-23T11:57:58Z",
-   "sourcePostID": 4739,
-   "seats": 8,
-   "from": "Алматы",
-   "to": "Бангкок"
-  },
-  {
    "id": "0-4756-0",
    "country": "Китай",
    "fromCountry": "Казахстан",
@@ -784,25 +765,6 @@
    "seats": 1,
    "from": "Актобе",
    "to": "Фукуок"
-  },
-  {
-   "id": "0-4740-0",
-   "country": "Саудовская Аравия",
-   "fromCountry": "Саудовская Аравия",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-26",
-   "returnDate": null,
-   "price": 205000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-22T11:58:05Z",
-   "expiresAt": "2026-12-23T11:58:05Z",
-   "sourcePostID": 4740,
-   "seats": 1,
-   "from": "Джидда",
-   "to": "Алматы"
   },
   {
    "id": "0-4746-26",
@@ -1126,25 +1088,6 @@
    "seats": 3,
    "from": "Пхукет",
    "to": "Астана"
-  },
-  {
-   "id": "0-4740-1",
-   "country": "Саудовская Аравия",
-   "fromCountry": "Саудовская Аравия",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-27",
-   "returnDate": null,
-   "price": 205000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-22T11:58:05Z",
-   "expiresAt": "2026-12-23T11:58:05Z",
-   "sourcePostID": 4740,
-   "seats": 1,
-   "from": "Медина",
-   "to": "Актау"
   },
   {
    "id": "0-4767-8",
@@ -2819,25 +2762,6 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4739-1",
-   "country": "Таиланд",
-   "fromCountry": "Таиланд",
-   "toCountry": "Казахстан",
-   "departure": "2027-01-01",
-   "returnDate": null,
-   "price": 139000,
-   "trip": "oneWay",
-   "airline": "Air Asia",
-   "baggage": "20 + 7 кг",
-   "agency": "",
-   "postedAt": "2026-12-22T11:57:58Z",
-   "expiresAt": "2026-12-23T11:57:58Z",
-   "sourcePostID": 4739,
-   "seats": 2,
-   "from": "Бангкок",
-   "to": "Алматы"
-  },
-  {
    "id": "0-4749-0",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
@@ -3918,25 +3842,6 @@
    "sourcePostID": 4749,
    "seats": null,
    "from": "Нячанг",
-   "to": "Алматы"
-  },
-  {
-   "id": "0-4740-2",
-   "country": "Саудовская Аравия",
-   "fromCountry": "Саудовская Аравия",
-   "toCountry": "Казахстан",
-   "departure": "2027-01-06",
-   "returnDate": null,
-   "price": 205000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-22T11:58:05Z",
-   "expiresAt": "2026-12-23T11:58:05Z",
-   "sourcePostID": 4740,
-   "seats": 1,
-   "from": "Медина",
    "to": "Алматы"
   },
   {
