@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T09:00:30.892991Z",
+ "updatedAt": "2026-12-23T09:45:23.459719Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -3180,6 +3180,25 @@
    "to": "Шымкент"
   },
   {
+   "id": "0-4768-2",
+   "country": "Турция",
+   "fromCountry": "Турция",
+   "toCountry": "Казахстан",
+   "departure": "2027-01-01",
+   "returnDate": null,
+   "price": 89000,
+   "trip": "oneWay",
+   "airline": "Чартер",
+   "baggage": "23 + 8 кг",
+   "agency": "",
+   "postedAt": "2026-12-23T09:39:33Z",
+   "expiresAt": "2026-12-24T09:39:33Z",
+   "sourcePostID": 4768,
+   "seats": 3,
+   "from": "Анталия",
+   "to": "Алматы"
+  },
+  {
    "id": "0-4747-17",
    "country": "Таиланд",
    "fromCountry": "Таиланд",
@@ -3633,6 +3652,25 @@
    "sourcePostID": 4746,
    "seats": 8,
    "from": "Бангкок",
+   "to": "Алматы"
+  },
+  {
+   "id": "0-4768-3",
+   "country": "Турция",
+   "fromCountry": "Турция",
+   "toCountry": "Казахстан",
+   "departure": "2027-01-03",
+   "returnDate": null,
+   "price": 162000,
+   "trip": "oneWay",
+   "airline": "Чартер",
+   "baggage": "23 + 8 кг",
+   "agency": "",
+   "postedAt": "2026-12-23T09:39:33Z",
+   "expiresAt": "2026-12-24T09:39:33Z",
+   "sourcePostID": 4768,
+   "seats": 8,
+   "from": "Анталия",
    "to": "Алматы"
   },
   {
@@ -4700,6 +4738,25 @@
    "to": "Шарджа"
   },
   {
+   "id": "0-4768-0",
+   "country": "Турция",
+   "fromCountry": "Казахстан",
+   "toCountry": "Турция",
+   "departure": "2027-01-08",
+   "returnDate": null,
+   "price": 134000,
+   "trip": "oneWay",
+   "airline": "Чартер",
+   "baggage": "23 + 8 кг",
+   "agency": "",
+   "postedAt": "2026-12-23T09:39:33Z",
+   "expiresAt": "2026-12-24T09:39:33Z",
+   "sourcePostID": 4768,
+   "seats": null,
+   "from": "Алматы",
+   "to": "Анталия"
+  },
+  {
    "id": "0-4752-3",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
@@ -5078,6 +5135,25 @@
    "seats": null,
    "from": "Алматы",
    "to": "Шарм-эш-Шейх"
+  },
+  {
+   "id": "0-4768-1",
+   "country": "Турция",
+   "fromCountry": "Казахстан",
+   "toCountry": "Турция",
+   "departure": "2027-01-10",
+   "returnDate": null,
+   "price": 134000,
+   "trip": "oneWay",
+   "airline": "Чартер",
+   "baggage": "23 + 8 кг",
+   "agency": "",
+   "postedAt": "2026-12-23T09:39:33Z",
+   "expiresAt": "2026-12-24T09:39:33Z",
+   "sourcePostID": 4768,
+   "seats": null,
+   "from": "Алматы",
+   "to": "Анталия"
   },
   {
    "id": "0-4753-4",
