@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T07:15:23.821976Z",
+ "updatedAt": "2026-12-24T07:17:56.187682Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -2154,20 +2154,20 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4764-7",
+   "id": "0-4788-18",
    "country": "Вьетнам",
    "fromCountry": "Вьетнам",
    "toCountry": "Казахстан",
    "departure": "2027-01-01",
    "returnDate": null,
-   "price": 55000,
+   "price": 64000,
    "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 10 кг",
+   "airline": "Vietjet",
+   "baggage": "20 + 5 кг",
    "agency": "",
    "postedAt": "2026-12-24T06:11:25Z",
    "expiresAt": "2026-12-25T06:11:25Z",
-   "sourcePostID": 4764,
+   "sourcePostID": 4788,
    "seats": null,
    "from": "Фукуок",
    "to": "Астана"
