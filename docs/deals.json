@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T09:15:26.283697Z",
+ "updatedAt": "2026-12-25T09:30:50.506143Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -2393,10 +2393,10 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-25T06:25:52Z",
-   "expiresAt": "2026-12-26T06:25:52Z",
+   "postedAt": "2026-12-25T09:20:05Z",
+   "expiresAt": "2026-12-26T09:20:05Z",
    "sourcePostID": 4863,
-   "seats": 1,
+   "seats": 8,
    "from": "Фукуок",
    "to": "Астана"
   },
@@ -3883,6 +3883,25 @@
    "to": "Астана"
   },
   {
+   "id": "0-4886-0",
+   "country": "Египет",
+   "fromCountry": "Египет",
+   "toCountry": "Казахстан",
+   "departure": "2027-01-02",
+   "returnDate": null,
+   "price": 78000,
+   "trip": "oneWay",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-25T09:21:59Z",
+   "expiresAt": "2026-12-26T09:21:59Z",
+   "sourcePostID": 4886,
+   "seats": 4,
+   "from": "Шарм-эш-Шейх",
+   "to": "Астана"
+  },
+  {
    "id": "0-4851-17",
    "country": "Вьетнам",
    "fromCountry": "Вьетнам",
@@ -3956,25 +3975,6 @@
    "sourcePostID": 4850,
    "seats": null,
    "from": "Фукуок",
-   "to": "Астана"
-  },
-  {
-   "id": "0-4876-6",
-   "country": "Египет",
-   "fromCountry": "Египет",
-   "toCountry": "Казахстан",
-   "departure": "2027-01-02",
-   "returnDate": null,
-   "price": 102000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-25T07:57:19Z",
-   "expiresAt": "2026-12-26T07:57:19Z",
-   "sourcePostID": 4876,
-   "seats": 4,
-   "from": "Шарм-эш-Шейх",
    "to": "Астана"
   },
   {
@@ -11388,20 +11388,20 @@
    "to": "Фукуок"
   },
   {
-   "id": "0-4827-0",
+   "id": "0-4887-0",
    "country": "Вьетнам",
    "fromCountry": "Узбекистан",
    "toCountry": "Вьетнам",
    "departure": "2027-02-02",
    "returnDate": null,
-   "price": 99000,
+   "price": 98000,
    "trip": "oneWay",
    "airline": "CENTRUM AIR",
    "baggage": "20 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-24T14:35:07Z",
-   "expiresAt": "2026-12-25T14:35:07Z",
-   "sourcePostID": 4827,
+   "postedAt": "2026-12-25T09:26:01Z",
+   "expiresAt": "2026-12-26T09:26:01Z",
+   "sourcePostID": 4887,
    "seats": null,
    "from": "Ташкент",
    "to": "Фукуок"
