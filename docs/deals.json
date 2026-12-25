@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T06:30:25.376410Z",
+ "updatedAt": "2026-12-25T06:45:23.380214Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -1791,6 +1791,25 @@
    "seats": 8,
    "from": "Астана",
    "to": "Дубай"
+  },
+  {
+   "id": "0-4864-1",
+   "country": "Таиланд",
+   "fromCountry": "Казахстан",
+   "toCountry": "Таиланд",
+   "departure": "2026-12-29",
+   "returnDate": "2027-01-02",
+   "price": 194000,
+   "trip": "roundTrip",
+   "airline": "Чартер",
+   "baggage": "уточняйте",
+   "agency": "",
+   "postedAt": "2026-12-25T06:32:41Z",
+   "expiresAt": "2026-12-26T06:32:41Z",
+   "sourcePostID": 4864,
+   "seats": null,
+   "from": "Алматы",
+   "to": "Паттайя"
   },
   {
    "id": "0-4850-0",
