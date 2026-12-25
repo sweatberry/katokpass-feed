@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T08:30:43.467220Z",
+ "updatedAt": "2026-12-25T08:45:25.819952Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -1869,7 +1869,7 @@
    "to": "Шарм-эш-Шейх"
   },
   {
-   "id": "0-4880-0",
+   "id": "0-4882-0",
    "country": "Таиланд",
    "fromCountry": "Казахстан",
    "toCountry": "Таиланд",
@@ -1880,9 +1880,9 @@
    "airline": "Air Asia",
    "baggage": "20 + 7 кг",
    "agency": "",
-   "postedAt": "2026-12-25T08:18:35Z",
-   "expiresAt": "2026-12-26T08:18:35Z",
-   "sourcePostID": 4880,
+   "postedAt": "2026-12-25T08:39:03Z",
+   "expiresAt": "2026-12-26T08:39:03Z",
+   "sourcePostID": 4882,
    "seats": null,
    "from": "Алматы",
    "to": "Бангкок"
@@ -2097,7 +2097,7 @@
    "to": "Фукуок"
   },
   {
-   "id": "0-4880-2",
+   "id": "0-4882-2",
    "country": "Таиланд",
    "fromCountry": "Казахстан",
    "toCountry": "Таиланд",
@@ -2108,9 +2108,9 @@
    "airline": "Air Asia",
    "baggage": "20 + 7 кг",
    "agency": "",
-   "postedAt": "2026-12-25T08:18:35Z",
-   "expiresAt": "2026-12-26T08:18:35Z",
-   "sourcePostID": 4880,
+   "postedAt": "2026-12-25T08:39:03Z",
+   "expiresAt": "2026-12-26T08:39:03Z",
+   "sourcePostID": 4882,
    "seats": null,
    "from": "Алматы",
    "to": "Бангкок"
@@ -5156,7 +5156,7 @@
    "to": "Дубай"
   },
   {
-   "id": "0-4880-1",
+   "id": "0-4882-1",
    "country": "Таиланд",
    "fromCountry": "Таиланд",
    "toCountry": "Казахстан",
@@ -5167,9 +5167,9 @@
    "airline": "Air Asia",
    "baggage": "20 + 7 кг",
    "agency": "",
-   "postedAt": "2026-12-25T08:18:35Z",
-   "expiresAt": "2026-12-26T08:18:35Z",
-   "sourcePostID": 4880,
+   "postedAt": "2026-12-25T08:39:03Z",
+   "expiresAt": "2026-12-26T08:39:03Z",
+   "sourcePostID": 4882,
    "seats": null,
    "from": "Бангкок",
    "to": "Алматы"
