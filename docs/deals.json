@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T10:45:24.539626Z",
+ "updatedAt": "2026-12-26T11:15:25.621494Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -1221,6 +1221,25 @@
    "seats": 1,
    "from": "Алматы",
    "to": "Пхукет"
+  },
+  {
+   "id": "0-4927-0",
+   "country": "Шри-Ланка",
+   "fromCountry": "Казахстан",
+   "toCountry": "Шри-Ланка",
+   "departure": "2026-12-30",
+   "returnDate": "2027-01-03",
+   "price": 316000,
+   "trip": "roundTrip",
+   "airline": "SCAT",
+   "baggage": "23 + 10 кг",
+   "agency": "",
+   "postedAt": "2026-12-26T11:12:09Z",
+   "expiresAt": "2026-12-27T11:12:09Z",
+   "sourcePostID": 4927,
+   "seats": 1,
+   "from": "Алматы",
+   "to": "Коломбо"
   },
   {
    "id": "0-4911-21",
