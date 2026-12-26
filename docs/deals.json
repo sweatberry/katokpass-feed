@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T11:15:25.621494Z",
+ "updatedAt": "2026-12-26T11:45:24.988009Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -805,25 +805,6 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4893-7",
-   "country": "Вьетнам",
-   "fromCountry": "Кыргызстан",
-   "toCountry": "Вьетнам",
-   "departure": "2026-12-29",
-   "returnDate": null,
-   "price": 199000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "уточняйте",
-   "agency": "",
-   "postedAt": "2026-12-25T11:32:31Z",
-   "expiresAt": "2026-12-26T11:32:31Z",
-   "sourcePostID": 4893,
-   "seats": 1,
-   "from": "Бишкек",
-   "to": "Фукуок"
-  },
-  {
    "id": "0-4922-0",
    "country": "Египет",
    "fromCountry": "Казахстан",
@@ -1069,25 +1050,6 @@
    "seats": null,
    "from": "Шарм-эш-Шейх",
    "to": "Астана"
-  },
-  {
-   "id": "0-4893-2",
-   "country": "Узбекистан",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Узбекистан",
-   "departure": "2026-12-30",
-   "returnDate": null,
-   "price": 55000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "уточняйте",
-   "agency": "",
-   "postedAt": "2026-12-25T11:32:31Z",
-   "expiresAt": "2026-12-26T11:32:31Z",
-   "sourcePostID": 4893,
-   "seats": 3,
-   "from": "Фукуок",
-   "to": "Ташкент"
   },
   {
    "id": "0-4922-5",
@@ -1337,25 +1299,6 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4893-9",
-   "country": "Кыргызстан",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Кыргызстан",
-   "departure": "2026-12-31",
-   "returnDate": null,
-   "price": 41000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "уточняйте",
-   "agency": "",
-   "postedAt": "2026-12-25T11:32:31Z",
-   "expiresAt": "2026-12-26T11:32:31Z",
-   "sourcePostID": 4893,
-   "seats": null,
-   "from": "Фукуок",
-   "to": "Бишкек"
-  },
-  {
    "id": "0-4912-12",
    "country": "ОАЭ",
    "fromCountry": "ОАЭ",
@@ -1449,25 +1392,6 @@
    "seats": 2,
    "from": "Шарм-эш-Шейх",
    "to": "Астана"
-  },
-  {
-   "id": "0-4893-4",
-   "country": "Узбекистан",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Узбекистан",
-   "departure": "2026-12-31",
-   "returnDate": null,
-   "price": 55000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "уточняйте",
-   "agency": "",
-   "postedAt": "2026-12-25T11:32:31Z",
-   "expiresAt": "2026-12-26T11:32:31Z",
-   "sourcePostID": 4893,
-   "seats": null,
-   "from": "Фукуок",
-   "to": "Ташкент"
   },
   {
    "id": "0-4895-77",
@@ -2211,25 +2135,6 @@
    "to": "Костанай"
   },
   {
-   "id": "0-4893-5",
-   "country": "Узбекистан",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Узбекистан",
-   "departure": "2027-01-02",
-   "returnDate": null,
-   "price": 169000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "уточняйте",
-   "agency": "",
-   "postedAt": "2026-12-25T11:32:31Z",
-   "expiresAt": "2026-12-26T11:32:31Z",
-   "sourcePostID": 4893,
-   "seats": 2,
-   "from": "Фукуок",
-   "to": "Ташкент"
-  },
-  {
    "id": "0-4908-0",
    "country": "Китай",
    "fromCountry": "Казахстан",
@@ -2323,25 +2228,6 @@
    "seats": null,
    "from": "Санья",
    "to": "Алматы"
-  },
-  {
-   "id": "0-4893-6",
-   "country": "Узбекистан",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Узбекистан",
-   "departure": "2027-01-03",
-   "returnDate": null,
-   "price": 102000,
-   "trip": "oneWay",
-   "airline": "CENTRUM AIR",
-   "baggage": "20 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-25T11:32:31Z",
-   "expiresAt": "2026-12-26T11:32:31Z",
-   "sourcePostID": 4893,
-   "seats": null,
-   "from": "Фукуок",
-   "to": "Ташкент"
   },
   {
    "id": "0-4900-10",
@@ -3292,25 +3178,6 @@
    "seats": 1,
    "from": "Шымкент",
    "to": "Санья"
-  },
-  {
-   "id": "0-4893-10",
-   "country": "Кыргызстан",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Кыргызстан",
-   "departure": "2027-01-07",
-   "returnDate": null,
-   "price": 200000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "уточняйте",
-   "agency": "",
-   "postedAt": "2026-12-25T11:32:31Z",
-   "expiresAt": "2026-12-26T11:32:31Z",
-   "sourcePostID": 4893,
-   "seats": 1,
-   "from": "Фукуок",
-   "to": "Бишкек"
   },
   {
    "id": "0-4912-2",
@@ -7681,25 +7548,6 @@
    "seats": null,
    "from": "Алматы",
    "to": "Нячанг"
-  },
-  {
-   "id": "0-4893-0",
-   "country": "Вьетнам",
-   "fromCountry": "Узбекистан",
-   "toCountry": "Вьетнам",
-   "departure": "2027-02-02",
-   "returnDate": null,
-   "price": 99000,
-   "trip": "oneWay",
-   "airline": "CENTRUM AIR",
-   "baggage": "20 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-25T11:32:31Z",
-   "expiresAt": "2026-12-26T11:32:31Z",
-   "sourcePostID": 4893,
-   "seats": null,
-   "from": "Ташкент",
-   "to": "Фукуок"
   },
   {
    "id": "0-4906-7",
