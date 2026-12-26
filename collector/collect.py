@@ -99,9 +99,58 @@ async def resolve_channel(client: TelegramClient, source: dict):
 ALMATY = timezone(timedelta(hours=5))
 
 
-def departs_too_soon(departure: str, now: datetime) -> bool:
-    """Рейсы с вылетом сегодня (по Алматы) и раньше в приложение не попадают."""
-    return departure <= now.astimezone(ALMATY).date().isoformat()
+# Рейс с вылетом сегодня живёт в ленте два часа с момента, когда он в ней появился.
+SAME_DAY_TTL = timedelta(hours=2)
+# Если сборщик долго не работал и нашёл пост с опозданием, два часа считаем от публикации:
+# утренний рейс не должен всплыть вечером.
+SAME_DAY_LATE = timedelta(hours=1)
+SAME_DAY_STATE = ROOT / "docs" / "same_day.json"
+
+
+def iso(moment: datetime) -> str:
+    return moment.astimezone(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+
+
+def load_same_day(now: datetime) -> dict:
+    """Когда сегодняшние посты с вылетом сегодня впервые попали в ленту: {"0-4657": "2026-12-26T10:00:00Z"}.
+    В полночь по Алматы список начинается заново."""
+    day = now.astimezone(ALMATY).date().isoformat()
+    try:
+        state = json.loads(SAME_DAY_STATE.read_text("utf-8"))
+        if state.get("day") == day and isinstance(state.get("seen"), dict):
+            return state
+    except (FileNotFoundError, json.JSONDecodeError, AttributeError):
+        pass
+    return {"day": day, "seen": {}}
+
+
+def save_same_day(state: dict) -> None:
+    """Пустой список не пишем: в дни без таких рейсов лишних файлов и коммитов не будет."""
+    if not state["seen"]:
+        return
+    text = json.dumps(state, ensure_ascii=False, indent=1) + "\n"
+    if not SAME_DAY_STATE.exists() or SAME_DAY_STATE.read_text("utf-8") != text:
+        SAME_DAY_STATE.parent.mkdir(parents=True, exist_ok=True)
+        SAME_DAY_STATE.write_text(text, "utf-8")
+
+
+def feed_expiry(departure: str, expires_at: str, posted: datetime, post_key: str,
+                now: datetime, state: dict) -> str | None:
+    """До какого времени показывать рейс; None — не показывать совсем.
+
+    Вылет завтра и позже — как обычно, до expires_at. Вылет сегодня (по Алматы) — только если
+    и пост сегодняшний, и не дольше двух часов. Уже улетевшие не показываем."""
+    today = now.astimezone(ALMATY).date().isoformat()
+    if departure < today:
+        return None
+    if departure == today:
+        if posted.astimezone(ALMATY).date().isoformat() != today:
+            return None
+        if post_key not in state["seen"]:
+            state["seen"][post_key] = iso(now if now - posted <= SAME_DAY_LATE else posted)
+        first = datetime.fromisoformat(state["seen"][post_key].replace("Z", "+00:00"))
+        expires_at = min(expires_at, iso(first + SAME_DAY_TTL))
+    return expires_at if datetime.fromisoformat(expires_at.replace("Z", "+00:00")) > now else None
 
 
 DEFAULT_MARKUP_PERCENT = 3.0
@@ -177,6 +226,7 @@ async def main() -> None:
 
     deals = []
     report = []
+    same_day = load_same_day(now)
     for n, source in enumerate(config["sources"]):
         agency = source.get("name") or "Агентство"
         try:
@@ -193,9 +243,11 @@ async def main() -> None:
             text = message.message or ""
             # Номер источника в id, чтобы посты разных каналов не совпадали.
             for deal in parse_post(text, message.id, message.date, agency, ttl):
-                if datetime.fromisoformat(deal.expiresAt.replace("Z", "+00:00")) > now \
-                        and not departs_too_soon(deal.departure, now):
+                expires_at = feed_expiry(deal.departure, deal.expiresAt, message.date,
+                                         f"{n}-{message.id}", now, same_day)
+                if expires_at:
                     item = deal.to_json()
+                    item["expiresAt"] = expires_at
                     item["agency"] = ""  # название источника в публичный файл не попадает
                     item["price"] = with_markup(item["price"], markup)
                     item["id"] = f"{n}-{item['id']}"
@@ -216,6 +268,7 @@ async def main() -> None:
     if not deals and all("постов" not in line for line in report):
         sys.exit("Ни один источник не прочитан — файл не меняем")
 
+    save_same_day(same_day)
     deals = deduplicate(deals)
     deals.sort(key=lambda d: (d["departure"], d["price"]))
     settings = {"whatsApp": config.get("whatsApp"), "ttlHours": ttl.total_seconds() / 3600}
