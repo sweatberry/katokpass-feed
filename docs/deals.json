@@ -1,30 +1,11 @@
 {
- "updatedAt": "2026-12-26T14:30:29.533183Z",
+ "updatedAt": "2026-12-26T15:00:46.835294Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
   "instagram": "sweatberry.tours"
  },
  "deals": [
-  {
-   "id": "0-4931-0",
-   "country": "Вьетнам",
-   "fromCountry": "Казахстан",
-   "toCountry": "Вьетнам",
-   "departure": "2026-12-26",
-   "returnDate": "2027-01-02",
-   "price": 160000,
-   "trip": "roundTrip",
-   "airline": "Vietjet",
-   "baggage": "20 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-26T12:39:29Z",
-   "expiresAt": "2026-12-26T15:00:33Z",
-   "sourcePostID": 4931,
-   "seats": null,
-   "from": "Астана",
-   "to": "Нячанг"
-  },
   {
    "id": "0-4904-3",
    "country": "Вьетнам",
