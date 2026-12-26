@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T06:30:35.485128Z",
+ "updatedAt": "2026-12-26T06:45:22.646889Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -558,7 +558,7 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4895-26",
+   "id": "0-4902-0",
    "country": "Вьетнам",
    "fromCountry": "Вьетнам",
    "toCountry": "Казахстан",
@@ -569,9 +569,9 @@
    "airline": "Vietjet",
    "baggage": "20 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-25T12:46:26Z",
-   "expiresAt": "2026-12-26T12:46:26Z",
-   "sourcePostID": 4895,
+   "postedAt": "2026-12-26T06:36:35Z",
+   "expiresAt": "2026-12-27T06:36:35Z",
+   "sourcePostID": 4902,
    "seats": null,
    "from": "Нячанг",
    "to": "Астана"
@@ -784,25 +784,6 @@
    "seats": null,
    "from": "Мале",
    "to": "Алматы"
-  },
-  {
-   "id": "0-4864-1",
-   "country": "Таиланд",
-   "fromCountry": "Казахстан",
-   "toCountry": "Таиланд",
-   "departure": "2026-12-29",
-   "returnDate": "2027-01-02",
-   "price": 194000,
-   "trip": "roundTrip",
-   "airline": "Чартер",
-   "baggage": "уточняйте",
-   "agency": "",
-   "postedAt": "2026-12-25T06:32:41Z",
-   "expiresAt": "2026-12-26T06:32:41Z",
-   "sourcePostID": 4864,
-   "seats": null,
-   "from": "Алматы",
-   "to": "Паттайя"
   },
   {
    "id": "0-4893-7",
@@ -1983,7 +1964,7 @@
    "to": "Пхукет"
   },
   {
-   "id": "0-4895-27",
+   "id": "0-4902-2",
    "country": "Вьетнам",
    "fromCountry": "Вьетнам",
    "toCountry": "Казахстан",
@@ -1994,9 +1975,9 @@
    "airline": "Vietjet",
    "baggage": "20 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-25T12:46:26Z",
-   "expiresAt": "2026-12-26T12:46:26Z",
-   "sourcePostID": 4895,
+   "postedAt": "2026-12-26T06:36:35Z",
+   "expiresAt": "2026-12-27T06:36:35Z",
+   "sourcePostID": 4902,
    "seats": null,
    "from": "Нячанг",
    "to": "Астана"
@@ -2401,6 +2382,25 @@
    "to": "Бангкок"
   },
   {
+   "id": "0-4902-4",
+   "country": "Вьетнам",
+   "fromCountry": "Вьетнам",
+   "toCountry": "Казахстан",
+   "departure": "2027-01-05",
+   "returnDate": null,
+   "price": 126000,
+   "trip": "oneWay",
+   "airline": "Vietjet",
+   "baggage": "20 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-26T06:36:35Z",
+   "expiresAt": "2026-12-27T06:36:35Z",
+   "sourcePostID": 4902,
+   "seats": 1,
+   "from": "Нячанг",
+   "to": "Астана"
+  },
+  {
    "id": "0-4877-10",
    "country": "Египет",
    "fromCountry": "Казахстан",
@@ -2551,6 +2551,25 @@
    "seats": 1,
    "from": "Алматы",
    "to": "Бангкок"
+  },
+  {
+   "id": "0-4902-5",
+   "country": "Вьетнам",
+   "fromCountry": "Казахстан",
+   "toCountry": "Вьетнам",
+   "departure": "2027-01-05",
+   "returnDate": "2027-01-12",
+   "price": 406000,
+   "trip": "roundTrip",
+   "airline": "Vietjet",
+   "baggage": "20 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-26T06:36:35Z",
+   "expiresAt": "2026-12-27T06:36:35Z",
+   "sourcePostID": 4902,
+   "seats": 1,
+   "from": "Астана",
+   "to": "Нячанг"
   },
   {
    "id": "0-4899-23",
@@ -3104,6 +3123,25 @@
    "to": "Санья"
   },
   {
+   "id": "0-4902-6",
+   "country": "Вьетнам",
+   "fromCountry": "Казахстан",
+   "toCountry": "Вьетнам",
+   "departure": "2027-01-09",
+   "returnDate": "2027-01-16",
+   "price": 404000,
+   "trip": "roundTrip",
+   "airline": "Vietjet",
+   "baggage": "20 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-26T06:36:35Z",
+   "expiresAt": "2026-12-27T06:36:35Z",
+   "sourcePostID": 4902,
+   "seats": null,
+   "from": "Астана",
+   "to": "Нячанг"
+  },
+  {
    "id": "0-4899-25",
    "country": "Таиланд",
    "fromCountry": "Казахстан",
@@ -3387,6 +3425,25 @@
    "seats": null,
    "from": "Астана",
    "to": "Гоа"
+  },
+  {
+   "id": "0-4902-8",
+   "country": "Вьетнам",
+   "fromCountry": "Казахстан",
+   "toCountry": "Вьетнам",
+   "departure": "2027-01-12",
+   "returnDate": "2027-01-19",
+   "price": 373000,
+   "trip": "roundTrip",
+   "airline": "Vietjet",
+   "baggage": "20 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-26T06:36:35Z",
+   "expiresAt": "2026-12-27T06:36:35Z",
+   "sourcePostID": 4902,
+   "seats": null,
+   "from": "Астана",
+   "to": "Нячанг"
   },
   {
    "id": "0-4899-31",
@@ -3864,6 +3921,25 @@
    "to": "Бангкок"
   },
   {
+   "id": "0-4902-10",
+   "country": "Вьетнам",
+   "fromCountry": "Казахстан",
+   "toCountry": "Вьетнам",
+   "departure": "2027-01-16",
+   "returnDate": "2027-01-23",
+   "price": 368000,
+   "trip": "roundTrip",
+   "airline": "Vietjet",
+   "baggage": "20 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-26T06:36:35Z",
+   "expiresAt": "2026-12-27T06:36:35Z",
+   "sourcePostID": 4902,
+   "seats": null,
+   "from": "Астана",
+   "to": "Нячанг"
+  },
+  {
    "id": "0-4899-36",
    "country": "Таиланд",
    "fromCountry": "Казахстан",
@@ -4033,6 +4109,25 @@
    "seats": null,
    "from": "Астана",
    "to": "Гоа"
+  },
+  {
+   "id": "0-4902-12",
+   "country": "Вьетнам",
+   "fromCountry": "Казахстан",
+   "toCountry": "Вьетнам",
+   "departure": "2027-01-19",
+   "returnDate": "2027-01-26",
+   "price": 368000,
+   "trip": "roundTrip",
+   "airline": "Vietjet",
+   "baggage": "20 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-26T06:36:35Z",
+   "expiresAt": "2026-12-27T06:36:35Z",
+   "sourcePostID": 4902,
+   "seats": null,
+   "from": "Астана",
+   "to": "Нячанг"
   },
   {
    "id": "0-4901-18",
@@ -4320,6 +4415,25 @@
    "to": "Шарм-эш-Шейх"
   },
   {
+   "id": "0-4902-14",
+   "country": "Вьетнам",
+   "fromCountry": "Казахстан",
+   "toCountry": "Вьетнам",
+   "departure": "2027-01-23",
+   "returnDate": "2027-01-30",
+   "price": 368000,
+   "trip": "roundTrip",
+   "airline": "Vietjet",
+   "baggage": "20 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-26T06:36:35Z",
+   "expiresAt": "2026-12-27T06:36:35Z",
+   "sourcePostID": 4902,
+   "seats": null,
+   "from": "Астана",
+   "to": "Нячанг"
+  },
+  {
    "id": "0-4901-20",
    "country": "Таиланд",
    "fromCountry": "Казахстан",
@@ -4508,6 +4622,25 @@
    "seats": null,
    "from": "Алматы",
    "to": "Бангкок"
+  },
+  {
+   "id": "0-4902-16",
+   "country": "Вьетнам",
+   "fromCountry": "Казахстан",
+   "toCountry": "Вьетнам",
+   "departure": "2027-01-26",
+   "returnDate": "2027-02-02",
+   "price": 368000,
+   "trip": "roundTrip",
+   "airline": "Vietjet",
+   "baggage": "20 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-26T06:36:35Z",
+   "expiresAt": "2026-12-27T06:36:35Z",
+   "sourcePostID": 4902,
+   "seats": null,
+   "from": "Астана",
+   "to": "Нячанг"
   },
   {
    "id": "0-4900-28",
@@ -4793,6 +4926,25 @@
    "seats": 8,
    "from": "Астана",
    "to": "Пхукет"
+  },
+  {
+   "id": "0-4902-18",
+   "country": "Вьетнам",
+   "fromCountry": "Казахстан",
+   "toCountry": "Вьетнам",
+   "departure": "2027-01-30",
+   "returnDate": "2027-02-06",
+   "price": 368000,
+   "trip": "roundTrip",
+   "airline": "Vietjet",
+   "baggage": "20 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-26T06:36:35Z",
+   "expiresAt": "2026-12-27T06:36:35Z",
+   "sourcePostID": 4902,
+   "seats": null,
+   "from": "Астана",
+   "to": "Нячанг"
   },
   {
    "id": "0-4901-23",
