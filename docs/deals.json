@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T09:15:29.051679Z",
+ "updatedAt": "2026-12-26T09:30:28.468557Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -2021,20 +2021,20 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4886-0",
+   "id": "0-4895-86",
    "country": "Египет",
    "fromCountry": "Египет",
    "toCountry": "Казахстан",
    "departure": "2027-01-02",
    "returnDate": null,
-   "price": 78000,
+   "price": 79000,
    "trip": "oneWay",
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
    "postedAt": "2026-12-25T12:46:26Z",
    "expiresAt": "2026-12-26T12:46:26Z",
-   "sourcePostID": 4886,
+   "sourcePostID": 4895,
    "seats": 3,
    "from": "Шарм-эш-Шейх",
    "to": "Астана"
@@ -7645,20 +7645,20 @@
    "to": "Нячанг"
   },
   {
-   "id": "0-4887-0",
+   "id": "0-4893-0",
    "country": "Вьетнам",
    "fromCountry": "Узбекистан",
    "toCountry": "Вьетнам",
    "departure": "2027-02-02",
    "returnDate": null,
-   "price": 98000,
+   "price": 99000,
    "trip": "oneWay",
    "airline": "CENTRUM AIR",
    "baggage": "20 + 5 кг",
    "agency": "",
    "postedAt": "2026-12-25T11:32:31Z",
    "expiresAt": "2026-12-26T11:32:31Z",
-   "sourcePostID": 4887,
+   "sourcePostID": 4893,
    "seats": null,
    "from": "Ташкент",
    "to": "Фукуок"
