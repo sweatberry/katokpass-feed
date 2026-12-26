@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T12:00:32.916308Z",
+ "updatedAt": "2026-12-26T12:45:26.023603Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -214,6 +214,25 @@
    "seats": null,
    "from": "Абу-Даби",
    "to": "Алматы"
+  },
+  {
+   "id": "0-4930-0",
+   "country": "Вьетнам",
+   "fromCountry": "Казахстан",
+   "toCountry": "Вьетнам",
+   "departure": "2026-12-27",
+   "returnDate": "2027-01-01",
+   "price": 288000,
+   "trip": "roundTrip",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-26T12:39:23Z",
+   "expiresAt": "2026-12-27T12:39:23Z",
+   "sourcePostID": 4930,
+   "seats": 1,
+   "from": "Астана",
+   "to": "Фукуок"
   },
   {
    "id": "0-4925-2",
@@ -936,6 +955,25 @@
    "seats": 1,
    "from": "Астана",
    "to": "Фукуок"
+  },
+  {
+   "id": "0-4931-1",
+   "country": "Вьетнам",
+   "fromCountry": "Казахстан",
+   "toCountry": "Вьетнам",
+   "departure": "2026-12-29",
+   "returnDate": "2027-01-05",
+   "price": 338000,
+   "trip": "roundTrip",
+   "airline": "Vietjet",
+   "baggage": "20 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-26T12:39:29Z",
+   "expiresAt": "2026-12-27T12:39:29Z",
+   "sourcePostID": 4931,
+   "seats": null,
+   "from": "Астана",
+   "to": "Нячанг"
   },
   {
    "id": "0-4911-20",
