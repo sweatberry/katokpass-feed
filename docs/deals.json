@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T08:15:24.835413Z",
+ "updatedAt": "2026-12-26T08:30:31.695783Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -784,25 +784,6 @@
    "seats": 2,
    "from": "Шымкент",
    "to": "Бангкок"
-  },
-  {
-   "id": "0-4881-0",
-   "country": "Таиланд",
-   "fromCountry": "Казахстан",
-   "toCountry": "Таиланд",
-   "departure": "2026-12-30",
-   "returnDate": null,
-   "price": 238000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-25T08:26:01Z",
-   "expiresAt": "2026-12-26T08:26:01Z",
-   "sourcePostID": 4881,
-   "seats": 3,
-   "from": "Астана",
-   "to": "Пхукет"
   },
   {
    "id": "0-4899-0",
