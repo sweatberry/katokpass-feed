@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T12:00:32.686361Z",
+ "updatedAt": "2026-12-27T12:45:35.186075Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -653,20 +653,20 @@
    "to": "Анталия"
   },
   {
-   "id": "0-4931-1",
+   "id": "0-4939-5",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
    "toCountry": "Вьетнам",
    "departure": "2026-12-29",
    "returnDate": "2027-01-05",
-   "price": 338000,
+   "price": 339000,
    "trip": "roundTrip",
    "airline": "Vietjet",
    "baggage": "20 + 5 кг",
    "agency": "",
    "postedAt": "2026-12-27T07:23:59Z",
    "expiresAt": "2026-12-28T07:23:59Z",
-   "sourcePostID": 4931,
+   "sourcePostID": 4939,
    "seats": 5,
    "from": "Астана",
    "to": "Нячанг"
