@@ -25,6 +25,7 @@ from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from programmes import apply_programmes, load_programmes
 from signature_parser import parse
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -268,7 +269,10 @@ async def collect_signature(client, config: dict, now: datetime, resolve) -> Non
     for post in posts:
         text = post.text_msg.text
         tour_id = str(post.text_msg.id)
-        result = parse(text, today, tour_id)
+        # Год в посте не указан — считаем его от даты поста, а не от сегодняшней: иначе тур,
+        # который уже начался, «переезжает» на год вперёд.
+        posted = post.text_msg.date.astimezone(ALMATY).date()
+        result = parse(text, min(posted, today), tour_id)
         if result.errors:
             kept = previous.get(tour_id)
             if kept is not None and not is_past(kept, today):
@@ -325,6 +329,13 @@ async def collect_signature(client, config: dict, now: datetime, resolve) -> Non
             for f in folder.glob("*.jpg"):
                 if f.name not in used_photos:
                     f.unlink()
+
+    # Программы по дням — из отдельной таблицы, если она подключена.
+    sheet_link = str(config.get("programmesSheet") or "").strip()
+    if sheet_link:
+        sheet = load_programmes(sheet_link)
+        print(f"Программы туров: {apply_programmes(tours, previous, sheet)}"
+              + ("" if sheet is not None else " (прежние)"))
 
     tours.sort(key=lambda t: (t.get("departure") or "9999", t["priceFrom"]))
     if old_file.get("tours") != tours:
