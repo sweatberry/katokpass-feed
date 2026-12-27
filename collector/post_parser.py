@@ -278,6 +278,9 @@ _legend_re = re.compile(r"^\s*(?P<name>[A-Za-zА-Яа-яЁё][\w .&'-]{1,30}?)\s
 _kg_re = re.compile(r"(\d{1,2})\s*(?:кг|kg)", re.IGNORECASE)
 _round_header_re = re.compile(r"туда[\s-]*(?:и\s*)?обратно", re.IGNORECASE)
 _foreign_currency_re = re.compile(r"\$|\busd\b|\beur\b|€|евро|\bруб|₽", re.IGNORECASE)
+# Доллар или евро в сноске («Виза $25», «доплата за багаж 50$») — не цена билета.
+_side_cost_re = re.compile(r"виз|страхов|сбор|багаж|ручн|налог|депозит|доплат|штраф|курс|отел|трансфер", re.IGNORECASE)
+_price_word_re = re.compile(r"\bцен|стоимост|прайс|\bprice", re.IGNORECASE)
 _LATIN_LOOKALIKE = str.maketrans("АВЕКМНОРСТХаеорсх", "ABEKMHOPCTXaeopcx")
 
 
@@ -296,11 +299,26 @@ def _parse_date(raw: str, posted: date) -> date | None:
     return _make_date(int(parts[0]), int(parts[1]), year, posted)
 
 
+def _priced_in_foreign_currency(lines: list[str]) -> bool:
+    """Билеты в посте продают в долларах, евро или рублях? Такой пост пропускаем целиком.
+
+    Смотрим только на строки с рейсами и на строки про цену билета. Раньше хватало одного
+    знака «$» где угодно — и весь пост пропадал из-за сноски вроде «Виза в Индию $25»."""
+    for ln in lines:
+        if not _foreign_currency_re.search(ln):
+            continue
+        if _row_re.match(ln):
+            return True
+        if _price_word_re.search(ln) and not _side_cost_re.search(ln):
+            return True
+    return False
+
+
 def parse_table_post(text: str, post_id: int, posted_at: datetime, agency: str,
                      ttl: timedelta) -> list["Deal"]:
     lines = text.splitlines()
     rows = [ln for ln in lines if _row_re.match(ln)]
-    if len(rows) < 1 or _foreign_currency_re.search(text):
+    if len(rows) < 1 or _priced_in_foreign_currency(lines):
         return []
 
     # Расшифровка в конце поста: «Scat - багаж 23 кг + ручная кладь 5 кг».
@@ -372,18 +390,23 @@ def parse_table_post(text: str, post_id: int, posted_at: datetime, agency: str,
             continue
         seats_m = _seats_re.search(row.group("rest") or "")
         airline, baggage = airline_for((row.group("code") or "").strip() or None)
-        key = (origin.city, dest.city, d1, d2, price, airline)
+        is_round = d2 is not None or round_header
+        a, b = origin, dest
+        if is_round and a.country != HOME_COUNTRY and b.country == HOME_COUNTRY:
+            # Раздел «Туда-обратно» стоит под «Мале – Алматы» без своего маршрута.
+            # Билеты туда-обратно продают из Казахстана, поэтому это Алматы – Мале – Алматы.
+            a, b = b, a
+        key = (a.city, b.city, d1, d2, price, airline)
         if key in seen:
             continue
         seen.add(key)
-        is_round = d2 is not None or round_header
         deals.append(Deal(
             id=f"{post_id}-{len(deals)}",
-            origin=origin.city,
-            destination=dest.city,
-            country=_country_for(Route(0, 0, origin, dest, is_round)),
-            fromCountry=origin.country,
-            toCountry=dest.country,
+            origin=a.city,
+            destination=b.city,
+            country=_country_for(Route(0, 0, a, b, is_round)),
+            fromCountry=a.country,
+            toCountry=b.country,
             departure=d1.isoformat(),
             returnDate=d2.isoformat() if d2 else None,
             price=price,
