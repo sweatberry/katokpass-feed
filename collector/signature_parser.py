@@ -388,6 +388,9 @@ def parse(text: str, today: date, tour_id: str = "", photos: list[str] | None = 
                 elif FLAG_RE.search(s) and not kind:
                     v["flags"] = FLAG_RE.findall(s)
                     v["route"] = FLAG_RE.sub("", s).strip(" ,·-") or None
+                elif s is block[0] and not kind and v["route"] is None and re.search(r"\w", s) \
+                        and len(strip_decor(s)) <= 60:
+                    v["route"] = strip_decor(s).strip(" ,·:-") or None     # «Тур с 1 полуфиналом»
             variants.append(v)
             continue
 
@@ -429,7 +432,8 @@ def parse(text: str, today: date, tour_id: str = "", photos: list[str] | None = 
             if kind in extra:
                 extra[kind] = val
                 handled = True
-        if handled and all(label_of(s)[0] in extra for s in block):
+        # Строка из одного эмодзи («💸» над «Предоплата: …») — украшение, а не текст.
+        if handled and all(label_of(s)[0] in extra or not re.search(r"\w", s) for s in block):
             structured_started = True
             continue
 
@@ -465,6 +469,10 @@ def parse(text: str, today: date, tour_id: str = "", photos: list[str] | None = 
             flags.append(src)
     countries = [COUNTRIES.get(flag_to_iso(f), "") for f in flags]
     countries = [c for c in countries if c]
+    # «Концерт Димаша в Абу-Даби 🇰🇿🇦🇪»: наш флаг — про артиста, летим всё равно в ОАЭ.
+    if len(countries) > 1 and "Казахстан" in countries:
+        flags = [f for f in flags if COUNTRIES.get(flag_to_iso(f)) != "Казахстан"]
+        countries = [c for c in countries if c != "Казахстан"]
     title = FLAG_RE.sub("", title).strip()
 
     # ── варианты → даты и цены ──
