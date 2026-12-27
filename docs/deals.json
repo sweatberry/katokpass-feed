@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T07:30:24.486069Z",
+ "updatedAt": "2026-12-27T07:45:26.772865Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -8709,20 +8709,20 @@
    "to": "Нячанг"
   },
   {
-   "id": "0-4906-7",
+   "id": "0-4943-7",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
    "toCountry": "Вьетнам",
    "departure": "2027-02-06",
    "returnDate": "2027-02-17",
-   "price": 370000,
+   "price": 371000,
    "trip": "roundTrip",
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
    "postedAt": "2026-12-27T07:24:34Z",
    "expiresAt": "2026-12-28T07:24:34Z",
-   "sourcePostID": 4906,
+   "sourcePostID": 4943,
    "seats": null,
    "from": "Актобе",
    "to": "Фукуок"
