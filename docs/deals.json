@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T08:45:29.564369Z",
+ "updatedAt": "2026-12-28T09:00:32.200597Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -330,6 +330,44 @@
    "to": "Мале"
   },
   {
+   "id": "0-5010-0",
+   "country": "Таиланд",
+   "fromCountry": "Казахстан",
+   "toCountry": "Таиланд",
+   "departure": "2026-12-29",
+   "returnDate": "2027-01-04",
+   "price": 441000,
+   "trip": "roundTrip",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-28T08:54:29Z",
+   "expiresAt": "2026-12-29T08:54:29Z",
+   "sourcePostID": 5010,
+   "seats": 2,
+   "from": "Алматы",
+   "to": "Пхукет"
+  },
+  {
+   "id": "0-5011-1",
+   "country": "Вьетнам",
+   "fromCountry": "Узбекистан",
+   "toCountry": "Вьетнам",
+   "departure": "2026-12-29",
+   "returnDate": "2027-01-06",
+   "price": 470000,
+   "trip": "roundTrip",
+   "airline": "Чартер",
+   "baggage": "уточняйте",
+   "agency": "",
+   "postedAt": "2026-12-28T08:54:39Z",
+   "expiresAt": "2026-12-29T08:54:39Z",
+   "sourcePostID": 5011,
+   "seats": 2,
+   "from": "Ташкент",
+   "to": "Фукуок"
+  },
+  {
    "id": "0-4999-3",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
@@ -346,6 +384,25 @@
    "sourcePostID": 4999,
    "seats": 3,
    "from": "Астана",
+   "to": "Фукуок"
+  },
+  {
+   "id": "0-5011-0",
+   "country": "Вьетнам",
+   "fromCountry": "Узбекистан",
+   "toCountry": "Вьетнам",
+   "departure": "2026-12-29",
+   "returnDate": "2027-01-05",
+   "price": 485000,
+   "trip": "roundTrip",
+   "airline": "Чартер",
+   "baggage": "уточняйте",
+   "agency": "",
+   "postedAt": "2026-12-28T08:54:39Z",
+   "expiresAt": "2026-12-29T08:54:39Z",
+   "sourcePostID": 5011,
+   "seats": 2,
+   "from": "Ташкент",
    "to": "Фукуок"
   },
   {
@@ -612,6 +669,25 @@
    "sourcePostID": 4993,
    "seats": 2,
    "from": "Алматы",
+   "to": "Фукуок"
+  },
+  {
+   "id": "0-5011-2",
+   "country": "Вьетнам",
+   "fromCountry": "Узбекистан",
+   "toCountry": "Вьетнам",
+   "departure": "2026-12-30",
+   "returnDate": "2027-01-06",
+   "price": 485000,
+   "trip": "roundTrip",
+   "airline": "Чартер",
+   "baggage": "уточняйте",
+   "agency": "",
+   "postedAt": "2026-12-28T08:54:39Z",
+   "expiresAt": "2026-12-29T08:54:39Z",
+   "sourcePostID": 5011,
+   "seats": 1,
+   "from": "Ташкент",
    "to": "Фукуок"
   },
   {
