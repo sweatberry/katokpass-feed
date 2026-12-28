@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T13:15:28.461142Z",
+ "updatedAt": "2026-12-28T13:45:26.984091Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -786,20 +786,20 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4978-0",
+   "id": "0-5031-0",
    "country": "Вьетнам",
    "fromCountry": "Вьетнам",
    "toCountry": "Казахстан",
    "departure": "2026-12-30",
    "returnDate": null,
-   "price": 78000,
+   "price": 71000,
    "trip": "oneWay",
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-28T13:06:54Z",
-   "expiresAt": "2026-12-29T13:06:54Z",
-   "sourcePostID": 4978,
+   "postedAt": "2026-12-28T13:41:00Z",
+   "expiresAt": "2026-12-29T13:41:00Z",
+   "sourcePostID": 5031,
    "seats": 6,
    "from": "Фукуок",
    "to": "Шымкент"
@@ -1981,6 +1981,25 @@
    "seats": 1,
    "from": "Санья",
    "to": "Костанай"
+  },
+  {
+   "id": "0-5030-0",
+   "country": "Китай",
+   "fromCountry": "Казахстан",
+   "toCountry": "Китай",
+   "departure": "2027-01-02",
+   "returnDate": null,
+   "price": 107000,
+   "trip": "oneWay",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-28T13:40:41Z",
+   "expiresAt": "2026-12-29T13:40:41Z",
+   "sourcePostID": 5030,
+   "seats": 1,
+   "from": "Костанай",
+   "to": "Санья"
   },
   {
    "id": "0-4985-14",
