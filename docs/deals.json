@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T05:15:42.040833Z",
+ "updatedAt": "2026-12-28T05:30:28.270706Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -691,7 +691,7 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4943-1",
+   "id": "0-4978-0",
    "country": "Вьетнам",
    "fromCountry": "Вьетнам",
    "toCountry": "Казахстан",
@@ -702,9 +702,9 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:24:34Z",
-   "expiresAt": "2026-12-28T07:24:34Z",
-   "sourcePostID": 4943,
+   "postedAt": "2026-12-28T05:18:30Z",
+   "expiresAt": "2026-12-29T05:18:30Z",
+   "sourcePostID": 4978,
    "seats": 6,
    "from": "Фукуок",
    "to": "Шымкент"
@@ -1109,21 +1109,21 @@
    "to": "Фукуок"
   },
   {
-   "id": "0-4943-3",
+   "id": "0-4978-2",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
    "toCountry": "Вьетнам",
    "departure": "2026-12-31",
    "returnDate": "2027-01-10",
-   "price": 503000,
+   "price": 494000,
    "trip": "roundTrip",
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:24:34Z",
-   "expiresAt": "2026-12-28T07:24:34Z",
-   "sourcePostID": 4943,
-   "seats": 5,
+   "postedAt": "2026-12-28T05:18:30Z",
+   "expiresAt": "2026-12-29T05:18:30Z",
+   "sourcePostID": 4978,
+   "seats": 3,
    "from": "Шымкент",
    "to": "Фукуок"
   },
@@ -1755,7 +1755,7 @@
    "to": "Шарм-эш-Шейх"
   },
   {
-   "id": "0-4943-12",
+   "id": "0-4978-8",
    "country": "Вьетнам",
    "fromCountry": "Вьетнам",
    "toCountry": "Казахстан",
@@ -1766,9 +1766,9 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:24:34Z",
-   "expiresAt": "2026-12-28T07:24:34Z",
-   "sourcePostID": 4943,
+   "postedAt": "2026-12-28T05:18:30Z",
+   "expiresAt": "2026-12-29T05:18:30Z",
+   "sourcePostID": 4978,
    "seats": 6,
    "from": "Фукуок",
    "to": "Костанай"
@@ -2059,7 +2059,7 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4943-2",
+   "id": "0-4978-1",
    "country": "Вьетнам",
    "fromCountry": "Вьетнам",
    "toCountry": "Казахстан",
@@ -2070,9 +2070,9 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:24:34Z",
-   "expiresAt": "2026-12-28T07:24:34Z",
-   "sourcePostID": 4943,
+   "postedAt": "2026-12-28T05:18:30Z",
+   "expiresAt": "2026-12-29T05:18:30Z",
+   "sourcePostID": 4978,
    "seats": 1,
    "from": "Фукуок",
    "to": "Шымкент"
@@ -2165,8 +2165,8 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:24:34Z",
-   "expiresAt": "2026-12-28T07:24:34Z",
+   "postedAt": "2026-12-28T05:18:30Z",
+   "expiresAt": "2026-12-29T05:18:30Z",
    "sourcePostID": 4943,
    "seats": 1,
    "from": "Костанай",
@@ -5422,7 +5422,7 @@
    "to": "Нячанг"
   },
   {
-   "id": "0-4943-10",
+   "id": "0-4978-10",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
    "toCountry": "Вьетнам",
@@ -5433,9 +5433,9 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:24:34Z",
-   "expiresAt": "2026-12-28T07:24:34Z",
-   "sourcePostID": 4943,
+   "postedAt": "2026-12-28T05:18:30Z",
+   "expiresAt": "2026-12-29T05:18:30Z",
+   "sourcePostID": 4978,
    "seats": null,
    "from": "Костанай",
    "to": "Фукуок"
@@ -5821,7 +5821,7 @@
    "to": "Пхукет"
   },
   {
-   "id": "0-4943-4",
+   "id": "0-4978-3",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
    "toCountry": "Вьетнам",
@@ -5832,9 +5832,9 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:24:34Z",
-   "expiresAt": "2026-12-28T07:24:34Z",
-   "sourcePostID": 4943,
+   "postedAt": "2026-12-28T05:18:30Z",
+   "expiresAt": "2026-12-29T05:18:30Z",
+   "sourcePostID": 4978,
    "seats": 6,
    "from": "Шымкент",
    "to": "Фукуок"
@@ -6847,7 +6847,7 @@
    "to": "Санья"
   },
   {
-   "id": "0-4943-5",
+   "id": "0-4978-4",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
    "toCountry": "Вьетнам",
@@ -6858,9 +6858,9 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:24:34Z",
-   "expiresAt": "2026-12-28T07:24:34Z",
-   "sourcePostID": 4943,
+   "postedAt": "2026-12-28T05:18:30Z",
+   "expiresAt": "2026-12-29T05:18:30Z",
+   "sourcePostID": 4978,
    "seats": 1,
    "from": "Шымкент",
    "to": "Фукуок"
@@ -7512,7 +7512,7 @@
    "to": "Пхукет"
   },
   {
-   "id": "0-4943-6",
+   "id": "0-4978-5",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
    "toCountry": "Вьетнам",
@@ -7523,9 +7523,9 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:24:34Z",
-   "expiresAt": "2026-12-28T07:24:34Z",
-   "sourcePostID": 4943,
+   "postedAt": "2026-12-28T05:18:30Z",
+   "expiresAt": "2026-12-29T05:18:30Z",
+   "sourcePostID": 4978,
    "seats": 4,
    "from": "Шымкент",
    "to": "Фукуок"
@@ -8017,8 +8017,8 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:24:34Z",
-   "expiresAt": "2026-12-28T07:24:34Z",
+   "postedAt": "2026-12-28T05:18:30Z",
+   "expiresAt": "2026-12-29T05:18:30Z",
    "sourcePostID": 4943,
    "seats": null,
    "from": "Костанай",
@@ -9032,7 +9032,7 @@
    "to": "Нячанг"
   },
   {
-   "id": "0-4943-7",
+   "id": "0-4978-6",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
    "toCountry": "Вьетнам",
@@ -9043,15 +9043,15 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:24:34Z",
-   "expiresAt": "2026-12-28T07:24:34Z",
-   "sourcePostID": 4943,
+   "postedAt": "2026-12-28T05:18:30Z",
+   "expiresAt": "2026-12-29T05:18:30Z",
+   "sourcePostID": 4978,
    "seats": null,
    "from": "Актобе",
    "to": "Фукуок"
   },
   {
-   "id": "0-4943-8",
+   "id": "0-4978-7",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
    "toCountry": "Вьетнам",
@@ -9062,9 +9062,9 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:24:34Z",
-   "expiresAt": "2026-12-28T07:24:34Z",
-   "sourcePostID": 4943,
+   "postedAt": "2026-12-28T05:18:30Z",
+   "expiresAt": "2026-12-29T05:18:30Z",
+   "sourcePostID": 4978,
    "seats": null,
    "from": "Актобе",
    "to": "Фукуок"
