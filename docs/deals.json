@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T10:30:32.237285Z",
+ "updatedAt": "2026-12-28T11:15:44.331132Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -2439,6 +2439,25 @@
    "to": "Астана"
   },
   {
+   "id": "0-5019-0",
+   "country": "Таиланд",
+   "fromCountry": "Таиланд",
+   "toCountry": "Казахстан",
+   "departure": "2027-01-04",
+   "returnDate": null,
+   "price": 112000,
+   "trip": "oneWay",
+   "airline": "Чартер",
+   "baggage": "23 + 8 кг",
+   "agency": "",
+   "postedAt": "2026-12-28T11:11:06Z",
+   "expiresAt": "2026-12-29T11:11:06Z",
+   "sourcePostID": 5019,
+   "seats": 3,
+   "from": "Пхукет",
+   "to": "Алматы"
+  },
+  {
    "id": "0-4984-15",
    "country": "ОАЭ",
    "fromCountry": "ОАЭ",
@@ -2513,25 +2532,6 @@
    "seats": 1,
    "from": "Шымкент",
    "to": "Бангкок"
-  },
-  {
-   "id": "0-4970-11",
-   "country": "Таиланд",
-   "fromCountry": "Таиланд",
-   "toCountry": "Казахстан",
-   "departure": "2027-01-04",
-   "returnDate": null,
-   "price": 203000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-28T04:30:09Z",
-   "expiresAt": "2026-12-29T04:30:09Z",
-   "sourcePostID": 4970,
-   "seats": 8,
-   "from": "Пхукет",
-   "to": "Алматы"
   },
   {
    "id": "0-4970-1",
