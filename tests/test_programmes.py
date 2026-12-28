@@ -84,7 +84,14 @@ class Sheet(unittest.TestCase):
         self.assertEqual(list(got), ["86"])
         self.assertEqual(got["86"]["programme"], [{"title": "11 февраля · Сан-Паулу", "text": "Прилёт."}])
         # Доплата и рейсы из таблицы в приложение не идут.
-        self.assertEqual(set(got["86"]), {"programme", "programmeNote"})
+        self.assertEqual(set(got["86"]), {"programme", "programmeNote", "highlights"})
+        self.assertIsNone(got["86"]["highlights"])
+
+    def test_sights_one_per_line(self):
+        out = io.StringIO()
+        csv.writer(out).writerows([["Тур", "Пост в Telegram", "Программа", "Что увидим"],
+                                   ["Бразилия", "https://t.me/sweatberry_app/86", "", "🎭 Карнавал в Рио\n\n- Водопады Игуасу "]])
+        self.assertEqual(parse_sheet(out.getvalue())["86"]["highlights"], ["🎭 Карнавал в Рио", "Водопады Игуасу"])
 
     def test_wrong_header_is_an_error(self):
         with self.assertRaises(ValueError):
