@@ -1,12 +1,13 @@
 """Правила пушей: без сети и без Firebase — проверяем только, что и кому решено отправить."""
 import sys
 import unittest
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "collector"))
 
-from push import flight_topic, plan, tour_dates, deal_message, tour_message  # noqa: E402
+from push import (deal_message, flight_topic, kk_from, lowest_for, plan, tour_dates,  # noqa: E402
+                  tour_message)
 
 ALMATY = timezone(timedelta(hours=5))
 
@@ -27,6 +28,11 @@ def feed(*deals) -> dict:
 
 def topics_of(pushes) -> set:
     return {t for p in pushes for t in p.topics}
+
+
+def other(id_: str, price: int, day: int = 14) -> dict:
+    """Другая дата на том же маршруте — это новый рейс, а не повтор."""
+    return {**deal(id_, price), "departure": f"2026-11-{day}"}
 
 
 EMPTY = {"day": "2026-10-30", "seenDeals": [], "seenTours": [], "topics": {}}
@@ -70,20 +76,20 @@ class Deals(unittest.TestCase):
         self.assertIn(flight_topic("Турция", "Алматы", 200000, "ru", "e"), sent)      # 89×2 ≤ 200
 
     def test_one_instant_per_topic_per_day_rest_to_digest(self):
-        pushes, state, _ = plan(feed(deal("a", 89000), deal("b", 95000)), None, EMPTY, at(12))
+        pushes, state, _ = plan(feed(deal("a", 89000), other("b", 95000), other("c", 97000, 15)), None, EMPTY, at(12))
         topic = flight_topic("Турция", "Алматы", 120000, "ru", "i")
         self.assertEqual(sum(topic in p.topics for p in pushes), 1)
-        self.assertEqual(state["topics"][topic]["held"], ["b"])
+        self.assertEqual(state["topics"][topic]["held"], ["b", "c"])
 
         # в 19:00 — сводка с отложенным рейсом
-        pushes, state, _ = plan(feed(deal("a", 89000), deal("b", 95000)), None, state, at(19))
+        pushes, state, _ = plan(feed(deal("a", 89000), other("b", 95000), other("c", 97000, 15)), None, state, at(19))
         digest = [p for p in pushes if topic in p.topics]
         self.assertEqual(len(digest), 1)
-        self.assertIn("Турция: 1 новый рейс", digest[0].title)
+        self.assertIn("🇹🇷 Турция: 2 новых рейса", digest[0].title)
         self.assertTrue(state["topics"][topic]["digest"])
 
         # второй раз сводка в тот же день не приходит
-        pushes, _, _ = plan(feed(deal("a", 89000), deal("b", 95000)), None, state, at(20))
+        pushes, _, _ = plan(feed(deal("a", 89000), other("b", 95000), other("c", 97000, 15)), None, state, at(20))
         self.assertEqual(pushes, [])
 
     def test_night_waits_for_morning(self):
@@ -96,13 +102,74 @@ class Deals(unittest.TestCase):
 
     def test_new_day_resets_limits(self):
         _, state, _ = plan(feed(deal("a", 89000)), None, EMPTY, at(12))
-        pushes, _, _ = plan(feed(deal("a", 89000), deal("b", 95000)), None, state, at(10, day=31))
+        pushes, _, _ = plan(feed(deal("a", 89000), other("b", 95000), other("c", 97000, 15)), None, state, at(10, day=31))
         self.assertIn(flight_topic("Турция", "Алматы", 120000, "ru", "i"), topics_of(pushes))
 
     def test_same_deal_not_sent_twice(self):
         _, state, _ = plan(feed(deal("a", 89000)), None, EMPTY, at(12))
         pushes, _, _ = plan(feed(deal("a", 89000)), None, state, at(13))
         self.assertEqual(pushes, [])
+
+    TOPIC = flight_topic("Турция", "Алматы", 120000, "ru", "i")
+
+    def run_at(self, state, *deals, day=31, hour=12):
+        pushes, state, _ = plan(feed(*deals), None, state, at(hour, day=day))
+        return topics_of(pushes), state
+
+    def test_reposted_flight_is_silent(self):
+        """Агентство публикует тот же рейс каждый день под новым номером — пуш только один."""
+        _, state = self.run_at(EMPTY, deal("a", 89000), day=30)
+        for id_, price in (("b", 89000), ("c", 95000), ("d", 86000)):     # та же цена, дороже, чуть дешевле
+            sent, state = self.run_at(state, deal(id_, price))
+            self.assertNotIn(self.TOPIC, sent)
+
+    def test_reposted_flight_much_cheaper_is_news(self):
+        _, state = self.run_at(EMPTY, deal("a", 89000), day=30)
+        sent, _ = self.run_at(state, deal("b", 80000))
+        self.assertIn(self.TOPIC, sent)
+
+    def test_small_drop_is_news_for_lower_threshold(self):
+        """Было 92 000, стало 89 000: для порога «до 90 000» этот рейс новый — и только один раз."""
+        low = flight_topic("Турция", "Алматы", 90000, "ru", "i")
+        _, state = self.run_at(EMPTY, deal("a", 92000), day=30)
+        sent, state = self.run_at(state, deal("b", 89000))
+        self.assertIn(low, sent)
+        self.assertNotIn(self.TOPIC, sent)
+        state["topics"] = {}                                              # лимиты дня тут ни при чём
+        sent, _ = self.run_at(state, deal("c", 89000))
+        self.assertNotIn(low, sent)
+
+    def test_second_push_only_when_a_fifth_cheaper(self):
+        _, state = self.run_at(EMPTY, deal("a", 100000), day=30, hour=10)
+        sent, state = self.run_at(state, other("b", 90000), day=30, hour=11)
+        self.assertNotIn(self.TOPIC, sent)
+        sent, state = self.run_at(state, other("c", 79000, 15), day=30, hour=12)
+        self.assertIn(self.TOPIC, sent)
+        sent, _ = self.run_at(state, other("d", 50000, 16), day=30, hour=13)      # третьего не бывает
+        self.assertNotIn(self.TOPIC, sent)
+
+    def test_digest_of_one_flight_only_in_evening_mode(self):
+        deals = [deal("a", 89000), other("b", 95000)]
+        evening = flight_topic("Турция", "Алматы", 90000, "ru", "e")
+        _, state = self.run_at(EMPTY, *deals, day=30)
+        sent, _ = self.run_at(state, *deals, day=30, hour=19)
+        self.assertNotIn(self.TOPIC, sent)
+        self.assertIn(evening, sent)
+
+    def test_update_does_not_repeat_what_people_saw(self):
+        """Обновили сервер: в старом состоянии ещё нет памяти о рейсах."""
+        sent, _ = self.run_at({**EMPTY, "seenDeals": ["a"]}, deal("a", 89000), deal("b", 89000))
+        self.assertEqual(sent, set())
+
+    def test_buttons_and_memory(self):
+        pushes, state, _ = plan(feed(deal("a", 89000)), None, EMPTY, at(12))
+        self.assertEqual(pushes[0].fcm()["message"]["apns"]["payload"]["aps"]["category"], "DEAL")
+        self.assertEqual(list(state["flights"].values()), [[89000, "2026-10-30"]])
+
+    def test_lowest_price(self):
+        lows = {"Алматы|Анталия|roundTrip": {f"2026-10-{d}": 99000 for d in range(20, 26)}}
+        self.assertEqual(lowest_for(deal("a", 89000), lows, "2026-10-30"), 10)
+        self.assertEqual(lowest_for(deal("a", 99000), lows, "2026-10-30"), 0)
 
     def test_collapse_id_per_deal(self):
         pushes, _, _ = plan(feed(deal("a", 89000)), None, EMPTY, at(12))
@@ -113,11 +180,22 @@ class Deals(unittest.TestCase):
 class Texts(unittest.TestCase):
     def test_deal_ru_and_kk(self):
         self.assertEqual(deal_message(deal("a", 89000), "ru"),
-                         ("Алматы → Анталия, 89 000 ₸",
-                          "Вылет 12 ноября, туда-обратно, SCAT. Осталось 3 места."))
+                         ("🇹🇷 Алматы → Анталия, 89 000 ₸",
+                          "Вылет 12 ноября, туда-обратно, SCAT."))
         title, body = deal_message(deal("a", 89000), "kk")
-        self.assertEqual(title, "Алматы → Анталья, 89 000 ₸")
+        self.assertEqual(title, "🇹🇷 Алматы → Анталья, 89 000 ₸")
         self.assertTrue(body.startswith("Ұшу 12 қараша, барып-қайту"))
+
+    def test_deal_details(self):
+        today = date(2026, 11, 11)
+        body = deal_message(deal("a", 89000), "ru", today, 9, (4, 95000))[1].replace("\u00a0", " ")
+        self.assertEqual(body, "Вылет завтра, 12 ноября, туда-обратно, SCAT. Самая низкая цена за 9 дней. "
+                               "Есть ещё 4 даты от 95 000 ₸.")
+        self.assertIn("Есть ещё одна дата за", deal_message(deal("a", 89000), "ru", today, 0, (1, 95000))[1])
+        self.assertIn("₸-ден бастап", deal_message(deal("a", 89000), "kk", today, 0, (4, 95000))[1])
+
+    def test_kazakh_endings(self):
+        self.assertEqual((kk_from("80 ₸"), kk_from("$4 400")), ("80 ₸-ден бастап", "$4 400-дан бастап"))
 
     def test_tour_dates_like_app(self):
         t = {"departure": "2026-11-12", "returnDate": "2026-11-19"}
