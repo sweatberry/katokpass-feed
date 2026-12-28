@@ -1,7 +1,8 @@
 """Программы авторских туров из Google Таблицы.
 
 Таблица — отдельная, только для приложения: одна строка на тур.
-    Тур | Пост в Telegram | Программа
+    Тур | Пост в Telegram | Программа | Что увидим
+«Что увидим» — по пункту на строку, можно со значком: «🎭 Карнавал в Рио-де-Жанейро».
 Другие колонки, если они есть, в приложение не попадают.
 По ссылке на пост программа понимает, к какому туру относится строка. Текст программы
 вставляют как есть, одним куском: «13 февраля: Рио-де-Жанейро.» и ниже описание дня.
@@ -92,7 +93,7 @@ def parse_programme(text: str) -> tuple[list[dict], str | None]:
 
 
 def parse_sheet(text: str) -> dict[str, dict]:
-    """CSV таблицы → {"86": {"programme": […], "programmeNote": …}} по номеру поста."""
+    """CSV таблицы → {"86": {"programme": […], "programmeNote": …, "highlights": […]}} по номеру поста."""
     rows = list(csv.reader(io.StringIO(text)))
     if not rows:
         return {}
@@ -101,7 +102,7 @@ def parse_sheet(text: str) -> dict[str, dict]:
     def column(*words: str) -> int | None:
         return next((i for i, name in enumerate(head) if any(w in name for w in words)), None)
 
-    post, prog = column("пост", "telegram"), column("программа")
+    post, prog, sights = column("пост", "telegram"), column("программа"), column("увидим")
     if post is None or prog is None:
         raise ValueError("в первой строке таблицы нет колонок «Пост в Telegram» и «Программа»")
 
@@ -114,7 +115,9 @@ def parse_sheet(text: str) -> dict[str, dict]:
         if not m:
             continue
         days, note = parse_programme(cell(row, prog))
-        result[m.group(1)] = {"programme": days or None, "programmeNote": note}
+        points = [line.strip(" -•") for line in cell(row, sights).split("\n")]
+        result[m.group(1)] = {"programme": days or None, "programmeNote": note,
+                              "highlights": [p for p in points if p] or None}
     return result
 
 
@@ -141,7 +144,7 @@ def load_programmes(link: str) -> dict[str, dict] | None:
         return None
 
 
-FIELDS = ("programme", "programmeNote")
+FIELDS = ("programme", "programmeNote", "highlights")
 
 
 def apply_programmes(tours: list[dict], previous: dict[str, dict], sheet: dict[str, dict] | None) -> int:
@@ -151,8 +154,8 @@ def apply_programmes(tours: list[dict], previous: dict[str, dict], sheet: dict[s
         source = previous.get(tour["id"], {}) if sheet is None else sheet.get(tour["id"], {})
         for field in FIELDS:
             value = source.get(field)
-            # Программа, написанная в самом посте, важнее таблицы.
-            if value and not (field == "programme" and tour.get("programme")):
+            # Написанное в самом посте важнее таблицы.
+            if value and not tour.get(field):
                 tour[field] = value
         count += bool(source.get("programme"))
     return count
