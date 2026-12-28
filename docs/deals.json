@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T19:00:30.216506Z",
+ "updatedAt": "2026-12-28T04:15:26.928149Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -1272,10 +1272,10 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
    "sourcePostID": 4934,
-   "seats": 2,
+   "seats": 3,
    "from": "Анталия",
    "to": "Алматы"
   },
@@ -1413,7 +1413,7 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4934-1",
+   "id": "0-4969-0",
    "country": "Турция",
    "fromCountry": "Казахстан",
    "toCountry": "Турция",
@@ -1424,10 +1424,10 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
-   "seats": 6,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
+   "seats": 2,
    "from": "Алматы",
    "to": "Анталия"
   },
@@ -1831,7 +1831,7 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4934-11",
+   "id": "0-4969-10",
    "country": "Турция",
    "fromCountry": "Турция",
    "toCountry": "Казахстан",
@@ -1842,9 +1842,9 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
    "seats": null,
    "from": "Анталия",
    "to": "Алматы"
@@ -1964,7 +1964,7 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4934-2",
+   "id": "0-4969-1",
    "country": "Турция",
    "fromCountry": "Казахстан",
    "toCountry": "Турция",
@@ -1975,9 +1975,9 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
    "seats": 1,
    "from": "Алматы",
    "to": "Анталия"
@@ -2040,7 +2040,7 @@
    "to": "Фукуок"
   },
   {
-   "id": "0-4934-20",
+   "id": "0-4969-18",
    "country": "Турция",
    "fromCountry": "Казахстан",
    "toCountry": "Турция",
@@ -2051,9 +2051,9 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
    "seats": 1,
    "from": "Алматы",
    "to": "Анталия"
@@ -2325,7 +2325,7 @@
    "to": "Астана"
   },
   {
-   "id": "0-4934-12",
+   "id": "0-4969-11",
    "country": "Турция",
    "fromCountry": "Турция",
    "toCountry": "Казахстан",
@@ -2336,10 +2336,10 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
-   "seats": 4,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
+   "seats": 3,
    "from": "Анталия",
    "to": "Алматы"
   },
@@ -2458,7 +2458,7 @@
    "to": "Астана"
   },
   {
-   "id": "0-4934-3",
+   "id": "0-4969-2",
    "country": "Турция",
    "fromCountry": "Казахстан",
    "toCountry": "Турция",
@@ -2469,9 +2469,9 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
    "seats": 1,
    "from": "Алматы",
    "to": "Анталия"
@@ -2515,7 +2515,7 @@
    "to": "Астана"
   },
   {
-   "id": "0-4934-21",
+   "id": "0-4969-19",
    "country": "Турция",
    "fromCountry": "Казахстан",
    "toCountry": "Турция",
@@ -2526,10 +2526,10 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
-   "seats": 3,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
+   "seats": 1,
    "from": "Алматы",
    "to": "Анталия"
   },
@@ -3256,7 +3256,7 @@
    "to": "Шарм-эш-Шейх"
   },
   {
-   "id": "0-4934-4",
+   "id": "0-4969-3",
    "country": "Турция",
    "fromCountry": "Казахстан",
    "toCountry": "Турция",
@@ -3267,15 +3267,15 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
-   "seats": null,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
+   "seats": 4,
    "from": "Алматы",
    "to": "Анталия"
   },
   {
-   "id": "0-4934-13",
+   "id": "0-4969-12",
    "country": "Турция",
    "fromCountry": "Турция",
    "toCountry": "Казахстан",
@@ -3286,10 +3286,10 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
-   "seats": null,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
+   "seats": 1,
    "from": "Анталия",
    "to": "Алматы"
   },
@@ -3351,7 +3351,7 @@
    "to": "Шарджа"
   },
   {
-   "id": "0-4934-22",
+   "id": "0-4969-20",
    "country": "Турция",
    "fromCountry": "Казахстан",
    "toCountry": "Турция",
@@ -3362,10 +3362,10 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
-   "seats": null,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
+   "seats": 4,
    "from": "Алматы",
    "to": "Анталия"
   },
@@ -3959,7 +3959,7 @@
    "to": "Шарм-эш-Шейх"
   },
   {
-   "id": "0-4934-5",
+   "id": "0-4969-4",
    "country": "Турция",
    "fromCountry": "Казахстан",
    "toCountry": "Турция",
@@ -3970,9 +3970,9 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
    "seats": null,
    "from": "Алматы",
    "to": "Анталия"
@@ -3997,7 +3997,7 @@
    "to": "Абу-Даби"
   },
   {
-   "id": "0-4934-23",
+   "id": "0-4969-21",
    "country": "Турция",
    "fromCountry": "Казахстан",
    "toCountry": "Турция",
@@ -4008,9 +4008,9 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
    "seats": null,
    "from": "Алматы",
    "to": "Анталия"
@@ -4662,7 +4662,7 @@
    "to": "Бангкок"
   },
   {
-   "id": "0-4934-14",
+   "id": "0-4969-13",
    "country": "Турция",
    "fromCountry": "Турция",
    "toCountry": "Казахстан",
@@ -4673,9 +4673,9 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
    "seats": 3,
    "from": "Анталия",
    "to": "Алматы"
@@ -5593,7 +5593,7 @@
    "to": "Фукуок"
   },
   {
-   "id": "0-4934-15",
+   "id": "0-4969-14",
    "country": "Турция",
    "fromCountry": "Турция",
    "toCountry": "Казахстан",
@@ -5604,9 +5604,9 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
    "seats": null,
    "from": "Анталия",
    "to": "Алматы"
@@ -6296,7 +6296,7 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4934-16",
+   "id": "0-4969-15",
    "country": "Турция",
    "fromCountry": "Турция",
    "toCountry": "Казахстан",
@@ -6307,9 +6307,9 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
    "seats": 8,
    "from": "Анталия",
    "to": "Алматы"
@@ -7113,7 +7113,7 @@
    "to": "Фукуок"
   },
   {
-   "id": "0-4934-6",
+   "id": "0-4969-5",
    "country": "Турция",
    "fromCountry": "Казахстан",
    "toCountry": "Турция",
@@ -7124,9 +7124,9 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
    "seats": 9,
    "from": "Алматы",
    "to": "Анталия"
@@ -7151,7 +7151,7 @@
    "to": "Алматы"
   },
   {
-   "id": "0-4934-24",
+   "id": "0-4969-22",
    "country": "Турция",
    "fromCountry": "Казахстан",
    "toCountry": "Турция",
@@ -7162,9 +7162,9 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
    "seats": 9,
    "from": "Алматы",
    "to": "Анталия"
@@ -7436,7 +7436,7 @@
    "to": "Санья"
   },
   {
-   "id": "0-4934-7",
+   "id": "0-4969-6",
    "country": "Турция",
    "fromCountry": "Казахстан",
    "toCountry": "Турция",
@@ -7447,15 +7447,15 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
    "seats": null,
    "from": "Алматы",
    "to": "Анталия"
   },
   {
-   "id": "0-4934-25",
+   "id": "0-4969-23",
    "country": "Турция",
    "fromCountry": "Казахстан",
    "toCountry": "Турция",
@@ -7466,9 +7466,9 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
    "seats": null,
    "from": "Алматы",
    "to": "Анталия"
@@ -8158,7 +8158,7 @@
    "to": "Костанай"
   },
   {
-   "id": "0-4934-8",
+   "id": "0-4969-7",
    "country": "Турция",
    "fromCountry": "Казахстан",
    "toCountry": "Турция",
@@ -8169,15 +8169,15 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
    "seats": null,
    "from": "Алматы",
    "to": "Анталия"
   },
   {
-   "id": "0-4934-17",
+   "id": "0-4969-16",
    "country": "Турция",
    "fromCountry": "Турция",
    "toCountry": "Казахстан",
@@ -8188,15 +8188,15 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
    "seats": 9,
    "from": "Анталия",
    "to": "Алматы"
   },
   {
-   "id": "0-4934-26",
+   "id": "0-4969-24",
    "country": "Турция",
    "fromCountry": "Казахстан",
    "toCountry": "Турция",
@@ -8207,9 +8207,9 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
    "seats": null,
    "from": "Алматы",
    "to": "Анталия"
@@ -8443,7 +8443,7 @@
    "to": "Бангкок"
   },
   {
-   "id": "0-4934-9",
+   "id": "0-4969-8",
    "country": "Турция",
    "fromCountry": "Казахстан",
    "toCountry": "Турция",
@@ -8454,15 +8454,15 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
    "seats": null,
    "from": "Алматы",
    "to": "Анталия"
   },
   {
-   "id": "0-4934-18",
+   "id": "0-4969-17",
    "country": "Турция",
    "fromCountry": "Турция",
    "toCountry": "Казахстан",
@@ -8473,15 +8473,15 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
    "seats": null,
    "from": "Анталия",
    "to": "Алматы"
   },
   {
-   "id": "0-4934-27",
+   "id": "0-4969-25",
    "country": "Турция",
    "fromCountry": "Казахстан",
    "toCountry": "Турция",
@@ -8492,9 +8492,9 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-27T07:23:22Z",
-   "expiresAt": "2026-12-28T07:23:22Z",
-   "sourcePostID": 4934,
+   "postedAt": "2026-12-28T04:11:26Z",
+   "expiresAt": "2026-12-29T04:11:26Z",
+   "sourcePostID": 4969,
    "seats": null,
    "from": "Алматы",
    "to": "Анталия"
