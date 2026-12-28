@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T13:45:26.984091Z",
+ "updatedAt": "2026-12-28T16:30:31.496737Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -360,8 +360,8 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-28T12:03:52Z",
-   "expiresAt": "2026-12-29T12:03:52Z",
+   "postedAt": "2026-12-28T16:24:29Z",
+   "expiresAt": "2026-12-29T16:24:29Z",
    "sourcePostID": 5022,
    "seats": 5,
    "from": "Алматы",
@@ -911,10 +911,10 @@
    "airline": "SCAT",
    "baggage": "23 + 5 кг",
    "agency": "",
-   "postedAt": "2026-12-28T12:03:59Z",
-   "expiresAt": "2026-12-29T12:03:59Z",
+   "postedAt": "2026-12-28T16:24:29Z",
+   "expiresAt": "2026-12-29T16:24:29Z",
    "sourcePostID": 5025,
-   "seats": 5,
+   "seats": 1,
    "from": "Алматы",
    "to": "Пхукет"
   },
@@ -1791,6 +1791,25 @@
    "seats": 1,
    "from": "Алматы",
    "to": "Дубай"
+  },
+  {
+   "id": "0-5032-2",
+   "country": "Таиланд",
+   "fromCountry": "Казахстан",
+   "toCountry": "Таиланд",
+   "departure": "2027-01-01",
+   "returnDate": "2027-01-11",
+   "price": 407000,
+   "trip": "roundTrip",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-28T16:24:29Z",
+   "expiresAt": "2026-12-29T16:24:29Z",
+   "sourcePostID": 5032,
+   "seats": 2,
+   "from": "Алматы",
+   "to": "Пхукет"
   },
   {
    "id": "0-5020-6",
