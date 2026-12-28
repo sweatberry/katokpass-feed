@@ -18,7 +18,11 @@
 
 Правила — те же, что в приложении (NotificationPolicy.swift):
   • с 22:00 до 9:00 по Алматы молчим, рейсы ждут утра;
-  • в одну тему — не больше одного пуша о рейсе в день, остальное — в сводку в 19:00;
+  • в одну тему — один пуш о рейсе в день, остальное — в сводку в 19:00; второй пуш — только
+    если появился рейс дешевле первого хотя бы на пятую часть;
+  • один и тот же рейс (маршрут, дата, туда-обратно) повторно не шлём: агентства публикуют его
+    заново каждый день. Напомним, только если он подешевел заметно — от 7%;
+  • сводка из одного рейса не нужна тем, кто получает «сразу», — такой рейс просто есть в ленте;
   • в режиме «сводка» сразу приходит только рейс дешевле порога вдвое;
   • первый запуск ничего не шлёт — только запоминает, что уже есть.
 
@@ -72,7 +76,8 @@ KAZAKH = {
     "Индия": "Үндістан", "Сейшелы": "Сейшел аралдары", "Азербайджан": "Әзірбайжан",
     "Саудовская Аравия": "Сауд Арабиясы", "Греция": "Грекия", "Великобритания": "Ұлыбритания",
     "Кыргызстан": "Қырғызстан", "Узбекистан": "Өзбекстан", "Россия": "Ресей",
-    "Казахстан": "Қазақстан",
+    "Казахстан": "Қазақстан", "Австралия": "Аустралия", "Новая Зеландия": "Жаңа Зеландия",
+    "США": "АҚШ", "ЮАР": "ОАР", "Бишкек": "Бішкек",
     "Караганда": "Қарағанды", "Актау": "Ақтау", "Актобе": "Ақтөбе",
     "Усть-Каменогорск": "Өскемен", "Костанай": "Қостанай", "Кызылорда": "Қызылорда",
     "Уральск": "Орал", "Туркестан": "Түркістан", "Петропавловск": "Петропавл",
@@ -96,6 +101,11 @@ def money(value: int, currency: str | None = "₸") -> str:
     return f"${grouped}" if cur == "$" else f"{grouped} {cur}"
 
 
+def kk_from(price: str) -> str:
+    """«1 990 000 ₸-ден бастап» (теңгеден), «$4 400-дан бастап» (доллардан)."""
+    return price + ("-ден" if "₸" in price else "-дан") + " бастап"
+
+
 def plural(n: int, one: str, few: str, many: str) -> str:
     h, t = n % 100, n % 10
     if 11 <= h <= 14:
@@ -103,24 +113,42 @@ def plural(n: int, one: str, few: str, many: str) -> str:
     return one if t == 1 else few if 2 <= t <= 4 else many
 
 
-def deal_message(deal: dict, lang: str) -> tuple[str, str]:
-    """«Алматы → Анталия, 89 000 ₸» / «Вылет 22 октября, туда-обратно, SCAT.»"""
-    title = f"{place(deal['from'], lang)} → {place(deal['to'], lang)}, {money(deal['price'])}"
+def when_text(iso: str, lang: str, today: date | None) -> str:
+    """«завтра, 19 декабря» для ближайших вылетов, иначе просто дата."""
+    days = (date.fromisoformat(iso[:10]) - today).days if today else None
+    near = {0: ("сегодня", "бүгін"), 1: ("завтра", "ертең")}.get(days)
+    return (f"{near[lang == 'kk']}, " if near else "") + day_text(iso, lang)
+
+
+def deal_message(deal: dict, lang: str, today: date | None = None,
+                 low_days: int = 0, others: tuple[int, int] | None = None) -> tuple[str, str]:
+    """«🇹🇷 Алматы → Анталия, 89 000 ₸» / «Вылет 22 октября, туда-обратно, SCAT. Самая низкая цена за 14 дней.»
+
+    low_days — за сколько дней эта цена самая низкая на маршруте (0 — не самая низкая);
+    others — сколько ещё дат на этом маршруте и самая низкая цена среди них."""
+    flag = FLAGS.get(deal_country(deal))
+    title = f"{flag + ' ' if flag else ''}{place(deal['from'], lang)} → {place(deal['to'], lang)}, {money(deal['price'])}"
     round_trip = deal.get("trip") == "roundTrip"
     airline = deal.get("airline") or ""
     if lang == "kk":
         trip = "барып-қайту" if round_trip else "бір жаққа"
-        body = f"Ұшу {day_text(deal['departure'], lang)}, {trip}"
+        body = f"Ұшу {when_text(deal['departure'], lang, today)}, {trip}"
     else:
         trip = "туда-обратно" if round_trip else "в одну сторону"
-        body = f"Вылет {day_text(deal['departure'], lang)}, {trip}"
+        body = f"Вылет {when_text(deal['departure'], lang, today)}, {trip}"
     if airline:
         body += f", {airline}"
     body += "."
-    seats = deal.get("seats")
-    if seats:
-        body += (f" {seats} орын қалды." if lang == "kk"
-                 else f" Осталось {seats} {plural(seats, 'место', 'места', 'мест')}.")
+    if low_days:
+        body += (f" {low_days} күндегі ең төмен баға." if lang == "kk"
+                 else f" Самая низкая цена за {low_days} {plural(low_days, 'день', 'дня', 'дней')}.")
+    if others and others[0]:
+        n, price = others
+        if lang == "kk":
+            body += f" Тағы {n} күн бар, {kk_from(money(price))}." if n > 1 else f" Тағы бір күн бар — {money(price)}."
+        else:
+            body += (f" Есть ещё {n} {plural(n, 'дата', 'даты', 'дат')} от {money(price)}." if n > 1
+                     else f" Есть ещё одна дата за {money(price)}.")
     return title, body
 
 
@@ -130,11 +158,13 @@ def digest_message(deals: list[dict], lang: str) -> tuple[str, str]:
     best = min(deals, key=lambda d: (d["price"], d["departure"]))
     country = place(best.get("toCountry") or best["country"], lang)
     route = f"{place(best['from'], lang)} → {place(best['to'], lang)}"
+    flag = FLAGS.get(deal_country(best), "")
+    flag += " " if flag else ""
     if lang == "kk":
-        title = f"{country}: бүгін {n} жаңа рейс"
+        title = f"{flag}{country}: бүгін {n} жаңа рейс"
         body = f"Ең арзаны — {route}, {money(best['price'])}, ұшу {day_text(best['departure'], lang)}."
     else:
-        title = f"{country}: {n} {plural(n, 'новый рейс', 'новых рейса', 'новых рейсов')} за день"
+        title = f"{flag}{country}: {n} {plural(n, 'новый рейс', 'новых рейса', 'новых рейсов')} за день"
         body = f"Самый дешёвый — {route}, {money(best['price'])}, вылет {day_text(best['departure'], lang)}."
     return title, body
 
@@ -197,7 +227,7 @@ def tour_message(tour: dict, lang: str) -> tuple[str, str]:
     head = "Жаңа авторлық тур" if lang == "kk" else "Новый авторский тур"
     title = f"{flags} {head}: {tour['title']}".strip()
     price = money(int(tour["priceFrom"]), tour.get("currency"))
-    price_line = f"{price} бастап, бір адамға" if lang == "kk" else f"от {price} за человека"
+    price_line = f"{kk_from(price)}, бір адамға" if lang == "kk" else f"от {price} за человека"
     body = f"{tour_dates(tour, lang)} · {price_line}"
     seats = tour.get("seatsLeft")
     if seats:
@@ -239,14 +269,14 @@ def favorite_message(tour: dict, kind: str, lang: str, old_price: int | None = N
     if kind == "seats":
         n = int(tour["seatsLeft"])
         if lang == "kk":
-            head, body = f"{n} орын қалды", f"{dates} · {price} бастап, бір адамға"
+            head, body = f"{n} орын қалды", f"{dates} · {kk_from(price)}, бір адамға"
         else:
             head = f"Осталось {n} {plural(n, 'место', 'места', 'мест')}"
             body = f"{dates} · от {price} за человека"
     else:
         old = money(int(old_price or 0), tour.get("currency"))
         if lang == "kk":
-            head, body = "Баға төмендеді", f"Енді {price} бастап ({old} орнына) · {dates}"
+            head, body = "Баға төмендеді", f"Енді {kk_from(price)} ({old} орнына) · {dates}"
         else:
             head, body = "Цена снизилась", f"Теперь от {price} вместо {old} · {dates}"
     title = f"{flags} {head}: {tour['title']}".strip()
@@ -274,13 +304,36 @@ def chunks(items: list, size: int):
         yield items[i:i + size]
 
 
+MEMORY_DAYS = 14        # сколько помним рейсы и цены
+CHEAPER = 0.93          # повтор рейса — если подешевел хотя бы на 7%
+MUCH_CHEAPER = 0.8      # второй пуш за день — если рейс дешевле первого на пятую часть
+
+
+def flight_key(deal: dict) -> str:
+    """Один и тот же рейс в разных постах: маршрут, дата и тип билета."""
+    return "|".join([deal["from"], deal["to"], deal["departure"][:10], (deal.get("returnDate") or "")[:10]])
+
+
+def route_key(deal: dict) -> str:
+    return "|".join([deal["from"], deal["to"], deal.get("trip") or "oneWay"])
+
+
+def lowest_for(deal: dict, lows: dict, today: str) -> int:
+    """За сколько дней эта цена самая низкая на маршруте. Меньше пяти дней истории — не хвалимся."""
+    past = {d: p for d, p in (lows.get(route_key(deal)) or {}).items() if d < today}
+    if len(past) < 5 or deal["price"] >= min(past.values()):
+        return 0
+    return (date.fromisoformat(today) - date.fromisoformat(min(past))).days
+
+
 # ── отправка ─────────────────────────────────────────────────────────────
 
 class Push:
     """Одно сообщение — в одну тему или в группу тем (условие FCM)."""
 
     def __init__(self, topics: list[str], title: str, body: str, data: dict,
-                 collapse: str, thread: str, image: str | None = None):
+                 collapse: str, thread: str, image: str | None = None, category: str | None = None):
+        self.category = category
         self.topics, self.title, self.body = topics, title, body
         self.data, self.collapse, self.thread = data, collapse, thread
         self.image = image
@@ -296,6 +349,9 @@ class Push:
                 "payload": {"aps": {"sound": "default", "thread-id": self.thread, "mutable-content": 1}},
             },
         }
+        if self.category:
+            # Долгое нажатие на пуш: «Открыть», «Написать партнёру». Кнопки описаны в приложении.
+            message["apns"]["payload"]["aps"]["category"] = self.category
         if self.image:
             message["apns"]["fcm_options"] = {"image": self.image}
         if len(self.topics) == 1:
@@ -326,7 +382,8 @@ def plan(deals_doc: dict | None, signature_doc: dict | None, state: dict | None,
     if state is None:
         # Первый запуск: всё, что уже в ленте, люди видят в приложении — пушить нечего.
         new_state = {"day": today, "seenDeals": sorted(by_id), "seenTours": sorted(t["id"] for t in tours),
-                     "topics": {}, "tourSnap": {t["id"]: tour_snapshot(t) for t in tours}}
+                     "topics": {}, "tourSnap": {t["id"]: tour_snapshot(t) for t in tours},
+                     "flights": {flight_key(d): [d["price"], today] for d in deals}, "lows": {}}
         log.append(f"Пуши: первый запуск — запомнил рейсов {len(deals)}, туров {len(tours)}, ничего не отправляю")
         return [], new_state, log
 
@@ -340,6 +397,14 @@ def plan(deals_doc: dict | None, signature_doc: dict | None, state: dict | None,
     had_snaps = "tourSnap" in state
     snaps: dict = {k: dict(v) for k, v in (state.get("tourSnap") or {}).items()}
 
+    # О каких рейсах уже рассказали и почём. Обновили сервер — считаем рассказанным всё, что люди уже видели.
+    flights: dict = state.get("flights")
+    if flights is None:
+        flights = {flight_key(d): [d["price"], today] for d in deals if d["id"] in seen}
+    # Самая низкая цена маршрута по дням — для «самая низкая цена за 14 дней».
+    lows: dict = {k: dict(v) for k, v in (state.get("lows") or {}).items()}
+    oldest = (local.date() - timedelta(days=MEMORY_DAYS)).isoformat()
+
     pushes: list[Push] = []
     daytime = DAY_START <= local.hour < DAY_END
     if not daytime:
@@ -347,31 +412,60 @@ def plan(deals_doc: dict | None, signature_doc: dict | None, state: dict | None,
     else:
         # ── новые рейсы ──
         fresh = sorted((d for d in deals if d["id"] not in seen), key=lambda d: (d["price"], d["departure"]))
+        now_instant: set[str] = set()      # темы, куда пуш ушёл в этот запуск
         for deal in fresh:
+            seen.add(deal["id"])
+            key = flight_key(deal)
+            told = flights.get(key)
+            # Этот рейс уже был, и почти по той же цене — агентство просто опубликовало его заново.
+            # Тогда пишем только тем, чей порог раньше был ниже цены: для них рейс новый.
+            known = told[0] if told and told[1] >= oldest and deal["price"] > told[0] * CHEAPER else None
+            sent = False
             instant: dict[str, list[str]] = {lang: [] for lang in LANGS}
             held = 0
             for topic, lang, mode, bucket in deal_targets(deal):
+                if known is not None and bucket >= known:
+                    continue
+                sent = True
                 t = topics.setdefault(topic, {})
                 super_cheap = deal["price"] * 2 <= bucket
-                if (mode == "e" and not super_cheap) or t.get("instant"):
+                first = t.get("instant")
+                # Прежние записи хранили просто true — второй пуш в такой день не шлём.
+                again = (isinstance(first, int) and not isinstance(first, bool)
+                         and not t.get("second") and deal["price"] <= first * MUCH_CHEAPER)
+                if (mode == "e" and not super_cheap) or (first and not again):
                     if t.get("digest"):
                         continue    # сводка сегодня уже ушла — рейс останется в ленте
                     t.setdefault("held", []).append(deal["id"])
                     t["lang"] = lang
                     held += 1
                 else:
-                    t["instant"] = True
+                    if first:
+                        t["second"] = True
+                    else:
+                        t["instant"] = deal["price"]
+                    now_instant.add(topic)
                     instant[lang].append(topic)
+            flights[key] = [min(known, deal["price"]) if known is not None and sent
+                            else known if known is not None else deal["price"], today]
             for lang, group in instant.items():
                 if not group:
                     continue
-                title, body = deal_message(deal, lang)
+                same = {flight_key(d): d["price"] for d in sorted(deals, key=lambda d: -d["price"])
+                        if route_key(d) == route_key(deal) and flight_key(d) != key}
+                others = (len(same), min(same.values())) if same else None
+                title, body = deal_message(deal, lang, local.date(), lowest_for(deal, lows, today), others)
                 card = deal_card(deal, lang)
                 pushes += grouped_pushes(group, lambda g, title=title, body=body, card=card: Push(
-                    g, title, body, {"dealID": deal["id"], **card}, f"deal-{deal['id']}", deal_country(deal)))
-            seen.add(deal["id"])
+                    g, title, body, {"dealID": deal["id"], **card}, f"deal-{deal['id']}", deal_country(deal), category="DEAL"))
+            if known is not None and not sent:
+                continue
             log.append(f"Рейс {deal['from']} → {deal['to']} {deal['price']}: "
                        f"сразу в {sum(len(v) for v in instant.values())} тем, в сводку {held}")
+
+        for deal in deals:
+            day = lows.setdefault(route_key(deal), {})
+            day[today] = min(day.get(today, deal["price"]), deal["price"])
 
         # ── вечерняя сводка ──
         if local.hour >= DIGEST_HOUR:
@@ -382,11 +476,13 @@ def plan(deals_doc: dict | None, signature_doc: dict | None, state: dict | None,
                 ids = [i for i in dict.fromkeys(t.get("held") or []) if i in by_id]
                 t["digest"] = True
                 t["held"] = []
-                if ids:
+                # Только что пришёл пуш или в сводке всего один рейс, а сегодня уже писали, — не беспокоим.
+                if ids and topic not in now_instant and (len(ids) > 1 or not t.get("instant")):
                     bundles.setdefault((t.get("lang", "ru"), tuple(ids)), []).append(topic)
             for (lang, ids), group in bundles.items():
                 held_deals = [by_id[i] for i in ids]
-                title, body = digest_message(held_deals, lang)
+                title, body = (digest_message(held_deals, lang) if len(held_deals) > 1
+                               else deal_message(held_deals[0], lang, local.date()))
                 best = min(held_deals, key=lambda d: d["price"])
                 pushes += grouped_pushes(group, lambda g, title=title, body=body, best=best, lang=lang: Push(
                     g, title, body, {"dealID": best["id"], **deal_card(best, lang)},
@@ -442,7 +538,9 @@ def plan(deals_doc: dict | None, signature_doc: dict | None, state: dict | None,
     alive = {t["id"] for t in tours}
     snaps = {k: v for k, v in snaps.items() if k in alive}
     new_state = {"day": today, "seenDeals": sorted(seen), "seenTours": sorted(seen_tours), "topics": topics,
-                 "tourSnap": snaps}
+                 "tourSnap": snaps,
+                 "flights": {k: v for k, v in flights.items() if v[1] >= oldest and k.split("|")[2] >= today},
+                 "lows": {k: d for k, v in lows.items() if (d := {x: p for x, p in v.items() if x >= oldest})}}
     return pushes, new_state, log
 
 
