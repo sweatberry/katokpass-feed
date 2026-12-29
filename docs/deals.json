@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T12:45:28.006798Z",
+ "updatedAt": "2026-12-29T13:15:22.984721Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -216,25 +216,6 @@
    "to": "Астана"
   },
   {
-   "id": "0-5029-60",
-   "country": "Египет",
-   "fromCountry": "Египет",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-30",
-   "returnDate": null,
-   "price": 65000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-28T13:06:54Z",
-   "expiresAt": "2026-12-29T13:06:54Z",
-   "sourcePostID": 5029,
-   "seats": 1,
-   "from": "Шарм-эш-Шейх",
-   "to": "Алматы"
-  },
-  {
    "id": "0-5081-1",
    "country": "Узбекистан",
    "fromCountry": "Вьетнам",
@@ -423,25 +404,6 @@
    "seats": 1,
    "from": "Астана",
    "to": "Фукуок"
-  },
-  {
-   "id": "0-5028-0",
-   "country": "Египет",
-   "fromCountry": "Казахстан",
-   "toCountry": "Египет",
-   "departure": "2026-12-30",
-   "returnDate": "2027-01-05",
-   "price": 309000,
-   "trip": "roundTrip",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-28T13:06:45Z",
-   "expiresAt": "2026-12-29T13:06:45Z",
-   "sourcePostID": 5028,
-   "seats": 1,
-   "from": "Актобе",
-   "to": "Шарм-эш-Шейх"
   },
   {
    "id": "0-5058-0",
@@ -1867,25 +1829,6 @@
    "seats": 1,
    "from": "Фукуок",
    "to": "Ташкент"
-  },
-  {
-   "id": "0-5029-57",
-   "country": "Кыргызстан",
-   "fromCountry": "Китай",
-   "toCountry": "Кыргызстан",
-   "departure": "2027-01-03",
-   "returnDate": null,
-   "price": 82000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-28T13:06:54Z",
-   "expiresAt": "2026-12-29T13:06:54Z",
-   "sourcePostID": 5029,
-   "seats": null,
-   "from": "Санья",
-   "to": "Бишкек"
   },
   {
    "id": "0-5053-3",
