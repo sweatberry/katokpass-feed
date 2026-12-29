@@ -112,22 +112,27 @@ _word_date_re = re.compile(
 )
 
 
+# Дальше чем на девять месяцев вперёд чартеры не продают.
+_FARTHEST = timedelta(days=270)
+
+
 def _make_date(day: int, month: int, year: int | None, posted: date) -> date | None:
+    """Дата из поста. Год обычно не пишут — выбираем ближайший подходящий.
+
+    «03.01» в декабре — это январь следующего года. А «22.10» в ноябре и «30.12» в январе —
+    уже улетевшие рейсы: раньше они попадали в приложение как рейсы через год."""
     if not (1 <= month <= 12 and 1 <= day <= 31):
         return None
     if year is not None and year < 100:
         year += 2000
-    y = year or posted.year
-    try:
-        d = date(y, month, day)
-    except ValueError:
-        return None
-    if year is None and d < posted - timedelta(days=7):
+    for y in [year] if year else (posted.year + 1, posted.year, posted.year - 1):
         try:
-            d = date(y + 1, month, day)
+            d = date(y, month, day)
         except ValueError:
-            return None
-    return d
+            continue
+        if year or d <= posted + _FARTHEST:
+            return d
+    return None
 
 
 def find_dates(text: str, posted: date) -> list[tuple[int, date]]:
@@ -383,8 +388,8 @@ def parse_table_post(text: str, post_id: int, posted_at: datetime, agency: str,
         d2 = _parse_date(row.group("d2"), posted_day) if row.group("d2") else None
         if d1 is None or d1 < posted_day:
             continue
-        if d2 is not None and d2 < d1:
-            d2 = None
+        if row.group("d2") and (d2 is None or d2 < d1):
+            continue    # «04.04-12.01» — опечатка в одной из дат: неверную дату лучше не показывать
         price = int(re.sub(r"\D", "", row.group("price")))
         if not 5_000 <= price <= 5_000_000:
             continue
