@@ -75,5 +75,34 @@ class SameDayTest(unittest.TestCase):
         self.assertIsNotNone(self.expiry(POSTED, departure=deals[0].departure))
 
 
+class DeduplicateTest(unittest.TestCase):
+    """Один рейс в нескольких постах: какую цену показать."""
+
+    def item(self, price, hours_ago, id_="a", seats=None):
+        posted = POSTED - timedelta(hours=hours_ago)
+        return {"id": id_, "from": "Алматы", "to": "Анталия", "departure": "2027-01-10", "returnDate": None,
+                "trip": "oneWay", "price": price, "seats": seats,
+                "postedAt": collect.iso(posted), "expiresAt": usual(posted)}
+
+    def test_same_day_posts_keep_the_cheapest(self):
+        out = collect.deduplicate([self.item(90000, 0, "new", 3), self.item(80000, 5, "old", 9)])
+        self.assertEqual(len(out), 1)
+        self.assertEqual((out[0]["price"], out[0]["seats"], out[0]["postedAt"]), (80000, 3, collect.iso(POSTED)))
+        self.assertEqual(out[0]["expiresAt"], usual())
+
+    def test_todays_price_replaces_yesterdays(self):
+        """Вчера было 56 000, сегодня 75 000 — старой цены уже нет."""
+        out = collect.deduplicate([self.item(75000, 0, "new"), self.item(56000, 22, "old")])
+        self.assertEqual((out[0]["price"], out[0]["id"], len(out)), (75000, "new", 1))
+
+    def test_equal_price_comes_from_the_fresh_post(self):
+        out = collect.deduplicate([self.item(80000, 3, "old"), self.item(80000, 1, "new")])
+        self.assertEqual(out[0]["id"], "new")
+
+    def test_other_dates_stay(self):
+        other = {**self.item(70000, 0, "b"), "departure": "2027-01-17"}
+        self.assertEqual(len(collect.deduplicate([self.item(80000, 0), other])), 2)
+
+
 if __name__ == "__main__":
     unittest.main()
