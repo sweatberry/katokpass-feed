@@ -178,30 +178,28 @@ def flight_key(item: dict) -> tuple:
     return (item["from"], item["to"], item["departure"], item.get("returnDate"), item["trip"])
 
 
+# Агентства присылают список раз в день. Посты ближе друг к другу — это разные агентства.
+SAME_BATCH = timedelta(hours=12)
+
+
 def deduplicate(items: list[dict]) -> list[dict]:
     """Убирает повторы: если рейс публиковали несколько раз, оставляем один.
-    Из двух одинаковых берём тот, что дешевле; при равной цене — из свежего поста
-    (он дольше проживёт в ленте). Число мест берём из свежего поста."""
-    best: dict[tuple, dict] = {}
+    Из постов одного дня берём тот, что дешевле. Вчерашнюю цену сегодняшний пост отменяет,
+    даже если стало дороже: иначе приложение до вечера показывало бы цену, которой уже нет.
+    Число мест и срок жизни — из свежего поста."""
+    groups: dict[tuple, list[dict]] = {}
     for item in items:
-        key = flight_key(item)
-        old = best.get(key)
-        if old is None:
-            best[key] = item
-            continue
-        newer = item["postedAt"] > old["postedAt"]
-        if item["price"] < old["price"] or (item["price"] == old["price"] and newer):
-            winner, loser = item, old
-        else:
-            winner, loser = old, item
-        # Свежий пост знает актуальные места и срок жизни лучше.
-        fresh = item if newer else old
-        winner = dict(winner)
-        winner["seats"] = fresh.get("seats")
-        winner["postedAt"] = fresh["postedAt"]
-        winner["expiresAt"] = max(winner["expiresAt"], loser["expiresAt"])
-        best[key] = winner
-    return list(best.values())
+        groups.setdefault(flight_key(item), []).append(item)
+    result = []
+    for same in groups.values():
+        fresh = max(same, key=lambda d: d["postedAt"])
+        since = datetime.fromisoformat(fresh["postedAt"].replace("Z", "+00:00")) - SAME_BATCH
+        batch = [d for d in same if datetime.fromisoformat(d["postedAt"].replace("Z", "+00:00")) > since]
+        # max по времени при равной цене — чтобы взять более свежий пост.
+        best = min(sorted(batch, key=lambda d: d["postedAt"], reverse=True), key=lambda d: d["price"])
+        result.append({**best, "seats": fresh.get("seats"), "postedAt": fresh["postedAt"],
+                       "expiresAt": max(d["expiresAt"] for d in batch)})
+    return result
 
 
 async def main() -> None:
