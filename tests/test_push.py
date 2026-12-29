@@ -1,4 +1,5 @@
 """Правила пушей: без сети и без Firebase — проверяем только, что и кому решено отправить."""
+import json
 import sys
 import unittest
 from datetime import date, datetime, timedelta, timezone
@@ -155,6 +156,28 @@ class Deals(unittest.TestCase):
         sent, _ = self.run_at(state, *deals, day=30, hour=19)
         self.assertNotIn(self.TOPIC, sent)
         self.assertIn(evening, sent)
+
+    def test_flight_above_usual_price_waits_for_digest(self):
+        """На маршруте обычно 60 000, а новый рейс за 90 000 — под порог подходит, но не новость."""
+        usual = [other("a", 60000, 14), other("b", 61000, 15), other("c", 62000, 16)]
+        _, state = self.run_at(EMPTY, *usual, day=30)
+        state["topics"] = {}
+        fresh = json.dumps(state)                    # состояние хранится в файле — берём его каждый раз заново
+        sent, held = self.run_at(json.loads(fresh), *usual, other("d", 90000, 17), day=31)
+        self.assertNotIn(self.TOPIC, sent)
+        self.assertEqual(held["topics"][self.TOPIC]["held"], ["d"])
+        # Вечером один такой рейс тоже не повод писать, а вместе с другим — уже сводка.
+        self.assertNotIn(self.TOPIC, self.run_at(held, *usual, other("d", 90000, 17), day=31, hour=19)[0])
+        sent, held = self.run_at(json.loads(fresh), *usual, other("d", 90000, 17), other("e", 91000, 18), day=31)
+        self.assertNotIn(self.TOPIC, sent)
+        self.assertIn(self.TOPIC, self.run_at(held, *usual, other("d", 90000, 17), other("e", 91000, 18), day=31, hour=19)[0])
+
+    def test_last_minute_ticket_does_not_make_others_pricey(self):
+        """Билет на сегодня за 20 000 не превращает хорошую цену 60 000 в дорогую."""
+        rest = [other("a", 20000, 14), other("b", 90000, 15), other("c", 95000, 16), other("d", 99000, 17)]
+        _, state = self.run_at(EMPTY, *rest, day=30)
+        state["topics"] = {}
+        self.assertIn(self.TOPIC, self.run_at(state, *rest, other("e", 60000, 18), day=31)[0])
 
     def test_update_does_not_repeat_what_people_saw(self):
         """Обновили сервер: в старом состоянии ещё нет памяти о рейсах."""
