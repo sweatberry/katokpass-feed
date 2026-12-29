@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T12:00:37.775162Z",
+ "updatedAt": "2026-12-29T12:15:27.667106Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -459,25 +459,6 @@
    "expiresAt": "2026-12-30T10:02:11Z",
    "sourcePostID": 5073,
    "seats": 1,
-   "from": "Алматы",
-   "to": "Пхукет"
-  },
-  {
-   "id": "0-5025-1",
-   "country": "Таиланд",
-   "fromCountry": "Казахстан",
-   "toCountry": "Таиланд",
-   "departure": "2026-12-30",
-   "returnDate": "2027-01-13",
-   "price": 446000,
-   "trip": "roundTrip",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-28T12:03:59Z",
-   "expiresAt": "2026-12-29T12:03:59Z",
-   "sourcePostID": 5025,
-   "seats": 5,
    "from": "Алматы",
    "to": "Пхукет"
   },
@@ -2836,6 +2817,25 @@
    "seats": null,
    "from": "Алматы",
    "to": "Абу-Даби"
+  },
+  {
+   "id": "0-5087-0",
+   "country": "Индия",
+   "fromCountry": "Казахстан",
+   "toCountry": "Индия",
+   "departure": "2027-01-05",
+   "returnDate": "2027-01-19",
+   "price": 293000,
+   "trip": "roundTrip",
+   "airline": "SCAT",
+   "baggage": "23 + 5 кг",
+   "agency": "",
+   "postedAt": "2026-12-29T12:05:46Z",
+   "expiresAt": "2026-12-30T12:05:46Z",
+   "sourcePostID": 5087,
+   "seats": 1,
+   "from": "Астана",
+   "to": "Гоа"
   },
   {
    "id": "0-5035-28",
