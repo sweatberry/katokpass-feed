@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T08:45:27.713423Z",
+ "updatedAt": "2026-12-29T09:00:36.357326Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -422,25 +422,6 @@
    "sourcePostID": 5067,
    "seats": 2,
    "from": "Астана",
-   "to": "Фукуок"
-  },
-  {
-   "id": "0-5011-2",
-   "country": "Вьетнам",
-   "fromCountry": "Узбекистан",
-   "toCountry": "Вьетнам",
-   "departure": "2026-12-30",
-   "returnDate": "2027-01-06",
-   "price": 485000,
-   "trip": "roundTrip",
-   "airline": "Чартер",
-   "baggage": "уточняйте",
-   "agency": "",
-   "postedAt": "2026-12-28T08:54:39Z",
-   "expiresAt": "2026-12-29T08:54:39Z",
-   "sourcePostID": 5011,
-   "seats": 1,
-   "from": "Ташкент",
    "to": "Фукуок"
   },
   {
