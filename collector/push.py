@@ -361,6 +361,10 @@ class Push:
                 "payload": {"aps": {"sound": "default", "thread-id": self.thread, "mutable-content": 1}},
             },
         }
+        # Android: тот же рейс из двух тем заменяет сам себя; высокий приоритет — приходит сразу, а не когда телефон проснётся.
+        message["android"] = {"priority": "high", "notification": {"tag": self.collapse[:64], "channel_id": "katokpass"}}
+        if self.image:
+            message["android"]["notification"]["image"] = self.image
         if self.category:
             # Долгое нажатие на пуш: «Открыть», «Написать партнёру». Кнопки описаны в приложении.
             message["apns"]["payload"]["aps"]["category"] = self.category
