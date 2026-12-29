@@ -14,7 +14,7 @@ _CITIES = [
     ("Астана", "Казахстан", ["астана", "астаны", "astana", "nqz", "tse", "нур-султан"]),
     ("Шымкент", "Казахстан", ["шымкент", "шымкента", "shymkent", "chimkent", "cit"]),
     ("Караганда", "Казахстан", ["караганда", "караганды", "karaganda", "kgf"]),
-    ("Актау", "Казахстан", ["актау", "aktau", "scz"]),
+    ("Актау", "Казахстан", ["актау", "aktau", "sco", "scz"]),
     ("Атырау", "Казахстан", ["атырау", "atyrau", "guw"]),
     ("Актобе", "Казахстан", ["актобе", "aktobe", "aktobe", "akx"]),
     ("Усть-Каменогорск", "Казахстан", ["усть-каменогорск", "усть-каменогорска", "өскемен", "оскемен", "ust-kamenogorsk", "oskemen", "ukk"]),
@@ -96,7 +96,7 @@ _CITIES = [
     ("Ларнака", "Кипр", ["ларнака", "кипр", "lca"]),
     ("Лондон", "Великобритания", ["лондон", "london", "lhr", "lgw"]),
     # Соседи
-    ("Бишкек", "Кыргызстан", ["бишкек", "bishkek", "fru"]),
+    ("Бишкек", "Кыргызстан", ["бишкек", "bishkek", "bsz", "fru"]),
     ("Ташкент", "Узбекистан", ["ташкент", "tashkent", "tas"]),
     ("Самарканд", "Узбекистан", ["самарканд", "skd"]),
     ("Москва", "Россия", ["москва", "москву", "moscow", "svo", "dme", "vko"]),
@@ -142,7 +142,7 @@ AIRLINES = [
     ("Red Wings", ["red wings", "ред вингс"]),
     ("Corendon", ["corendon"]),
     ("Freebird", ["freebird"]),
-    ("Air Arabia", ["air arabia", "эйр арабия"]),
+    ("Air Arabia", ["air arabia", "air arabi", "эйр арабия"]),
     ("flydubai", ["flydubai", "флайдубай"]),
     ("Vietjet", ["vietjet", "вьетджет"]),
     ("Vietravel", ["vietravel"]),
@@ -153,6 +153,13 @@ AIRLINES = [
     ("China Southern", ["china southern"]),
     ("Air Cairo", ["air cairo"]),
     ("Nesma", ["nesma"]),
+    ("Sun PhuQuoc Airways", ["sun phuquoc airlines", "sun phuquoc airways", "sun phu quoc airways",
+                             "sun phu quoc airlines", "sun phuquoc", "sun phu quoc"]),
+    ("AirAsia", ["air asia", "airasia"]),
+    ("Red Sea Airlines", ["red sea airlines", "red sea"]),
+    ("Centrum Air", ["centrum air", "centrum ait", "centrum"]),
+    ("Aero Nomad", ["aero nomad airlines", "aero nomad"]),
+    ("Qanot Sharq", ["qanot sharq"]),
 ]
 
 KAZAKH_CITIES = {name for name, country, _ in _CITIES if country == HOME_COUNTRY}
