@@ -7,7 +7,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "collector"))
 
-from post_parser import parse_post, find_cities  # noqa: E402
+from post_parser import parse_post, find_airline, find_cities  # noqa: E402
 
 POSTED = datetime(2026, 9, 16, 8, 0, tzinfo=timezone.utc)
 
@@ -71,6 +71,37 @@ Southwind""")
         self.assertEqual(deals[0]["to"], "Хургада")
         self.assertEqual(deals[0]["departure"], "2027-01-03")
         self.assertEqual(deals[0]["price"], 150000)
+
+    def on(self, day, text):
+        """Рейсы из поста, опубликованного в этот день."""
+        posted = datetime(*day, 10, 0, tzinfo=timezone.utc)
+        return [(d.departure, d.returnDate) for d in parse_post(text, 1, posted, "Тест")]
+
+    def test_departed_flight_is_not_next_year(self):
+        """«22.10» в ноябре и «30.12» в январе — рейсы уже улетели, а не будут через год."""
+        self.assertEqual(self.on((2026, 11, 12), "Астана - Урумчи\n22.10 - 168 000\n20.11 - 170 000"),
+                         [("2026-11-20", None)])
+        self.assertEqual(self.on((2027, 1, 2), "Алматы - Пхукет\n30.12 - 90 000\n31.12 - 95 000\n05.01 - 99 000"),
+                         [("2027-01-05", None)])
+        self.assertEqual(self.on((2027, 1, 2), "Алматы – Дубай 28.12-04.01, 200 000 тг туда-обратно"), [])
+
+    def test_spring_flights_from_autumn(self):
+        self.assertEqual(self.on((2026, 11, 17), "Анталия - Караганда\n08.05 - 47 000"), [("2027-05-08", None)])
+
+    def test_new_year_trip(self):
+        self.assertEqual(self.on((2026, 12, 20), "Алматы - Пхукет - Алматы\n28.12-04.01 - 350 000"),
+                         [("2026-12-28", "2027-01-04")])
+
+    def test_typo_in_return_date_is_skipped(self):
+        """«04.04-12.01» — одна из дат с ошибкой, и какая, неизвестно."""
+        self.assertEqual(self.on((2026, 12, 28), "Алматы - Фукуок - Алматы\n04.04-12.01 - 232 000\n03.01-15.01 - 266 000"),
+                         [("2027-01-03", "2027-01-15")])
+
+    def test_airline_names(self):
+        for raw, name in (("Sun PhuQuoc Airlines", "Sun PhuQuoc Airways"), ("Sun Phu Quoc Airways", "Sun PhuQuoc Airways"),
+                          ("CENTRUM AIR", "Centrum Air"), ("Air Asia", "AirAsia"), ("Air Arabi", "Air Arabia"),
+                          ("Red Sea", "Red Sea Airlines"), ("Scat", "SCAT")):
+            self.assertEqual(find_airline(raw), name)
 
     def test_skips_posts_without_price_or_route(self):
         self.assertEqual(parse("Друзья, всем хороших выходных! Скоро новые рейсы в Дубай"), [])
