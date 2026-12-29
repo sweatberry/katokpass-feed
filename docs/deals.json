@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T08:30:41.206567Z",
+ "updatedAt": "2026-12-29T08:45:27.713423Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -1088,25 +1088,6 @@
    "seats": 1,
    "from": "Мале",
    "to": "Алматы"
-  },
-  {
-   "id": "0-5006-0",
-   "country": "Таиланд",
-   "fromCountry": "Казахстан",
-   "toCountry": "Таиланд",
-   "departure": "2027-01-01",
-   "returnDate": null,
-   "price": 192000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-28T08:35:33Z",
-   "expiresAt": "2026-12-29T08:35:33Z",
-   "sourcePostID": 5006,
-   "seats": 1,
-   "from": "Алматы",
-   "to": "Пхукет"
   },
   {
    "id": "0-5036-0",
