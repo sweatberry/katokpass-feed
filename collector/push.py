@@ -23,6 +23,7 @@
   • один и тот же рейс (маршрут, дата, туда-обратно) повторно не шлём: агентства публикуют его
     заново каждый день. Напомним, только если он подешевел заметно — от 7%;
   • сводка из одного рейса не нужна тем, кто получает «сразу», — такой рейс просто есть в ленте;
+  • рейс дороже обычной цены маршрута сразу не шлём — только в сводке вместе с другими;
   • в режиме «сводка» сразу приходит только рейс дешевле порога вдвое;
   • первый запуск ничего не шлёт — только запоминает, что уже есть.
 
@@ -307,6 +308,7 @@ def chunks(items: list, size: int):
 MEMORY_DAYS = 14        # сколько помним рейсы и цены
 CHEAPER = 0.93          # повтор рейса — если подешевел хотя бы на 7%
 MUCH_CHEAPER = 0.8      # второй пуш за день — если рейс дешевле первого на пятую часть
+PRICEY = 1.1            # дороже обычной цены маршрута на 10% — не новость, подождёт сводки
 
 
 def flight_key(deal: dict) -> str:
@@ -316,6 +318,16 @@ def flight_key(deal: dict) -> str:
 
 def route_key(deal: dict) -> str:
     return "|".join([deal["from"], deal["to"], deal.get("trip") or "oneWay"])
+
+
+def is_pricey(deal: dict, deals: list[dict]) -> bool:
+    """Рейс дороже, чем обычно на этом маршруте. Обычная цена — середина списка: билет
+    на сегодня за копейки её не сдвинет. Меньше трёх других рейсов — сравнивать не с чем."""
+    others = {flight_key(d): d["price"] for d in deals
+              if route_key(d) == route_key(deal) and flight_key(d) != flight_key(deal)}
+    if len(others) < 3:
+        return False
+    return deal["price"] > sorted(others.values())[len(others) // 2] * PRICEY
 
 
 def lowest_for(deal: dict, lows: dict, today: str) -> int:
@@ -421,6 +433,7 @@ def plan(deals_doc: dict | None, signature_doc: dict | None, state: dict | None,
             # Тогда пишем только тем, чей порог раньше был ниже цены: для них рейс новый.
             known = told[0] if told and told[1] >= oldest and deal["price"] > told[0] * CHEAPER else None
             sent = False
+            pricey = is_pricey(deal, deals)
             instant: dict[str, list[str]] = {lang: [] for lang in LANGS}
             held = 0
             for topic, lang, mode, bucket in deal_targets(deal):
@@ -433,7 +446,7 @@ def plan(deals_doc: dict | None, signature_doc: dict | None, state: dict | None,
                 # Прежние записи хранили просто true — второй пуш в такой день не шлём.
                 again = (isinstance(first, int) and not isinstance(first, bool)
                          and not t.get("second") and deal["price"] <= first * MUCH_CHEAPER)
-                if (mode == "e" and not super_cheap) or (first and not again):
+                if (mode == "e" and not super_cheap) or pricey or (first and not again):
                     if t.get("digest"):
                         continue    # сводка сегодня уже ушла — рейс останется в ленте
                     t.setdefault("held", []).append(deal["id"])
@@ -457,7 +470,8 @@ def plan(deals_doc: dict | None, signature_doc: dict | None, state: dict | None,
                 title, body = deal_message(deal, lang, local.date(), lowest_for(deal, lows, today), others)
                 card = deal_card(deal, lang)
                 pushes += grouped_pushes(group, lambda g, title=title, body=body, card=card: Push(
-                    g, title, body, {"dealID": deal["id"], **card}, f"deal-{deal['id']}", deal_country(deal), category="DEAL"))
+                    g, title, body, {"dealID": deal["id"], "country": deal_country(deal), **card},
+                    f"deal-{deal['id']}", deal_country(deal), category="DEAL"))
             if known is not None and not sent:
                 continue
             log.append(f"Рейс {deal['from']} → {deal['to']} {deal['price']}: "
@@ -477,6 +491,9 @@ def plan(deals_doc: dict | None, signature_doc: dict | None, state: dict | None,
                 t["digest"] = True
                 t["held"] = []
                 # Только что пришёл пуш или в сводке всего один рейс, а сегодня уже писали, — не беспокоим.
+                # Один рейс дороже обычного — тоже не повод писать.
+                if len(ids) == 1 and is_pricey(by_id[ids[0]], deals):
+                    continue
                 if ids and topic not in now_instant and (len(ids) > 1 or not t.get("instant")):
                     bundles.setdefault((t.get("lang", "ru"), tuple(ids)), []).append(topic)
             for (lang, ids), group in bundles.items():
@@ -484,9 +501,11 @@ def plan(deals_doc: dict | None, signature_doc: dict | None, state: dict | None,
                 title, body = (digest_message(held_deals, lang) if len(held_deals) > 1
                                else deal_message(held_deals[0], lang, local.date()))
                 best = min(held_deals, key=lambda d: d["price"])
-                pushes += grouped_pushes(group, lambda g, title=title, body=body, best=best, lang=lang: Push(
-                    g, title, body, {"dealID": best["id"], **deal_card(best, lang)},
-                    f"digest-{today}-{g[0]}", "digest"))
+                data = {"dealID": best["id"], "country": deal_country(best), **deal_card(best, lang)}
+                if len(held_deals) > 1:
+                    data["digest"] = "1"      # нажатие откроет список рейсов в страну, а не один рейс
+                pushes += grouped_pushes(group, lambda g, title=title, body=body, data=data: Push(
+                    g, title, body, data, f"digest-{today}-{g[0]}", "digest"))
             if bundles:
                 log.append(f"Сводка: {sum(len(g) for g in bundles.values())} тем")
 
