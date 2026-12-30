@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T08:30:29.502837Z",
+ "updatedAt": "2026-12-30T08:45:27.697114Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -24,25 +24,6 @@
    "seats": null,
    "from": "Санья",
    "to": "Алматы"
-  },
-  {
-   "id": "0-5095-8",
-   "country": "Вьетнам",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-30",
-   "returnDate": null,
-   "price": 54000,
-   "trip": "oneWay",
-   "airline": "Vietjet",
-   "baggage": "20 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-30T06:41:56Z",
-   "expiresAt": "2026-12-30T08:45:23Z",
-   "sourcePostID": 5095,
-   "seats": null,
-   "from": "Фукуок",
-   "to": "Астана"
   },
   {
    "id": "0-5103-0",
