@@ -1,11 +1,30 @@
 {
- "updatedAt": "2026-12-30T13:15:25.682772Z",
+ "updatedAt": "2026-12-30T13:30:30.506251Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
   "instagram": "sweatberry.tours"
  },
  "deals": [
+  {
+   "id": "0-5125-0",
+   "country": "Таиланд",
+   "fromCountry": "Казахстан",
+   "toCountry": "Таиланд",
+   "departure": "2026-12-30",
+   "returnDate": null,
+   "price": 83000,
+   "trip": "oneWay",
+   "airline": "Чартер",
+   "baggage": "уточняйте",
+   "agency": "",
+   "postedAt": "2026-12-30T13:30:06Z",
+   "expiresAt": "2026-12-30T15:30:30Z",
+   "sourcePostID": 5125,
+   "seats": null,
+   "from": "Алматы",
+   "to": "Пхукет"
+  },
   {
    "id": "0-5095-9",
    "country": "Вьетнам",
