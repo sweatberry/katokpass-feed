@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T15:30:30.156615Z",
+ "updatedAt": "2026-12-30T16:30:28.295036Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -216,6 +216,25 @@
    "to": "Фукуок"
   },
   {
+   "id": "0-5128-0",
+   "country": "Вьетнам",
+   "fromCountry": "Казахстан",
+   "toCountry": "Вьетнам",
+   "departure": "2026-12-31",
+   "returnDate": "2027-01-09",
+   "price": 268000,
+   "trip": "roundTrip",
+   "airline": "SCAT",
+   "baggage": "23 кг",
+   "agency": "",
+   "postedAt": "2026-12-30T16:28:09Z",
+   "expiresAt": "2026-12-31T16:28:09Z",
+   "sourcePostID": 5128,
+   "seats": 1,
+   "from": "Алматы",
+   "to": "Фукуок"
+  },
+  {
    "id": "0-5120-2",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
@@ -249,25 +268,6 @@
    "postedAt": "2026-12-30T10:05:55Z",
    "expiresAt": "2026-12-31T10:05:55Z",
    "sourcePostID": 5120,
-   "seats": 1,
-   "from": "Алматы",
-   "to": "Фукуок"
-  },
-  {
-   "id": "0-5126-0",
-   "country": "Вьетнам",
-   "fromCountry": "Казахстан",
-   "toCountry": "Вьетнам",
-   "departure": "2026-12-31",
-   "returnDate": "2027-01-09",
-   "price": 309000,
-   "trip": "roundTrip",
-   "airline": "SCAT",
-   "baggage": "23 кг",
-   "agency": "",
-   "postedAt": "2026-12-30T14:36:19Z",
-   "expiresAt": "2026-12-31T14:36:19Z",
-   "sourcePostID": 5126,
    "seats": 1,
    "from": "Алматы",
    "to": "Фукуок"
