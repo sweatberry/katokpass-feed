@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T12:15:27.259969Z",
+ "updatedAt": "2026-12-30T12:45:29.509408Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -805,25 +805,6 @@
    "to": "Астана"
   },
   {
-   "id": "0-5089-60",
-   "country": "Китай",
-   "fromCountry": "Китай",
-   "toCountry": "Казахстан",
-   "departure": "2027-01-02",
-   "returnDate": null,
-   "price": 81000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-29T12:31:14Z",
-   "expiresAt": "2026-12-30T12:31:14Z",
-   "sourcePostID": 5089,
-   "seats": 1,
-   "from": "Санья",
-   "to": "Костанай"
-  },
-  {
    "id": "0-5112-13",
    "country": "Египет",
    "fromCountry": "Казахстан",
@@ -1030,25 +1011,6 @@
    "sourcePostID": 5094,
    "seats": 10,
    "from": "Фукуок",
-   "to": "Алматы"
-  },
-  {
-   "id": "0-5089-64",
-   "country": "Шри-Ланка",
-   "fromCountry": "Шри-Ланка",
-   "toCountry": "Казахстан",
-   "departure": "2027-01-03",
-   "returnDate": null,
-   "price": 71000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-29T12:31:14Z",
-   "expiresAt": "2026-12-30T12:31:14Z",
-   "sourcePostID": 5089,
-   "seats": null,
-   "from": "Коломбо",
    "to": "Алматы"
   },
   {
