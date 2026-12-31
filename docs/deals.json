@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T11:00:35.613728Z",
+ "updatedAt": "2026-12-31T11:30:30.945042Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -721,10 +721,10 @@
    "airline": "Чартер",
    "baggage": "23 + 8 кг",
    "agency": "",
-   "postedAt": "2026-12-31T05:52:44Z",
-   "expiresAt": "2027-01-01T05:52:44Z",
+   "postedAt": "2026-12-31T11:18:31Z",
+   "expiresAt": "2027-01-01T11:18:31Z",
    "sourcePostID": 5133,
-   "seats": 5,
+   "seats": 9,
    "from": "Бангкок",
    "to": "Алматы"
   },
