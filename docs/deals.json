@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T10:00:37.062108Z",
+ "updatedAt": "2026-12-31T11:00:35.613728Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -121,25 +121,6 @@
    "to": "Алматы"
   },
   {
-   "id": "0-5123-11",
-   "country": "Вьетнам",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Казахстан",
-   "departure": "2027-01-02",
-   "returnDate": null,
-   "price": 39000,
-   "trip": "oneWay",
-   "airline": "Vietjet",
-   "baggage": "20 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-30T10:53:53Z",
-   "expiresAt": "2026-12-31T10:53:53Z",
-   "sourcePostID": 5123,
-   "seats": 4,
-   "from": "Нячанг",
-   "to": "Астана"
-  },
-  {
    "id": "0-5136-8",
    "country": "Вьетнам",
    "fromCountry": "Вьетнам",
@@ -214,25 +195,6 @@
    "seats": 1,
    "from": "Пхукет",
    "to": "Астана"
-  },
-  {
-   "id": "0-5123-15",
-   "country": "Египет",
-   "fromCountry": "Египет",
-   "toCountry": "Казахстан",
-   "departure": "2027-01-02",
-   "returnDate": null,
-   "price": 77000,
-   "trip": "oneWay",
-   "airline": "Air Cairo",
-   "baggage": "20 + 5 кг",
-   "agency": "",
-   "postedAt": "2026-12-30T10:53:53Z",
-   "expiresAt": "2026-12-31T10:53:53Z",
-   "sourcePostID": 5123,
-   "seats": 3,
-   "from": "Шарм-эш-Шейх",
-   "to": "Алматы"
   },
   {
    "id": "0-5140-0",
@@ -748,25 +710,6 @@
    "to": "Алматы"
   },
   {
-   "id": "0-5123-12",
-   "country": "Вьетнам",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Казахстан",
-   "departure": "2027-01-06",
-   "returnDate": null,
-   "price": 101000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 10 кг",
-   "agency": "",
-   "postedAt": "2026-12-30T10:53:53Z",
-   "expiresAt": "2026-12-31T10:53:53Z",
-   "sourcePostID": 5123,
-   "seats": 1,
-   "from": "Нячанг",
-   "to": "Астана"
-  },
-  {
    "id": "0-5133-6",
    "country": "Таиланд",
    "fromCountry": "Таиланд",
@@ -805,25 +748,6 @@
    "to": "Алматы"
   },
   {
-   "id": "0-5123-14",
-   "country": "Египет",
-   "fromCountry": "Казахстан",
-   "toCountry": "Египет",
-   "departure": "2027-01-06",
-   "returnDate": null,
-   "price": 130000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 10 кг",
-   "agency": "",
-   "postedAt": "2026-12-30T10:53:53Z",
-   "expiresAt": "2026-12-31T10:53:53Z",
-   "sourcePostID": 5123,
-   "seats": 1,
-   "from": "Алматы",
-   "to": "Шарм-эш-Шейх"
-  },
-  {
    "id": "0-5139-3",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
@@ -841,25 +765,6 @@
    "seats": 1,
    "from": "Астана",
    "to": "Фукуок"
-  },
-  {
-   "id": "0-5123-1",
-   "country": "Таиланд",
-   "fromCountry": "Казахстан",
-   "toCountry": "Таиланд",
-   "departure": "2027-01-06",
-   "returnDate": null,
-   "price": 193000,
-   "trip": "oneWay",
-   "airline": "Чартер",
-   "baggage": "23 + 8 кг",
-   "agency": "",
-   "postedAt": "2026-12-30T10:53:53Z",
-   "expiresAt": "2026-12-31T10:53:53Z",
-   "sourcePostID": 5123,
-   "seats": 5,
-   "from": "Астана",
-   "to": "Пхукет"
   },
   {
    "id": "0-5131-9",
@@ -1240,25 +1145,6 @@
    "seats": 3,
    "from": "Алматы",
    "to": "Анталия"
-  },
-  {
-   "id": "0-5123-13",
-   "country": "Вьетнам",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Казахстан",
-   "departure": "2027-01-10",
-   "returnDate": null,
-   "price": 150000,
-   "trip": "oneWay",
-   "airline": "SCAT",
-   "baggage": "23 + 10 кг",
-   "agency": "",
-   "postedAt": "2026-12-30T10:53:53Z",
-   "expiresAt": "2026-12-31T10:53:53Z",
-   "sourcePostID": 5123,
-   "seats": 1,
-   "from": "Нячанг",
-   "to": "Астана"
   },
   {
    "id": "0-5139-19",
