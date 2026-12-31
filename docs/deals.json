@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T08:30:29.395923Z",
+ "updatedAt": "2026-12-31T08:45:25.755725Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -24,25 +24,6 @@
    "seats": null,
    "from": "Фукуок",
    "to": "Астана"
-  },
-  {
-   "id": "0-5136-4",
-   "country": "Вьетнам",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Казахстан",
-   "departure": "2026-12-31",
-   "returnDate": null,
-   "price": 54000,
-   "trip": "oneWay",
-   "airline": "Sun PhuQuoc Airways",
-   "baggage": "23 + 7 кг",
-   "agency": "",
-   "postedAt": "2026-12-31T06:25:04Z",
-   "expiresAt": "2026-12-31T08:30:41Z",
-   "sourcePostID": 5136,
-   "seats": null,
-   "from": "Фукуок",
-   "to": "Алматы"
   },
   {
    "id": "0-5136-5",
@@ -159,7 +140,7 @@
    "to": "Алматы"
   },
   {
-   "id": "0-5138-0",
+   "id": "0-5142-0",
    "country": "Вьетнам",
    "fromCountry": "Казахстан",
    "toCountry": "Вьетнам",
@@ -170,10 +151,10 @@
    "airline": "Чартер",
    "baggage": "уточняйте",
    "agency": "",
-   "postedAt": "2026-12-31T06:53:25Z",
-   "expiresAt": "2027-01-01T06:53:25Z",
-   "sourcePostID": 5138,
-   "seats": 1,
+   "postedAt": "2026-12-31T08:36:12Z",
+   "expiresAt": "2027-01-01T08:36:12Z",
+   "sourcePostID": 5142,
+   "seats": 2,
    "from": "Астана",
    "to": "Фукуок"
   },
