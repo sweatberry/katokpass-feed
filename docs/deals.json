@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T06:00:24.922411Z",
+ "updatedAt": "2027-01-01T06:15:21.740153Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -461,25 +461,6 @@
    "seats": 2,
    "from": "Фукуок",
    "to": "Астана"
-  },
-  {
-   "id": "0-5135-0",
-   "country": "Индия",
-   "fromCountry": "Казахстан",
-   "toCountry": "Индия",
-   "departure": "2027-01-05",
-   "returnDate": "2027-01-19",
-   "price": 160000,
-   "trip": "roundTrip",
-   "airline": "SCAT",
-   "baggage": "23 + 10 кг",
-   "agency": "",
-   "postedAt": "2026-12-31T06:10:47Z",
-   "expiresAt": "2027-01-01T06:10:47Z",
-   "sourcePostID": 5135,
-   "seats": 1,
-   "from": "Астана",
-   "to": "Гоа"
   },
   {
    "id": "0-5136-16",
