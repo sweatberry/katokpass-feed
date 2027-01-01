@@ -27,59 +27,47 @@
  "topics": {
   "f_c6772b4475bf72d183a4fd9b": {
    "instant": 407000,
-   "held": [
-    "0-5146-4"
-   ],
-   "lang": "ru"
+   "held": [],
+   "lang": "ru",
+   "digest": true
   },
   "f_49387a9c668518a6a7fa3936": {
-   "held": [
-    "0-5146-3",
-    "0-5146-4"
-   ],
-   "lang": "ru"
+   "held": [],
+   "lang": "ru",
+   "digest": true
   },
   "f_e8dc6840aa45f2b89828ce03": {
    "instant": 407000,
-   "held": [
-    "0-5146-4"
-   ],
-   "lang": "kk"
+   "held": [],
+   "lang": "kk",
+   "digest": true
   },
   "f_18a3b8653b36f97265084f05": {
-   "held": [
-    "0-5146-3",
-    "0-5146-4"
-   ],
-   "lang": "kk"
+   "held": [],
+   "lang": "kk",
+   "digest": true
   },
   "f_d6ec6f65ba44b8b53ce131e3": {
    "instant": 407000,
-   "held": [
-    "0-5146-4"
-   ],
-   "lang": "ru"
+   "held": [],
+   "lang": "ru",
+   "digest": true
   },
   "f_73843f2fcdef177ddbd4dc60": {
-   "held": [
-    "0-5146-3",
-    "0-5146-4"
-   ],
-   "lang": "ru"
+   "held": [],
+   "lang": "ru",
+   "digest": true
   },
   "f_6849afbf44ab0e6dc15e52dc": {
    "instant": 407000,
-   "held": [
-    "0-5146-4"
-   ],
-   "lang": "kk"
+   "held": [],
+   "lang": "kk",
+   "digest": true
   },
   "f_e566f3c6327be77ea304f95e": {
-   "held": [
-    "0-5146-3",
-    "0-5146-4"
-   ],
-   "lang": "kk"
+   "held": [],
+   "lang": "kk",
+   "digest": true
   }
  },
  "tourSnap": {
