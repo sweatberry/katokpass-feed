@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T07:00:28.547902Z",
+ "updatedAt": "2027-01-01T07:45:36.891939Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -43,6 +43,25 @@
    "seats": 1,
    "from": "Пхукет",
    "to": "Астана"
+  },
+  {
+   "id": "0-5144-0",
+   "country": "Вьетнам",
+   "fromCountry": "Вьетнам",
+   "toCountry": "Казахстан",
+   "departure": "2027-01-03",
+   "returnDate": null,
+   "price": 73000,
+   "trip": "oneWay",
+   "airline": "SCAT",
+   "baggage": "23 + 10 кг",
+   "agency": "",
+   "postedAt": "2027-01-01T07:43:00Z",
+   "expiresAt": "2027-01-02T07:43:00Z",
+   "sourcePostID": 5144,
+   "seats": 1,
+   "from": "Фукуок",
+   "to": "Алматы"
   },
   {
    "id": "0-5141-7",
