@@ -1,30 +1,11 @@
 {
- "updatedAt": "2027-01-02T07:15:24.087322Z",
+ "updatedAt": "2027-01-02T07:30:23.226765Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
   "instagram": "sweatberry.tours"
  },
  "deals": [
-  {
-   "id": "0-5155-2",
-   "country": "Вьетнам",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Казахстан",
-   "departure": "2027-01-02",
-   "returnDate": null,
-   "price": 77000,
-   "trip": "oneWay",
-   "airline": "Sun PhuQuoc Airways",
-   "baggage": "23 + 7 кг",
-   "agency": "",
-   "postedAt": "2027-01-02T05:23:37Z",
-   "expiresAt": "2027-01-02T07:30:21Z",
-   "sourcePostID": 5155,
-   "seats": 1,
-   "from": "Фукуок",
-   "to": "Алматы"
-  },
   {
    "id": "0-5148-1",
    "country": "Таиланд",
