@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T06:45:20.982933Z",
+ "updatedAt": "2027-01-02T07:15:24.087322Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -24,25 +24,6 @@
    "seats": 1,
    "from": "Фукуок",
    "to": "Алматы"
-  },
-  {
-   "id": "0-5152-0",
-   "country": "Вьетнам",
-   "fromCountry": "Вьетнам",
-   "toCountry": "Казахстан",
-   "departure": "2027-01-02",
-   "returnDate": null,
-   "price": 78000,
-   "trip": "oneWay",
-   "airline": "Vietjet",
-   "baggage": "20 + 5 кг",
-   "agency": "",
-   "postedAt": "2027-01-02T04:48:13Z",
-   "expiresAt": "2027-01-02T07:00:54Z",
-   "sourcePostID": 5152,
-   "seats": null,
-   "from": "Нячанг",
-   "to": "Астана"
   },
   {
    "id": "0-5148-1",
