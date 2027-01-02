@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T08:45:29.285085Z",
+ "updatedAt": "2027-01-02T10:30:22.736581Z",
  "settings": {
   "whatsApp": "77001020275",
   "ttlHours": 24.0,
@@ -100,6 +100,25 @@
    "seats": null,
    "from": "Санья",
    "to": "Алматы"
+  },
+  {
+   "id": "0-5177-0",
+   "country": "Вьетнам",
+   "fromCountry": "Казахстан",
+   "toCountry": "Вьетнам",
+   "departure": "2027-01-03",
+   "returnDate": null,
+   "price": 155000,
+   "trip": "oneWay",
+   "airline": "Чартер",
+   "baggage": "уточняйте",
+   "agency": "",
+   "postedAt": "2027-01-02T10:23:16Z",
+   "expiresAt": "2027-01-03T10:23:16Z",
+   "sourcePostID": 5177,
+   "seats": 4,
+   "from": "Алматы",
+   "to": "Фукуок"
   },
   {
    "id": "0-5164-0",
